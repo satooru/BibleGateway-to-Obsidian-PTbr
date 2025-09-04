@@ -1,0 +1,19 @@
+# Salmos 131
+
+[[Slms 130|← Salmos 130]] | [[Salmos]] | [[Slms 132|Salmos 132 →]]
+
+***
+
+
+###### 1 
+Senhor, o meu coração não é orgulhoso e os meus olhos não são arrogantes. Não me envolvo com coisas grandiosas nem maravilhosas demais para mim. 
+
+###### 2 
+De fato, acalmei e tranqüilizei a minha alma. Sou como uma criança recém-amamentada por sua mãe; a minha alma é como essa criança. 
+
+###### 3 
+Ponha a sua esperança no Senhor, ó Israel, desde agora e para sempre!
+
+***
+
+[[Slms 130|← Salmos 130]] | [[Salmos]] | [[Slms 132|Salmos 132 →]]
