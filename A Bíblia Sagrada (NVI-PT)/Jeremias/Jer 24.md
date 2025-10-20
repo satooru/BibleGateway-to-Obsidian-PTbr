@@ -1,8 +1,6 @@
 # Jeremias 24
 
-[[Jer 23|← Jeremias 23]] | [[Jeremias]] | [[Jer 25|Jeremias 25 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Eu os tornarei objeto de terror e de desgraça para todos os reinos da terra. Pa
 ###### 10 
 Enviarei contra eles a guerra, a fome e a peste até que sejam eliminados da terra que dei a eles e aos seus antepassados".
 
-***
 
-[[Jer 23|← Jeremias 23]] | [[Jeremias]] | [[Jer 25|Jeremias 25 →]]

@@ -1,8 +1,6 @@
 # João 5
 
-[[Jo 4|← João 4]] | [[João]] | [[Jo 6|João 6 →]]
 
-***
 
 
 ###### 1 
@@ -146,6 +144,4 @@ Se vocês cressem em Moisés, creriam em mim, pois ele escreveu a meu respeito.
 ###### 47 
 Visto, porém, que não crêem no que ele escreveu, como crerão no que eu digo?"
 
-***
 
-[[Jo 4|← João 4]] | [[João]] | [[Jo 6|João 6 →]]

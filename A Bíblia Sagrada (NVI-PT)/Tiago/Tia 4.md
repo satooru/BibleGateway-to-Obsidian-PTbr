@@ -1,8 +1,6 @@
 # Tiago 4
 
-[[Tia 3|← Tiago 3]] | [[Tiago]] | [[Tia 5|Tiago 5 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Agora, porém, vocês se vangloriam das suas pretensões. Toda vanglória como e
 ###### 17 
 Pensem nisto, pois: Quem sabe que deve fazer o bem e não o faz, comete pecado.
 
-***
 
-[[Tia 3|← Tiago 3]] | [[Tiago]] | [[Tia 5|Tiago 5 →]]

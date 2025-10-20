@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 7
 
-[[Cant 6|← Cântico dos Cânticos 6]] | [[Cântico dos Cânticos]] | [[Cant 8|Cântico dos Cânticos 8 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Vamos cedo para as vinhas para ver se as videiras brotaram, se as suas flores se
 ###### 13 
 As mandrágoras exalam o seu perfume, e à nossa porta há todo tipo de frutos finos, secos e frescos, que reservei para você, meu amado.
 
-***
 
-[[Cant 6|← Cântico dos Cânticos 6]] | [[Cântico dos Cânticos]] | [[Cant 8|Cântico dos Cânticos 8 →]]

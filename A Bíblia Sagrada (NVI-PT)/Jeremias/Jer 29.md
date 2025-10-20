@@ -1,8 +1,6 @@
 # Jeremias 29
 
-[[Jer 28|← Jeremias 28]] | [[Jeremias]] | [[Jer 30|Jeremias 30 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Então o Senhor dirigiu a palavra a Jeremias:
 ###### 32 
 por isso, assim diz o Senhor: Castigarei Semaías, de Neelam, e os seus descendentes. Não lhe restará ninguém entre este povo, e ele não verá as coisas boas que farei em favor de meu povo", declara o Senhor, "porque ele pregou rebelião contra o Senhor".
 
-***
 
-[[Jer 28|← Jeremias 28]] | [[Jeremias]] | [[Jer 30|Jeremias 30 →]]

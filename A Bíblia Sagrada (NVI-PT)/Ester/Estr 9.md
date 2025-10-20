@@ -1,8 +1,6 @@
 # Ester 9
 
-[[Estr 8|← Ester 8]] | [[Ester]] | [[Estr 10|Ester 10 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ e confirmando que os dias de Purim deveriam ser comemorados nas datas determinad
 ###### 32 
 O decreto de Ester confirmou as regras do Purim, e isso foi escrito nos registros.
 
-***
 
-[[Estr 8|← Ester 8]] | [[Ester]] | [[Estr 10|Ester 10 →]]

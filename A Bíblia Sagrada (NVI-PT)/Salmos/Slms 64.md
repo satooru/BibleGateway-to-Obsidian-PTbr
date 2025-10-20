@@ -1,8 +1,6 @@
 # Salmos 64
 
-[[Slms 63|← Salmos 63]] | [[Salmos]] | [[Slms 65|Salmos 65 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Todos os homens temerão, e proclamarão as obras de Deus, refletindo no que ele
 ###### 10 
 Alegrem-se os justos no Senhor e nele busquem refúgio; congratulem-se todos os retos de coração!
 
-***
 
-[[Slms 63|← Salmos 63]] | [[Salmos]] | [[Slms 65|Salmos 65 →]]

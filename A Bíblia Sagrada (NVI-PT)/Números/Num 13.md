@@ -1,8 +1,6 @@
 # Números 13
 
-[[Num 12|← Números 12]] | [[Números]] | [[Num 14|Números 14 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ E espalharam entre os israelitas um relatório negativo acerca daquela terra. Di
 ###### 33 
 Vimos também os gigantes, os descendentes de Enaque, diante de quem parecíamos gafanhotos, a nós e a eles".
 
-***
 
-[[Num 12|← Números 12]] | [[Números]] | [[Num 14|Números 14 →]]

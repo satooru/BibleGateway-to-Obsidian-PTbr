@@ -1,8 +1,6 @@
 # Mateus 26
 
-[[Mat 25|← Mateus 25]] | [[Mateus]] | [[Mat 27|Mateus 27 →]]
 
-***
 
 
 ###### 1 
@@ -230,6 +228,4 @@ Aí ele começou a se amaldiçoar e a jurar: "Não conheço esse homem!" Imediat
 ###### 75 
 Então Pedro se lembrou da palavra que Jesus tinha dito: "Antes que o galo cante, você me negará três vezes". E, saindo dali, chorou amargamente.
 
-***
 
-[[Mat 25|← Mateus 25]] | [[Mateus]] | [[Mat 27|Mateus 27 →]]

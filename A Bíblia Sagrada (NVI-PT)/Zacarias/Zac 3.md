@@ -1,8 +1,6 @@
 # Zacarias 3
 
-[[Zac 2|← Zacarias 2]] | [[Zacarias]] | [[Zac 4|Zacarias 4 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Vejam a pedra que coloquei na frente de Josué! Ela tem sete pares de olhos, e e
 ###### 10 
 "'Naquele dia', declara o Senhor dos Exércitos, 'cada um de vocês convidará seu próximo para assentar-se debaixo da sua videira e debaixo da sua figueira'".
 
-***
 
-[[Zac 2|← Zacarias 2]] | [[Zacarias]] | [[Zac 4|Zacarias 4 →]]

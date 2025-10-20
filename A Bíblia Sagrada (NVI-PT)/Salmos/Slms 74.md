@@ -1,8 +1,6 @@
 # Salmos 74
 
-[[Slms 73|← Salmos 73]] | [[Salmos]] | [[Slms 75|Salmos 75 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Levanta-te, ó Deus, e defende a tua causa; lembra-te de como os insensatos zomb
 ###### 23 
 Não ignores a gritaria dos teus adversários, o crescente tumulto dos teus inimigos.
 
-***
 
-[[Slms 73|← Salmos 73]] | [[Salmos]] | [[Slms 75|Salmos 75 →]]

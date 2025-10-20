@@ -1,8 +1,6 @@
 # Ezequiel 2
 
-[[Ezeq 1|← Ezequiel 1]] | [[Ezequiel]] | [[Ezeq 3|Ezequiel 3 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Então olhei, e vi a mão de alguém estendida para mim. Nela estava o rolo de u
 ###### 10 
 que ele desenrolou diante de mim. Em ambos os lados do rolo estavam escritas palavras de lamento, pranto e ais.
 
-***
 
-[[Ezeq 1|← Ezequiel 1]] | [[Ezequiel]] | [[Ezeq 3|Ezequiel 3 →]]

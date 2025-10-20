@@ -1,8 +1,6 @@
 # 2 Pedro 1
 
-[[2 Pedro]] | [[2 Ped 2|2 Pedro 2 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Antes de mais nada, saibam que nenhuma profecia da Escritura provém de interpre
 ###### 21 
 pois jamais a profecia teve origem na vontade humana, mas homens falaram da parte de Deus, impelidos pelo Espírito Santo.
 
-***
 
-[[2 Pedro]] | [[2 Ped 2|2 Pedro 2 →]]

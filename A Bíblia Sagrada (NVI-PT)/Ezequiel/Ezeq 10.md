@@ -1,8 +1,6 @@
 # Ezequiel 10
 
-[[Ezeq 9|← Ezequiel 9]] | [[Ezequiel]] | [[Ezeq 11|Ezequiel 11 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Cada um tinha quatro rostos e quatro asas, e debaixo de suas asas havia o que pa
 ###### 22 
 Seus rostos tinham a mesma aparência daqueles que eu tinha visto junto ao rio Quebar. Todos iam sempre para a frente.
 
-***
 
-[[Ezeq 9|← Ezequiel 9]] | [[Ezequiel]] | [[Ezeq 11|Ezequiel 11 →]]

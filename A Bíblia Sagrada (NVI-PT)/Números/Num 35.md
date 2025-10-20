@@ -1,8 +1,6 @@
 # Números 35
 
-[[Num 34|← Números 34]] | [[Números]] | [[Num 36|Números 36 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ O acusado deverá permanecer em sua cidade de refúgio até a morte do sumo sace
 ###### 34 
 Não contaminem a terra onde vocês vivem e onde eu habito, pois eu, o Senhor, habito entre os israelitas".
 
-***
 
-[[Num 34|← Números 34]] | [[Números]] | [[Num 36|Números 36 →]]

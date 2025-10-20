@@ -1,8 +1,6 @@
 # Filipenses 3
 
-[[Fil 2|← Filipenses 2]] | [[Filipenses]] | [[Fil 4|Filipenses 4 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ A nossa cidadania, porém, está nos céus, de onde esperamos ansiosamente o Sal
 ###### 21 
 Pelo poder que o capacita a colocar todas as coisas debaixo do seu domínio, ele transformará os nossos corpos humilhados, tornando-os semelhantes ao seu corpo glorioso.
 
-***
 
-[[Fil 2|← Filipenses 2]] | [[Filipenses]] | [[Fil 4|Filipenses 4 →]]

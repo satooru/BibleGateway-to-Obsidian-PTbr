@@ -1,8 +1,6 @@
 # Lucas 12
 
-[[Luc 11|← Lucas 11]] | [[Lucas]] | [[Luc 13|Lucas 13 →]]
 
-***
 
 
 ###### 1 
@@ -182,6 +180,4 @@ Quando algum de vocês estiver indo com seu adversário para o magistrado, faça
 ###### 59 
 Eu lhe digo que você não sairá de lá enquanto não pagar o último centavo".
 
-***
 
-[[Luc 11|← Lucas 11]] | [[Lucas]] | [[Luc 13|Lucas 13 →]]

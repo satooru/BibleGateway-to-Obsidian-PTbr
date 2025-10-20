@@ -1,8 +1,6 @@
 # Mateus 18
 
-[[Mat 17|← Mateus 17]] | [[Mateus]] | [[Mat 19|Mateus 19 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Irado, seu senhor entregou-o aos torturadores, até que pagasse tudo o que devia
 ###### 35 
 "Assim também lhes fará meu Pai celestial, se cada um de vocês não perdoar de coração a seu irmão".
 
-***
 
-[[Mat 17|← Mateus 17]] | [[Mateus]] | [[Mat 19|Mateus 19 →]]

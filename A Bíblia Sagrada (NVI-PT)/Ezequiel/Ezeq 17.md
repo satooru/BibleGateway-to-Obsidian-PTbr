@@ -1,8 +1,6 @@
 # Ezequiel 17
 
-[[Ezeq 16|← Ezequiel 16]] | [[Ezequiel]] | [[Ezeq 18|Ezequiel 18 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Nos montes altos de Israel eu o plantarei; ele produzirá galhos e dará fruto e
 ###### 24 
 Todas as árvores do campo saberão que eu, o Senhor, faço cair a árvore alta e faço crescer bem alto a árvore baixa. Eu resseco a árvore verde e faço florescer a árvore seca. "Eu, o Senhor, falei, e o farei".
 
-***
 
-[[Ezeq 16|← Ezequiel 16]] | [[Ezequiel]] | [[Ezeq 18|Ezequiel 18 →]]

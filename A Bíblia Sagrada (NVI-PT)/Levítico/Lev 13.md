@@ -1,8 +1,6 @@
 # Levítico 13
 
-[[Lev 12|← Levítico 12]] | [[Levítico]] | [[Lev 14|Levítico 14 →]]
 
-***
 
 
 ###### 1 
@@ -182,6 +180,4 @@ Mas se, depois de lavada, a mancha desaparecer da roupa, ou da peça tecida ou e
 ###### 59 
 Essa é a regulamentação acerca da mancha de mofo nas roupas de lã ou de linho, nas peças tecidas ou entrelaçadas, ou nos objetos de couro, para que sejam declarados puros ou impuros.
 
-***
 
-[[Lev 12|← Levítico 12]] | [[Levítico]] | [[Lev 14|Levítico 14 →]]

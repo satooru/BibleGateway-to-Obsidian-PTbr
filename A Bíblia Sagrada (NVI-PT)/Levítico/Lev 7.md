@@ -1,8 +1,6 @@
 # Levítico 7
 
-[[Lev 6|← Levítico 6]] | [[Levítico]] | [[Lev 8|Levítico 8 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Essa é a regulamentação acerca do holocausto, da oferta de cereal, da oferta 
 ###### 38 
 O Senhor entregou-a a Moisés no monte Sinai, no dia em que ordenou aos israelitas que trouxessem suas ofertas ao Senhor, no deserto do Sinai.
 
-***
 
-[[Lev 6|← Levítico 6]] | [[Levítico]] | [[Lev 8|Levítico 8 →]]

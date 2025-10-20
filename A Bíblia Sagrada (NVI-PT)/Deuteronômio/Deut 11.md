@@ -1,8 +1,6 @@
 # Deuteronômio 11
 
-[[Deut 10|← Deuteronômio 10]] | [[Deuteronômio]] | [[Deut 12|Deuteronômio 12 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Vocês estão a ponto de atravessar o Jordão e de tomar posse da terra que o Se
 ###### 32 
 tenham o cuidado de obedecer a todos os decretos e ordenanças que hoje estou dando a vocês.
 
-***
 
-[[Deut 10|← Deuteronômio 10]] | [[Deuteronômio]] | [[Deut 12|Deuteronômio 12 →]]

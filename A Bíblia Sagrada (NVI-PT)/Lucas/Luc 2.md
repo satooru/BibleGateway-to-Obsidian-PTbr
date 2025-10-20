@@ -1,8 +1,6 @@
 # Lucas 2
 
-[[Luc 1|← Lucas 1]] | [[Lucas]] | [[Luc 3|Lucas 3 →]]
 
-***
 
 
 ###### 1 
@@ -161,6 +159,4 @@ Então foi com eles para Nazaré, e era-lhes obediente. Sua mãe, porém, guarda
 ###### 52 
 Jesus ia crescendo em sabedoria, estatura e graça diante de Deus e dos homens.
 
-***
 
-[[Luc 1|← Lucas 1]] | [[Lucas]] | [[Luc 3|Lucas 3 →]]

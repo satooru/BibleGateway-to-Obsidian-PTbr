@@ -1,8 +1,6 @@
 # Salmos 42
 
-[[Slms 41|← Salmos 41]] | [[Salmos]] | [[Slms 43|Salmos 43 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Até os meus ossos sofrem agonia mortal quando os meus adversários zombam de mi
 ###### 11 
 Por que você está assim tão triste, ó minha alma? Por que está assim tão perturbada dentro de mim? Ponha a sua esperança em Deus! Pois ainda o louvarei; ele é o meu Salvador e o meu Deus.
 
-***
 
-[[Slms 41|← Salmos 41]] | [[Salmos]] | [[Slms 43|Salmos 43 →]]

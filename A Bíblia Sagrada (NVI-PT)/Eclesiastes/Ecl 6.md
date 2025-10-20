@@ -1,8 +1,6 @@
 # Eclesiastes 6
 
-[[Ecl 5|← Eclesiastes 5]] | [[Eclesiastes]] | [[Ecl 7|Eclesiastes 7 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Quanto mais palavras, mais tolices, e sem nenhum proveito.
 ###### 12 
 Na verdade, quem sabe o que é bom para o homem, nos poucos dias de sua vida vazia, em que ele passa como uma sombra? Quem poderá contar-lhe o que acontecerá debaixo do sol depois que ele partir?
 
-***
 
-[[Ecl 5|← Eclesiastes 5]] | [[Eclesiastes]] | [[Ecl 7|Eclesiastes 7 →]]

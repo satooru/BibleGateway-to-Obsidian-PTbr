@@ -1,8 +1,6 @@
 # Atos 7
 
-[[Ats 6|← Atos 6]] | [[Atos]] | [[Ats 8|Atos 8 →]]
 
-***
 
 
 ###### 1 
@@ -185,6 +183,4 @@ Enquanto apedrejavam Estêvão, este orava: "Senhor Jesus, recebe o meu espírit
 ###### 60 
 Então caiu de joelhos e bradou: "Senhor, não os consideres culpados deste pecado". E, tendo dito isso, adormeceu.
 
-***
 
-[[Ats 6|← Atos 6]] | [[Atos]] | [[Ats 8|Atos 8 →]]

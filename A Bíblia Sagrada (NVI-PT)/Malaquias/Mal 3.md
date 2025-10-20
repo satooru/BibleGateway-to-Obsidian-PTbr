@@ -1,8 +1,6 @@
 # Malaquias 3
 
-[[Mal 2|← Malaquias 2]] | [[Malaquias]] | [[Mal 4|Malaquias 4 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Depois, aqueles que temiam o Senhor conversaram uns com os outros, e o Senhor os
 ###### 18 
 Então vocês verão novamente a diferença entre o justo e o ímpio, entre os que servem a Deus e os que não o servem.
 
-***
 
-[[Mal 2|← Malaquias 2]] | [[Malaquias]] | [[Mal 4|Malaquias 4 →]]

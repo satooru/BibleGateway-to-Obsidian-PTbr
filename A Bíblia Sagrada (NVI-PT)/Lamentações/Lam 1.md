@@ -1,8 +1,6 @@
 # Lamentações 1
 
-[[Lamentações]] | [[Lam 2|Lamentações 2 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Os meus lamentos têm sido ouvidos, mas não há ninguém que me console. Todos 
 ###### 22 
 Que toda a maldade deles seja conhecida diante de ti; faze com eles o que fizeste comigo por causa de todos os meus pecados. Os meus gemidos são muitos e o meu coração desfalece."
 
-***
 
-[[Lamentações]] | [[Lam 2|Lamentações 2 →]]

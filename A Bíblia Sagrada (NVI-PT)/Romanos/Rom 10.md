@@ -1,8 +1,6 @@
 # Romanos 10
 
-[[Rom 9|← Romanos 9]] | [[Romanos]] | [[Rom 11|Romanos 11 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ E Isaías diz ousadamente: "Fui achado por aqueles que não me procuravam; revel
 ###### 21 
 Mas a respeito de Israel, ele diz: "O tempo todo estendi as mãos a um povo desobediente e rebelde".
 
-***
 
-[[Rom 9|← Romanos 9]] | [[Romanos]] | [[Rom 11|Romanos 11 →]]

@@ -1,8 +1,6 @@
 # Zacarias 2
 
-[[Zac 1|← Zacarias 1]] | [[Zacarias]] | [[Zac 3|Zacarias 3 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ O Senhor herdará Judá como sua propriedade na terra santa e escolherá de novo
 ###### 13 
 Aquietem-se todos perante o Senhor, porque ele se levantou de sua santa habitação".
 
-***
 
-[[Zac 1|← Zacarias 1]] | [[Zacarias]] | [[Zac 3|Zacarias 3 →]]

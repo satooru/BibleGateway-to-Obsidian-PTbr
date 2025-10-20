@@ -1,8 +1,6 @@
 # Jeremias 14
 
-[[Jer 13|← Jeremias 13]] | [[Jeremias]] | [[Jer 15|Jeremias 15 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Por amor do teu nome não nos desprezes; não desonres o teu trono glorioso. Lem
 ###### 22 
 Entre os ídolos inúteis das nações, existe algum que possa trazer chuva? Podem os céus, por si mesmos, produzir chuvas copiosas? Somente tu o podes, Senhor, nosso Deus! Portanto, a nossa esperança está em ti, pois tu fazes todas essas coisas.
 
-***
 
-[[Jer 13|← Jeremias 13]] | [[Jeremias]] | [[Jer 15|Jeremias 15 →]]

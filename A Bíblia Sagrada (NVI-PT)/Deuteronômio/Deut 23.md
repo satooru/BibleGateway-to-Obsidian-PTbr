@@ -1,8 +1,6 @@
 # Deuteronômio 23
 
-[[Deut 22|← Deuteronômio 22]] | [[Deuteronômio]] | [[Deut 24|Deuteronômio 24 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Faça tudo para cumprir o que os seus lábios prometeram, pois com a sua própri
 ###### 25 
 Se entrarem na plantação de trigo do seu próximo, poderão apanhar espigas com as mãos, mas nunca usem foice para ceifar o trigo do seu próximo.
 
-***
 
-[[Deut 22|← Deuteronômio 22]] | [[Deuteronômio]] | [[Deut 24|Deuteronômio 24 →]]

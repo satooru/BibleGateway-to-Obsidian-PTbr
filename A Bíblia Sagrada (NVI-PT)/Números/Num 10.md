@@ -1,8 +1,6 @@
 # Números 10
 
-[[Num 9|← Números 9]] | [[Números]] | [[Num 11|Números 11 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Sempre que a arca partia, Moisés dizia: "Levanta-te, ó Senhor! Sejam espalhado
 ###### 36 
 Sempre que a arca parava, ele dizia: "Volta, ó Senhor, para os incontáveis milhares de Israel".
 
-***
 
-[[Num 9|← Números 9]] | [[Números]] | [[Num 11|Números 11 →]]

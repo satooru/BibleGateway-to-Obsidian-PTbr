@@ -1,8 +1,6 @@
 # Romanos 13
 
-[[Rom 12|← Romanos 12]] | [[Romanos]] | [[Rom 14|Romanos 14 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Comportemo-nos com decência, como quem age à luz do dia, não em orgias e bebe
 ###### 14 
 Ao contrário, revistam-se do Senhor Jesus Cristo, e não fiquem premeditando como satisfazer os desejos da carne.
 
-***
 
-[[Rom 12|← Romanos 12]] | [[Romanos]] | [[Rom 14|Romanos 14 →]]

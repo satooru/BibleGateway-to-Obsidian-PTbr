@@ -1,8 +1,6 @@
 # Levítico 23
 
-[[Lev 22|← Levítico 22]] | [[Levítico]] | [[Lev 24|Levítico 24 →]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ para que os descendentes de vocês saibam que eu fiz os israelitas morarem em te
 ###### 44 
 Assim anunciou Moisés aos israelitas as festas fixas do Senhor.
 
-***
 
-[[Lev 22|← Levítico 22]] | [[Levítico]] | [[Lev 24|Levítico 24 →]]

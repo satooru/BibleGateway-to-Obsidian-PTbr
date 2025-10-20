@@ -1,8 +1,6 @@
 # Provérbios 6
 
-[[Prov 5|← Provérbios 5]] | [[Provérbios]] | [[Prov 7|Provérbios 7 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ pois o ciúme desperta a fúria do marido, que não terá misericórdia quando s
 ###### 35 
 Não aceitará nenhuma compensação; os melhores presentes não o acalmarão.
 
-***
 
-[[Prov 5|← Provérbios 5]] | [[Provérbios]] | [[Prov 7|Provérbios 7 →]]

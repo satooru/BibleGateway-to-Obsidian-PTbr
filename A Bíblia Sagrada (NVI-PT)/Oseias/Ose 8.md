@@ -1,8 +1,6 @@
 # Oseias 8
 
-[[Ose 7|← Oseias 7]] | [[Oseias]] | [[Ose 9|Oseias 9 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Eles oferecem sacrifícios e comem a carne, mas o Senhor não se agrada deles. D
 ###### 14 
 Israel esqueceu o seu Criador e construiu palácios; Judá fortificou muitas cidades. Mas sobre as suas cidades enviarei fogo que consumirá suas fortalezas."
 
-***
 
-[[Ose 7|← Oseias 7]] | [[Oseias]] | [[Ose 9|Oseias 9 →]]

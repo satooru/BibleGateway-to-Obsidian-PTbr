@@ -1,8 +1,6 @@
 # Hebreus 9
 
-[[Hebr 8|← Hebreus 8]] | [[Hebreus]] | [[Hebr 10|Hebreus 10 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Da mesma forma, como o homem está destinado a morrer uma só vez e depois disso
 ###### 28 
 assim também Cristo foi oferecido em sacrifício uma única vez, para tirar os pecados de muitos; e aparecerá segunda vez, não para tirar o pecado, mas para trazer salvação aos que o aguardam.
 
-***
 
-[[Hebr 8|← Hebreus 8]] | [[Hebreus]] | [[Hebr 10|Hebreus 10 →]]

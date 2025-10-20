@@ -1,8 +1,6 @@
 # Juízes 8
 
-[[Juízes 7|← Juízes 7]] | [[Juízes]] | [[Juízes 9|Juízes 9 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ não se lembraram do Senhor, o seu Deus, que os tinha livrado das mãos dos seus
 ###### 35 
 Também não foram bondosos com a família de Jerubaal, isto é, Gideão, pois não reconheceram todo o bem que ele tinha feito a Israel.
 
-***
 
-[[Juízes 7|← Juízes 7]] | [[Juízes]] | [[Juízes 9|Juízes 9 →]]

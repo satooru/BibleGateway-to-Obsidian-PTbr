@@ -1,8 +1,6 @@
 # 2 Reis 2
 
-[[2 Reis 1|← 2 Reis 1]] | [[2 Reis]] | [[2 Reis 3|2 Reis 3 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Voltando-se, olhou para eles e os amaldiçoou em nome do Senhor. Então, duas ur
 ###### 25 
 De Betel prosseguiu até o monte Carmelo e dali voltou a Samaria.
 
-***
 
-[[2 Reis 1|← 2 Reis 1]] | [[2 Reis]] | [[2 Reis 3|2 Reis 3 →]]

@@ -1,8 +1,6 @@
 # Lucas 16
 
-[[Luc 15|← Lucas 15]] | [[Lucas]] | [[Luc 17|Lucas 17 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ pois tenho cinco irmãos. Deixa que ele os avise, a fim de que eles não venham 
 ###### 31 
 "Abraão respondeu: 'Se não ouvem a Moisés e aos Profetas, tampouco se deixarão convencer, ainda que ressuscite alguém dentre os mortos'".
 
-***
 
-[[Luc 15|← Lucas 15]] | [[Lucas]] | [[Luc 17|Lucas 17 →]]

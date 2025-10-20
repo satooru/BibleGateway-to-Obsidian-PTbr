@@ -1,8 +1,6 @@
 # João 1
 
-[[João]] | [[Jo 2|João 2 →]]
 
-***
 
 
 ###### 1 
@@ -158,6 +156,4 @@ Jesus disse: "Você crê porque eu disse que o vi debaixo da figueira. Você ver
 ###### 51 
 E então acrescentou: "Digo-lhes a verdade: Vocês verão o céu aberto e os anjos de Deus subindo e descendo sobre o Filho do homem".
 
-***
 
-[[João]] | [[Jo 2|João 2 →]]

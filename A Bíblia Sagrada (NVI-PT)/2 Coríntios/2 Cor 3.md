@@ -1,8 +1,6 @@
 # 2 Coríntios 3
 
-[[2 Cor 2|← 2 Coríntios 2]] | [[2 Coríntios]] | [[2 Cor 4|2 Coríntios 4 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Ora, o Senhor é o Espírito e, onde está o Espírito do Senhor, ali há liberd
 ###### 18 
 E todos nós, que com a face descoberta contemplamos a glória do Senhor, segundo a sua imagem estamos sendo transformados com glória cada vez maior, a qual vem do Senhor, que é o Espírito.
 
-***
 
-[[2 Cor 2|← 2 Coríntios 2]] | [[2 Coríntios]] | [[2 Cor 4|2 Coríntios 4 →]]

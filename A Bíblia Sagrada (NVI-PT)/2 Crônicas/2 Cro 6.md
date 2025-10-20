@@ -1,8 +1,6 @@
 # 2 Crônicas 6
 
-[[2 Cro 5|← 2 Crônicas 5]] | [[2 Crônicas]] | [[2 Cro 7|2 Crônicas 7 →]]
 
-***
 
 
 ###### 1 
@@ -131,6 +129,4 @@ então, dos céus, lugar da tua habitação, ouve a sua oração e a sua súplic
 ###### 42 
 Ó Senhor, ó Deus, não rejeites o teu ungido. Lembra-te da fidelidade prometida a teu servo Davi".
 
-***
 
-[[2 Cro 5|← 2 Crônicas 5]] | [[2 Crônicas]] | [[2 Cro 7|2 Crônicas 7 →]]

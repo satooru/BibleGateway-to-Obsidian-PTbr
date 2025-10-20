@@ -1,8 +1,6 @@
 # Salmos 15
 
-[[Slms 14|← Salmos 14]] | [[Salmos]] | [[Slms 16|Salmos 16 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ que rejeita quem merece desprezo, mas honra os que temem o Senhor, que mantém a
 ###### 5 
 que não empresta o seu dinheiro visando lucro nem aceita suborno contra o inocente. Quem assim procede nunca será abalado!
 
-***
 
-[[Slms 14|← Salmos 14]] | [[Salmos]] | [[Slms 16|Salmos 16 →]]

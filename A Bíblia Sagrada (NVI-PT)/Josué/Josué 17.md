@@ -1,8 +1,6 @@
 # Josué 17
 
-[[Josué 16|← Josué 16]] | [[Josué]] | [[Josué 18|Josué 18 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Josué, porém, disse à tribo de José, a Efraim e a Manassés: "Vocês são nu
 ###### 18 
 Os montes cobertos de floresta serão de vocês. Limpem o terreno, e será de vocês, até os seus limites mais distantes. Embora os cananeus possuam carros de ferro e sejam fortes, vocês poderão expulsá-los".
 
-***
 
-[[Josué 16|← Josué 16]] | [[Josué]] | [[Josué 18|Josué 18 →]]

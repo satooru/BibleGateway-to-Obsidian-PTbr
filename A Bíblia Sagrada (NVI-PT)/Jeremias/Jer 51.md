@@ -1,8 +1,6 @@
 # Jeremias 51
 
-[[Jer 50|← Jeremias 50]] | [[Jeremias]] | [[Jer 52|Jeremias 52 →]]
 
-***
 
 
 ###### 1 
@@ -197,6 +195,4 @@ Quando você terminar de ler este rolo, amarre nele uma pedra e atire-o no Eufra
 ###### 64 
 Então diga: Assim Babilônia afundará para não mais se erguer, por causa da desgraça que trarei sobre ela. E seu povo cairá". Aqui terminam as palavras de Jeremias.
 
-***
 
-[[Jer 50|← Jeremias 50]] | [[Jeremias]] | [[Jer 52|Jeremias 52 →]]

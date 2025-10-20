@@ -1,8 +1,6 @@
 # Gênesis 40
 
-[[Gen 39|← Gênesis 39]] | [[Gênesis]] | [[Gen 41|Gênesis 41 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ mas ao chefe dos padeiros mandou enforcar, como José lhes dissera em sua interp
 ###### 23 
 O chefe dos copeiros, porém, não se lembrou de José; ao contrário, esqueceu-se dele.
 
-***
 
-[[Gen 39|← Gênesis 39]] | [[Gênesis]] | [[Gen 41|Gênesis 41 →]]

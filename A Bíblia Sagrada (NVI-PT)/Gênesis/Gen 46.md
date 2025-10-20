@@ -1,8 +1,6 @@
 # Gênesis 46
 
-[[Gen 45|← Gênesis 45]] | [[Gênesis]] | [[Gen 47|Gênesis 47 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Quando o faraó mandar chamá-los e perguntar: 'Em que vocês trabalham?',
 ###### 34 
 respondam-lhe assim: 'Teus servos criam rebanhos desde pequenos, como o fizeram nossos antepassados'. Assim lhes será permitido habitar na região de Gósen, pois todos os pastores são desprezados pelos egípcios".
 
-***
 
-[[Gen 45|← Gênesis 45]] | [[Gênesis]] | [[Gen 47|Gênesis 47 →]]

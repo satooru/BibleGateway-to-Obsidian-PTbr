@@ -1,8 +1,6 @@
 # Ezequiel 27
 
-[[Ezeq 26|← Ezequiel 26]] | [[Ezequiel]] | [[Ezeq 28|Ezequiel 28 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Todos os que moram nas regiões litorâneas estão chocados com o que aconteceu 
 ###### 36 
 Os mercadores entre as nações gritam de medo ao vê-la; chegou o seu terrível fim, e você não mais existirá".
 
-***
 
-[[Ezeq 26|← Ezequiel 26]] | [[Ezequiel]] | [[Ezeq 28|Ezequiel 28 →]]

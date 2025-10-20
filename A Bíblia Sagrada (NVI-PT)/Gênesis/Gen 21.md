@@ -1,8 +1,6 @@
 # Gênesis 21
 
-[[Gen 20|← Gênesis 20]] | [[Gênesis]] | [[Gen 22|Gênesis 22 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Abraão, por sua vez, plantou uma tamargueira em Berseba e ali invocou o nome do
 ###### 34 
 E morou Abraão na terra dos filisteus por longo tempo.
 
-***
 
-[[Gen 20|← Gênesis 20]] | [[Gênesis]] | [[Gen 22|Gênesis 22 →]]

@@ -1,8 +1,6 @@
 # Lucas 20
 
-[[Luc 19|← Lucas 19]] | [[Lucas]] | [[Luc 21|Lucas 21 →]]
 
-***
 
 
 ###### 1 
@@ -146,6 +144,4 @@ Estando todo o povo a ouvi-lo, Jesus disse aos seus discípulos:
 ###### 47 
 Eles devoram as casas das viúvas, e, para disfarçar, fazem longas orações. Esses homens serão punidos com maior rigor!"
 
-***
 
-[[Luc 19|← Lucas 19]] | [[Lucas]] | [[Luc 21|Lucas 21 →]]

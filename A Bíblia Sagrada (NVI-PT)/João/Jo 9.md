@@ -1,8 +1,6 @@
 # João 9
 
-[[Jo 8|← João 8]] | [[João]] | [[Jo 10|João 10 →]]
 
-***
 
 
 ###### 1 
@@ -128,6 +126,4 @@ Alguns fariseus que estavam com ele ouviram-no dizer isso e perguntaram: "Acaso 
 ###### 41 
 Disse Jesus: "Se vocês fossem cegos, não seriam culpados de pecado; mas agora que dizem que podem ver, a culpa de vocês permanece.
 
-***
 
-[[Jo 8|← João 8]] | [[João]] | [[Jo 10|João 10 →]]

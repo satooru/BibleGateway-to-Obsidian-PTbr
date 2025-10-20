@@ -1,8 +1,6 @@
 # Isaías 64
 
-[[Isa 63|← Isaías 63]] | [[Isaías]] | [[Isa 65|Isaías 65 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ O nosso templo santo e glorioso, onde os nossos antepassados te louvavam, foi de
 ###### 12 
 E depois disso tudo, Senhor, ainda irás te conter? Ficarás calado e nos castigarás além da conta?
 
-***
 
-[[Isa 63|← Isaías 63]] | [[Isaías]] | [[Isa 65|Isaías 65 →]]

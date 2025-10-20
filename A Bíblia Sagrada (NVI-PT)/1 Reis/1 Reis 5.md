@@ -1,8 +1,6 @@
 # 1 Reis 5
 
-[[1 Reis 4|← 1 Reis 4]] | [[1 Reis]] | [[1 Reis 6|1 Reis 6 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Por ordem do rei retiravam da pedreira grandes blocos de pedra de ótima qualida
 ###### 18 
 Os construtores de Salomão e de Hirão e os homens de Gebal cortavam e preparavam a madeira e as pedras para a construção do templo.
 
-***
 
-[[1 Reis 4|← 1 Reis 4]] | [[1 Reis]] | [[1 Reis 6|1 Reis 6 →]]

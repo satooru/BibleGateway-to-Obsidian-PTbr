@@ -1,8 +1,6 @@
 # Isaías 66
 
-[[Isa 65|← Isaías 65]] | [[Isaías]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ De uma lua nova a outra e de um sábado a outro, toda a humanidade virá e se in
 ###### 24 
 "Sairão e verão os cadáveres dos que se rebelaram contra mim; o verme destes não morrerá, e o seu fogo não se apagará, e causarão repugnância a toda a humanidade."
 
-***
 
-[[Isa 65|← Isaías 65]] | [[Isaías]]

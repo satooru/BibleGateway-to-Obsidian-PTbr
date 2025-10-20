@@ -1,8 +1,6 @@
 # Ester 8
 
-[[Estr 7|← Ester 7]] | [[Ester]] | [[Estr 9|Ester 9 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Para os judeus foi uma ocasião de felicidade, alegria, júbilo e honra.
 ###### 17 
 Em cada província e em cada cidade, onde quer que chegasse o decreto do rei, havia alegria e júbilo entre os judeus, com banquetes e festas. Muitos que pertenciam a outros povos do reino tornaram-se judeus, porque o temor dos judeus tinha se apoderado deles.
 
-***
 
-[[Estr 7|← Ester 7]] | [[Ester]] | [[Estr 9|Ester 9 →]]

@@ -1,8 +1,6 @@
 # Deuteronômio 21
 
-[[Deut 20|← Deuteronômio 20]] | [[Deuteronômio]] | [[Deut 22|Deuteronômio 22 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Então todos os homens da cidade o apedrejarão até a morte. Eliminem o mal do 
 ###### 23 
 não deixem o corpo no madeiro durante a noite. Enterrem-no naquele mesmo dia, porque qualquer que for pendurado num madeiro está debaixo da maldição de Deus. Não contaminem a terra que o Senhor, o seu Deus, lhes dá por herança.
 
-***
 
-[[Deut 20|← Deuteronômio 20]] | [[Deuteronômio]] | [[Deut 22|Deuteronômio 22 →]]

@@ -1,8 +1,6 @@
 # Atos 1
 
-[[Atos]] | [[Ats 2|Atos 2 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ para assumir este ministério apostólico que Judas abandonou, indo para o lugar
 ###### 26 
 Então tiraram sortes, e a sorte caiu sobre Matias; assim, ele foi acrescentado aos onze apóstolos.
 
-***
 
-[[Atos]] | [[Ats 2|Atos 2 →]]

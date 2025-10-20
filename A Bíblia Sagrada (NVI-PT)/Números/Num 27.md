@@ -1,8 +1,6 @@
 # Números 27
 
-[[Num 26|← Números 26]] | [[Números]] | [[Num 28|Números 28 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Moisés fez como o Senhor lhe ordenou. Chamou Josué e o apresentou ao sacerdote
 ###### 23 
 Impôs as mãos sobre ele e o comissionou. Tudo conforme o Senhor tinha dito por meio de Moisés.
 
-***
 
-[[Num 26|← Números 26]] | [[Números]] | [[Num 28|Números 28 →]]

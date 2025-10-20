@@ -1,8 +1,6 @@
 # Salmos 48
 
-[[Slms 47|← Salmos 47]] | [[Salmos]] | [[Slms 49|Salmos 49 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ observem bem as suas muralhas, examinem as suas cidadelas, para que vocês falem
 ###### 14 
 que este Deus é o nosso Deus para todo o sempre; ele será o nosso guia até o fim.
 
-***
 
-[[Slms 47|← Salmos 47]] | [[Salmos]] | [[Slms 49|Salmos 49 →]]

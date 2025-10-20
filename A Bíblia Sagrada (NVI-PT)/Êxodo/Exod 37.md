@@ -1,8 +1,6 @@
 # Êxodo 37
 
-[[Exod 36|← Êxodo 36]] | [[Êxodo]] | [[Exod 38|Êxodo 38 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ e usou madeira de acácia para fazer as varas e revestiu-as de ouro.
 ###### 29 
 Fez ainda o óleo sagrado para as unções e o incenso puro e aromático, obra de perfumista.
 
-***
 
-[[Exod 36|← Êxodo 36]] | [[Êxodo]] | [[Exod 38|Êxodo 38 →]]

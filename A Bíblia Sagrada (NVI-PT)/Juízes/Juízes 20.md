@@ -1,8 +1,6 @@
 # Juízes 20
 
-[[Juízes 19|← Juízes 19]] | [[Juízes]] | [[Juízes 21|Juízes 21 →]]
 
-***
 
 
 ###### 1 
@@ -149,6 +147,4 @@ Seiscentos homens, porém, viraram as costas e fugiram para o deserto, para a ro
 ###### 48 
 Os israelitas voltaram a Benjamim e passaram todas as cidades à espada, matando inclusive os animais e tudo o que encontraram nelas. E incendiaram todas as cidades por onde passaram.
 
-***
 
-[[Juízes 19|← Juízes 19]] | [[Juízes]] | [[Juízes 21|Juízes 21 →]]

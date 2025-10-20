@@ -1,8 +1,6 @@
 # 1 Pedro 4
 
-[[1 Ped 3|← 1 Pedro 3]] | [[1 Pedro]] | [[1 Ped 5|1 Pedro 5 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ E, "se ao justo é difícil ser salvo, que será do ímpio e pecador?"
 ###### 19 
 Por isso mesmo, aqueles que sofrem de acordo com a vontade de Deus devem confiar sua vida ao seu fiel Criador e praticar o bem.
 
-***
 
-[[1 Ped 3|← 1 Pedro 3]] | [[1 Pedro]] | [[1 Ped 5|1 Pedro 5 →]]

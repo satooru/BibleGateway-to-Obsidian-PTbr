@@ -1,8 +1,6 @@
 # Isaías 53
 
-[[Isa 52|← Isaías 52]] | [[Isaías]] | [[Isa 54|Isaías 54 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Depois do sofrimento de sua alma, ele verá a luz e ficará satisfeito; pelo seu
 ###### 12 
 Por isso eu lhe darei uma porção entre os grandes, e ele dividirá os despojos com os fortes, porquanto ele derramou sua vida até a morte, e foi contado entre os transgressores. Pois ele levou o pecado de muitos, e pelos transgressores intercedeu.
 
-***
 
-[[Isa 52|← Isaías 52]] | [[Isaías]] | [[Isa 54|Isaías 54 →]]

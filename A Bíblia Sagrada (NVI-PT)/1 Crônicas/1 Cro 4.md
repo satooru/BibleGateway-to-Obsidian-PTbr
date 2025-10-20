@@ -1,8 +1,6 @@
 # 1 Crônicas 4
 
-[[1 Cro 3|← 1 Crônicas 3]] | [[1 Crônicas]] | [[1 Cro 5|1 Crônicas 5 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ E quinhentos desses simeonitas, liderados por Pelatias, Nearias, Refaías e Uzie
 ###### 43 
 Eles mataram o restante dos amalequitas que tinha escapado, e ali vivem até hoje.
 
-***
 
-[[1 Cro 3|← 1 Crônicas 3]] | [[1 Crônicas]] | [[1 Cro 5|1 Crônicas 5 →]]

@@ -1,8 +1,6 @@
 # 2 Reis 12
 
-[[2 Reis 11|← 2 Reis 11]] | [[2 Reis]] | [[2 Reis 13|2 Reis 13 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Dois de seus oficiais conspiraram contra ele e o assassinaram em Bete-Milo, no c
 ###### 21 
 Os oficiais que o assassinaram foram Jozabade, filho de Simeate, e Jeozabade, filho de Somer. Ele morreu e foi sepultado junto aos seus antepassados na Cidade de Davi. E seu filho Amazias foi o seu sucessor.
 
-***
 
-[[2 Reis 11|← 2 Reis 11]] | [[2 Reis]] | [[2 Reis 13|2 Reis 13 →]]

@@ -1,8 +1,6 @@
 # Jeremias 37
 
-[[Jer 36|← Jeremias 36]] | [[Jeremias]] | [[Jer 38|Jeremias 38 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Mas, agora, ó rei, meu senhor, escute-me, por favor. Permita-me apresentar-lhe 
 ###### 21 
 Então o rei Zedequias deu ordens para que Jeremias fosse colocado no pátio da guarda e que diariamente recebesse pão da rua dos padeiros, enquanto houvesse pão na cidade. Assim Jeremias permaneceu no pátio da guarda.
 
-***
 
-[[Jer 36|← Jeremias 36]] | [[Jeremias]] | [[Jer 38|Jeremias 38 →]]

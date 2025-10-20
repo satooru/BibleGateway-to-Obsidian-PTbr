@@ -1,8 +1,6 @@
 # Neemias 8
 
-[[Nee 7|← Neemias 7]] | [[Neemias]] | [[Nee 9|Neemias 9 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Todos os que tinham voltado do exílio construíram tendas e moraram nelas. Desd
 ###### 18 
 Dia após dia, desde o primeiro até o último dia da festa, Esdras leu o Livro da Lei de Deus. Eles celebraram a festa durante sete dias, e no oitavo dia, conforme o ritual, houve uma reunião solene.
 
-***
 
-[[Nee 7|← Neemias 7]] | [[Neemias]] | [[Nee 9|Neemias 9 →]]

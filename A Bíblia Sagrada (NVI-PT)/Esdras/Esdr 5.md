@@ -1,8 +1,6 @@
 # Esdras 5
 
-[[Esdr 4|← Esdras 4]] | [[Esdras]] | [[Esdr 6|Esdras 6 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Então Sesbazar veio e lançou os alicerces do templo de Deus em Jerusalém. Des
 ###### 17 
 "Agora, se for do agrado do rei, que se faça uma pesquisa nos arquivos reais da Babilônia para verificar se o rei Ciro de fato emitiu um decreto ordenando a reconstrução da casa de Deus em Jerusalém. Aguardamos do rei a decisão sobre o assunto".
 
-***
 
-[[Esdr 4|← Esdras 4]] | [[Esdras]] | [[Esdr 6|Esdras 6 →]]

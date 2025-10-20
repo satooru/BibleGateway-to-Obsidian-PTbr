@@ -1,8 +1,6 @@
 # Neemias 3
 
-[[Nee 2|← Neemias 2]] | [[Neemias]] | [[Nee 4|Neemias 4 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Depois dele, Malquias, um ourives, fez os reparos do muro até a casa dos servos
 ###### 32 
 e entre a sala acima da esquina e a porta das Ovelhas os ourives e os comerciantes fizeram os reparos.
 
-***
 
-[[Nee 2|← Neemias 2]] | [[Neemias]] | [[Nee 4|Neemias 4 →]]

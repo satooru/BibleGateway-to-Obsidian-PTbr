@@ -1,8 +1,6 @@
 # Números 18
 
-[[Num 17|← Números 17]] | [[Números]] | [[Num 19|Números 19 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Vocês e suas famílias poderão comer dessa porção em qualquer lugar, pois é
 ###### 32 
 Ao apresentarem a melhor parte, vocês não se tornarão culpados e não profanarão as ofertas sagradas dos israelitas, para que não morram".
 
-***
 
-[[Num 17|← Números 17]] | [[Números]] | [[Num 19|Números 19 →]]

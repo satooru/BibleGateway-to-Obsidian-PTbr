@@ -1,8 +1,6 @@
 # 1 Reis 14
 
-[[1 Reis 13|← 1 Reis 13]] | [[1 Reis]] | [[1 Reis 15|1 Reis 15 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Houve guerra constante entre Roboão e Jeroboão.
 ###### 31 
 Roboão descansou com os seus antepassados e foi sepultado com eles na Cidade de Davi. Sua mãe, uma amonita, chamava-se Naamá. E o seu filho Abias foi o seu sucessor.
 
-***
 
-[[1 Reis 13|← 1 Reis 13]] | [[1 Reis]] | [[1 Reis 15|1 Reis 15 →]]

@@ -1,8 +1,6 @@
 # Salmos 40
 
-[[Slms 39|← Salmos 39]] | [[Salmos]] | [[Slms 41|Salmos 41 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Mas regozijem-se e alegrem-se em ti todos os que te buscam; digam sempre aqueles
 ###### 17 
 Quanto a mim, sou pobre e necessitado, mas o Senhor preocupa-se comigo. Tu és o meu socorro e o meu libertador; meu Deus, não te demores!
 
-***
 
-[[Slms 39|← Salmos 39]] | [[Salmos]] | [[Slms 41|Salmos 41 →]]

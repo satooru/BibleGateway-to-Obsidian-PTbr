@@ -1,8 +1,6 @@
 # 1 Crônicas 1
 
-[[1 Crônicas]] | [[1 Cro 2|1 Crônicas 2 →]]
 
-***
 
 
 ###### 1 
@@ -167,6 +165,4 @@ Quenaz, Temã, Mibzar,
 ###### 54 
 Magdiel e Irã. Foram esses os chefes de Edom.
 
-***
 
-[[1 Crônicas]] | [[1 Cro 2|1 Crônicas 2 →]]

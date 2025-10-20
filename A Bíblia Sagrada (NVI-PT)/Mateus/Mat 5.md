@@ -1,8 +1,6 @@
 # Mateus 5
 
-[[Mat 4|← Mateus 4]] | [[Mateus]] | [[Mat 6|Mateus 6 →]]
 
-***
 
 
 ###### 1 
@@ -149,6 +147,4 @@ E se saudarem apenas os seus irmãos, o que estarão fazendo de mais? Até os pa
 ###### 48 
 Portanto, sejam perfeitos como perfeito é o Pai celestial de vocês.
 
-***
 
-[[Mat 4|← Mateus 4]] | [[Mateus]] | [[Mat 6|Mateus 6 →]]

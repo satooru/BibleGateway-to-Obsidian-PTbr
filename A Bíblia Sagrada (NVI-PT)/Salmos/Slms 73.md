@@ -1,8 +1,6 @@
 # Salmos 73
 
-[[Slms 72|← Salmos 72]] | [[Salmos]] | [[Slms 74|Salmos 74 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Os que te abandonam sem dúvida perecerão; tu destróis todos os infiéis.
 ###### 28 
 Mas, para mim, bom é estar perto de Deus; fiz do Soberano Senhor o meu refúgio; proclamarei todos os teus feitos.
 
-***
 
-[[Slms 72|← Salmos 72]] | [[Salmos]] | [[Slms 74|Salmos 74 →]]

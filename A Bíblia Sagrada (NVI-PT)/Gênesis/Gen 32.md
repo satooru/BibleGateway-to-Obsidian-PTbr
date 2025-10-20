@@ -1,8 +1,6 @@
 # Gênesis 32
 
-[[Gen 31|← Gênesis 31]] | [[Gênesis]] | [[Gen 33|Gênesis 33 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Ao nascer do sol atravessou Peniel, mancando por causa da coxa.
 ###### 32 
 Por isso, até o dia de hoje, os israelitas não comem o músculo ligado à articulação do quadril, porque nesse músculo Jacó foi ferido.
 
-***
 
-[[Gen 31|← Gênesis 31]] | [[Gênesis]] | [[Gen 33|Gênesis 33 →]]

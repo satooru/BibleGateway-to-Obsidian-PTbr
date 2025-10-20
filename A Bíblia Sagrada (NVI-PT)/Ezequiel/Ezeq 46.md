@@ -1,8 +1,6 @@
 # Ezequiel 46
 
-[[Ezeq 45|← Ezequiel 45]] | [[Ezequiel]] | [[Ezeq 47|Ezequiel 47 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Em volta de cada um dos quatro pátios, pelo lado de dentro, havia uma saliênci
 ###### 24 
 Ele me disse: "Estas são as cozinhas onde aqueles que ministram no templo cozinharão os sacrifícios do povo".
 
-***
 
-[[Ezeq 45|← Ezequiel 45]] | [[Ezequiel]] | [[Ezeq 47|Ezequiel 47 →]]

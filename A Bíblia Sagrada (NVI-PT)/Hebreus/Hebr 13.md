@@ -1,8 +1,6 @@
 # Hebreus 13
 
-[[Hebr 12|← Hebreus 12]] | [[Hebreus]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Saúdem a todos os seus líderes e a todos os santos. Os da Itália lhes enviam 
 ###### 25 
 A graça seja com todos vocês.
 
-***
 
-[[Hebr 12|← Hebreus 12]] | [[Hebreus]]

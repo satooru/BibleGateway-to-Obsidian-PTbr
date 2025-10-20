@@ -1,8 +1,6 @@
 # Juízes 21
 
-[[Juízes 20|← Juízes 20]] | [[Juízes]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Na mesma ocasião os israelitas saíram daquele local e voltaram para as suas tr
 ###### 25 
 Naquela época não havia rei em Israel; cada um fazia o que lhe parecia certo.
 
-***
 
-[[Juízes 20|← Juízes 20]] | [[Juízes]]

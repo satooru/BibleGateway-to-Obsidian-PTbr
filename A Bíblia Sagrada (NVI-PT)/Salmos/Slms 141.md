@@ -1,8 +1,6 @@
 # Salmos 141
 
-[[Slms 140|← Salmos 140]] | [[Salmos]] | [[Slms 142|Salmos 142 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Guarda-me das armadilhas que prepararam contra mim, das ciladas dos que praticam
 ###### 10 
 Caiam os ímpios em sua própria rede, enquanto eu escapo ileso.
 
-***
 
-[[Slms 140|← Salmos 140]] | [[Salmos]] | [[Slms 142|Salmos 142 →]]

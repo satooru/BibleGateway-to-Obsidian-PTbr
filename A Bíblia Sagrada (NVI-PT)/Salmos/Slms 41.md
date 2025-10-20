@@ -1,8 +1,6 @@
 # Salmos 41
 
-[[Slms 40|← Salmos 40]] | [[Salmos]] | [[Slms 42|Salmos 42 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Por causa da minha integridade me susténs e me pões na tua presença para semp
 ###### 13 
 Louvado seja o Senhor, o Deus de Israel, de eternidade a eternidade! Amém e amém!
 
-***
 
-[[Slms 40|← Salmos 40]] | [[Salmos]] | [[Slms 42|Salmos 42 →]]

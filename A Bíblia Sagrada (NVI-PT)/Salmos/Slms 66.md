@@ -1,8 +1,6 @@
 # Salmos 66
 
-[[Slms 65|← Salmos 65]] | [[Salmos]] | [[Slms 67|Salmos 67 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ mas Deus me ouviu, deu atenção à oração que lhe dirigi.
 ###### 20 
 Louvado seja Deus, que não rejeitou a minha oração nem afastou de mim o seu amor!
 
-***
 
-[[Slms 65|← Salmos 65]] | [[Salmos]] | [[Slms 67|Salmos 67 →]]

@@ -1,8 +1,6 @@
 # Ester 7
 
-[[Estr 6|← Ester 6]] | [[Ester]] | [[Estr 8|Ester 8 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ E um deles, chamado Harbona, que estava a serviço do rei, disse: "Há uma forca
 ###### 10 
 Assim Hamã morreu na forca que tinha preparado para Mardoqueu; e a ira do rei se acalmou.
 
-***
 
-[[Estr 6|← Ester 6]] | [[Ester]] | [[Estr 8|Ester 8 →]]

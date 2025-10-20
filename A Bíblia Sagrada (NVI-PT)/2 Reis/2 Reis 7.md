@@ -1,8 +1,6 @@
 # 2 Reis 7
 
-[[2 Reis 6|← 2 Reis 6]] | [[2 Reis]] | [[2 Reis 8|2 Reis 8 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ O oficial tinha contestado o homem de Deus perguntando: "Ainda que o Senhor abri
 ###### 20 
 E foi exatamente isso que lhe aconteceu, pois o povo o pisoteou junto à porta da cidade, e ele morreu.
 
-***
 
-[[2 Reis 6|← 2 Reis 6]] | [[2 Reis]] | [[2 Reis 8|2 Reis 8 →]]

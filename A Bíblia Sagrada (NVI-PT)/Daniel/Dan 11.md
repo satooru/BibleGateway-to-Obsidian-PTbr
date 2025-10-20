@@ -1,8 +1,6 @@
 # Daniel 11
 
-[[Dan 10|← Daniel 10]] | [[Daniel]] | [[Dan 12|Daniel 12 →]]
 
-***
 
 
 ###### 1 
@@ -140,6 +138,4 @@ Mas, informações provenientes do leste e do norte o deixarão alarmado, e irad
 ###### 45 
 Armará suas tendas reais entre os mares, no belo e santo monte. No entanto, ele chegará ao seu fim, e ninguém o socorrerá.
 
-***
 
-[[Dan 10|← Daniel 10]] | [[Daniel]] | [[Dan 12|Daniel 12 →]]

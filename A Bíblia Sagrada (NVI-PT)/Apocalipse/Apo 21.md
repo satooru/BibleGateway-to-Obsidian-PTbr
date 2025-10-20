@@ -1,8 +1,6 @@
 # Apocalipse 21
 
-[[Apo 20|← Apocalipse 20]] | [[Apocalipse]] | [[Apo 22|Apocalipse 22 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ A glória e a honra das nações lhe serão trazidas.
 ###### 27 
 Nela jamais entrará algo impuro, nem ninguém que pratique o que é vergonhoso ou enganoso, mas unicamente aqueles cujos nomes estão escritos no livro da vida do Cordeiro.
 
-***
 
-[[Apo 20|← Apocalipse 20]] | [[Apocalipse]] | [[Apo 22|Apocalipse 22 →]]

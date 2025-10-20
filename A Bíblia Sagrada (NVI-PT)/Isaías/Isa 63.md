@@ -1,8 +1,6 @@
 # Isaías 63
 
-[[Isa 62|← Isaías 62]] | [[Isaías]] | [[Isa 64|Isaías 64 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Por pouco tempo o teu povo possuiu o teu santo lugar; depois os nossos inimigos 
 ###### 19 
 Somos teus desde a antigüidade, mas aqueles tu não governaste; eles não foram chamados pelo teu nome.
 
-***
 
-[[Isa 62|← Isaías 62]] | [[Isaías]] | [[Isa 64|Isaías 64 →]]

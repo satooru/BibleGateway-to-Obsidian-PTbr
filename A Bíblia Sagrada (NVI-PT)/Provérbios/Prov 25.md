@@ -1,8 +1,6 @@
 # Provérbios 25
 
-[[Prov 24|← Provérbios 24]] | [[Provérbios]] | [[Prov 26|Provérbios 26 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Comer mel demais não é bom, nem é honroso buscar a própria honra.
 ###### 28 
 Como a cidade com seus muros derrubados, assim é quem não sabe dominar-se.
 
-***
 
-[[Prov 24|← Provérbios 24]] | [[Provérbios]] | [[Prov 26|Provérbios 26 →]]

@@ -1,8 +1,6 @@
 # Jeremias 4
 
-[[Jer 3|← Jeremias 3]] | [[Jeremias]] | [[Jer 5|Jeremias 5 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ O que você está fazendo, ó cidade devastada? Por que se veste de vermelho e s
 ###### 31 
 Ouvi um grito, como de mulher em trabalho de parto, como a agonia de uma mulher ao dar à luz o primeiro filho. É o grito da cidade de Sião, que está ofegante e estende as mãos, dizendo: "Ai de mim! Estou desfalecendo. Minha vida está nas mãos de assassinos!"
 
-***
 
-[[Jer 3|← Jeremias 3]] | [[Jeremias]] | [[Jer 5|Jeremias 5 →]]

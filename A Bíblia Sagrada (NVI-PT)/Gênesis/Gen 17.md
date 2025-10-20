@@ -1,8 +1,6 @@
 # Gênesis 17
 
-[[Gen 16|← Gênesis 16]] | [[Gênesis]] | [[Gen 18|Gênesis 18 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Abraão e seu filho Ismael foram circuncidados naquele mesmo dia.
 ###### 27 
 E com Abraão foram circuncidados todos os de sua casa, tanto os nascidos em casa como os comprados de estrangeiros.
 
-***
 
-[[Gen 16|← Gênesis 16]] | [[Gênesis]] | [[Gen 18|Gênesis 18 →]]

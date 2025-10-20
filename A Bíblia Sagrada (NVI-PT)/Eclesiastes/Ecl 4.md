@@ -1,8 +1,6 @@
 # Eclesiastes 4
 
-[[Ecl 3|← Eclesiastes 3]] | [[Eclesiastes]] | [[Ecl 5|Eclesiastes 5 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Percebi que, ainda assim, o povo que vivia debaixo do sol seguia o jovem, o suce
 ###### 16 
 O número dos que aderiram a ele era incontável. A geração seguinte, porém, não ficou satisfeita com o sucessor. Isso também não faz sentido, é correr atrás do vento.
 
-***
 
-[[Ecl 3|← Eclesiastes 3]] | [[Eclesiastes]] | [[Ecl 5|Eclesiastes 5 →]]

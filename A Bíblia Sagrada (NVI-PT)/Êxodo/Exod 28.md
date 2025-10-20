@@ -1,8 +1,6 @@
 # Êxodo 28
 
-[[Exod 27|← Êxodo 27]] | [[Êxodo]] | [[Exod 29|Êxodo 29 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Depois de vestir seu irmão Arão e os filhos dele, unja-os e consagre-os, para 
 ###### 43 
 Arão e seus filhos terão que vesti-los sempre que entrarem na Tenda do Encontro ou quando se aproximarem do altar para ministrar no Lugar Santo, para que não incorram em culpa e morram. "Este é um decreto perpétuo para Arão e para os seus descendentes.
 
-***
 
-[[Exod 27|← Êxodo 27]] | [[Êxodo]] | [[Exod 29|Êxodo 29 →]]

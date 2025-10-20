@@ -1,8 +1,6 @@
 # Salmos 58
 
-[[Slms 57|← Salmos 57]] | [[Salmos]] | [[Slms 59|Salmos 59 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Os justos se alegrarão quando forem vingados, quando banharem seus pés no sang
 ###### 11 
 Então os homens comentarão: "De fato os justos têm a sua recompensa; com certeza há um Deus que faz justiça na terra".
 
-***
 
-[[Slms 57|← Salmos 57]] | [[Salmos]] | [[Slms 59|Salmos 59 →]]

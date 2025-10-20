@@ -1,8 +1,6 @@
 # Números 19
 
-[[Num 18|← Números 18]] | [[Números]] | [[Num 20|Números 20 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Este é um decreto perpétuo para eles. "O homem que aspergir a água da purific
 ###### 22 
 Qualquer coisa na qual alguém que estiver impuro tocar se tornará impura, e qualquer pessoa que nela tocar ficará impura até o cair da tarde".
 
-***
 
-[[Num 18|← Números 18]] | [[Números]] | [[Num 20|Números 20 →]]

@@ -1,8 +1,6 @@
 # 1 Coríntios 1
 
-[[1 Coríntios]] | [[1 Cor 2|1 Coríntios 2 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ a fim de que ninguém se vanglorie diante dele.
 ###### 31 
 para que, como está escrito: "Quem se gloriar, glorie-se no Senhor".
 
-***
 
-[[1 Coríntios]] | [[1 Cor 2|1 Coríntios 2 →]]

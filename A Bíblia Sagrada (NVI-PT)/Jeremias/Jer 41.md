@@ -1,8 +1,6 @@
 # Jeremias 41
 
-[[Jer 40|← Jeremias 40]] | [[Jeremias]] | [[Jer 42|Jeremias 42 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ E eles prosseguiram, parando em Gerute-Quimã, perto de Belém, a caminho do Egi
 ###### 18 
 Queriam escapar dos babilônios. Estavam com medo porque Ismael, filho de Netanias, tinha matado Gedalias, filho de Aicam, a quem o rei da Babilônia nomeara governador de Judá.
 
-***
 
-[[Jer 40|← Jeremias 40]] | [[Jeremias]] | [[Jer 42|Jeremias 42 →]]

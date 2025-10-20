@@ -1,8 +1,6 @@
 # Números 8
 
-[[Num 7|← Números 7]] | [[Números]] | [[Num 9|Números 9 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ mas aos cinqüenta anos deverão afastar-se do serviço regular e nele não mais
 ###### 26 
 Poderão ajudar seus companheiros de ofício na responsabilidade de cuidar da Tenda do Encontro, mas eles mesmos não deverão fazer o trabalho. Assim você designará as responsabilidades dos levitas".
 
-***
 
-[[Num 7|← Números 7]] | [[Números]] | [[Num 9|Números 9 →]]

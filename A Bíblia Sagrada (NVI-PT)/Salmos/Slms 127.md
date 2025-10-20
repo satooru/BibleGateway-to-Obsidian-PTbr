@@ -1,8 +1,6 @@
 # Salmos 127
 
-[[Slms 126|← Salmos 126]] | [[Salmos]] | [[Slms 128|Salmos 128 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ Como flechas nas mãos do guerreiro são os filhos nascidos na juventude.
 ###### 5 
 Como é feliz o homem que tem a sua aljava cheia deles! Não será humilhado quando enfrentar seus inimigos no tribunal.
 
-***
 
-[[Slms 126|← Salmos 126]] | [[Salmos]] | [[Slms 128|Salmos 128 →]]

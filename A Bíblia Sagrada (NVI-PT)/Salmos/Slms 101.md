@@ -1,8 +1,6 @@
 # Salmos 101
 
-[[Slms 100|← Salmos 100]] | [[Salmos]] | [[Slms 102|Salmos 102 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Quem pratica a fraude não habitará no meu santuário; o mentiroso não permane
 ###### 8 
 Cada manhã fiz calar todos os ímpios desta terra; eliminei todos os malfeitores da cidade do Senhor.
 
-***
 
-[[Slms 100|← Salmos 100]] | [[Salmos]] | [[Slms 102|Salmos 102 →]]

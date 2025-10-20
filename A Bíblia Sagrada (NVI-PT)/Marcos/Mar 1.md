@@ -1,8 +1,6 @@
 # Marcos 1
 
-[[Marcos]] | [[Mar 2|Marcos 2 →]]
 
-***
 
 
 ###### 1 
@@ -140,6 +138,4 @@ Em seguida Jesus o despediu, com uma severa advertência:
 ###### 45 
 Ele, porém, saiu e começou a tornar público o fato, espalhando a notícia. Por isso Jesus não podia mais entrar publicamente em nenhuma cidade, mas ficava fora, em lugares solitários. Todavia, assim mesmo vinha a ele gente de todas as partes.
 
-***
 
-[[Marcos]] | [[Mar 2|Marcos 2 →]]

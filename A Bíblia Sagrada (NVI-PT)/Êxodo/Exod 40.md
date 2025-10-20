@@ -1,8 +1,6 @@
 # Êxodo 40
 
-[[Exod 39|← Êxodo 39]] | [[Êxodo]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ mas se a nuvem não se erguia, eles não prosseguiam; só partiam no dia em que 
 ###### 38 
 De dia a nuvem do Senhor ficava sobre o tabernáculo, e de noite havia fogo na nuvem, à vista de toda a nação de Israel, em todas as suas viagens.
 
-***
 
-[[Exod 39|← Êxodo 39]] | [[Êxodo]]

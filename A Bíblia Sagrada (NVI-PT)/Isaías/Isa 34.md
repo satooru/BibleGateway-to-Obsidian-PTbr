@@ -1,8 +1,6 @@
 # Isaías 34
 
-[[Isa 33|← Isaías 33]] | [[Isaías]] | [[Isa 35|Isaías 35 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Procurem no livro do Senhor e leiam: Nenhum desses animais estará faltando; nen
 ###### 17 
 Ele designa as porções de cada um; sua mão as distribui por medida. Eles se apossarão delas para sempre, e ali habitarão de geração em geração.
 
-***
 
-[[Isa 33|← Isaías 33]] | [[Isaías]] | [[Isa 35|Isaías 35 →]]

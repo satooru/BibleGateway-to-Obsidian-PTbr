@@ -1,8 +1,6 @@
 # Salmos 55
 
-[[Slms 54|← Salmos 54]] | [[Salmos]] | [[Slms 56|Salmos 56 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Entregue suas preocupações ao Senhor, e ele o susterá; jamais permitirá que 
 ###### 23 
 Mas tu, ó Deus, farás descer à cova da destruição aqueles assassinos e traidores, os quais não viverão a metade dos seus dias. Quanto a mim, porém, confio em ti.
 
-***
 
-[[Slms 54|← Salmos 54]] | [[Salmos]] | [[Slms 56|Salmos 56 →]]

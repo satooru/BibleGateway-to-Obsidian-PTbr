@@ -1,8 +1,6 @@
 # Ezequiel 45
 
-[[Ezeq 44|← Ezequiel 44]] | [[Ezequiel]] | [[Ezeq 46|Ezequiel 46 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Ele fornecerá como oferta de cereal uma arroba para cada novilho e uma arroba p
 ###### 25 
 "Durante os sete dias da festa, que começa no décimo quinto dia do sétimo mês, ele trará as mesmas dádivas para as ofertas pelo pecado, os holocaustos, e as ofertas de cereal e azeite.
 
-***
 
-[[Ezeq 44|← Ezequiel 44]] | [[Ezequiel]] | [[Ezeq 46|Ezequiel 46 →]]

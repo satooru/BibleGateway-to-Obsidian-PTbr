@@ -1,8 +1,6 @@
 # Mateus 16
 
-[[Mat 15|← Mateus 15]] | [[Mateus]] | [[Mat 17|Mateus 17 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Pois o Filho do homem virá na glória de seu Pai, com os seus anjos, e então r
 ###### 28 
 Garanto-lhes que alguns dos que aqui se acham não experimentarão a morte antes de verem o Filho do homem vindo em seu Reino".
 
-***
 
-[[Mat 15|← Mateus 15]] | [[Mateus]] | [[Mat 17|Mateus 17 →]]

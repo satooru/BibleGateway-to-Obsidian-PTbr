@@ -1,8 +1,6 @@
 # Gênesis 24
 
-[[Gen 23|← Gênesis 23]] | [[Gênesis]] | [[Gen 25|Gênesis 25 →]]
 
-***
 
 
 ###### 1 
@@ -206,6 +204,4 @@ Depois o servo contou a Isaque tudo o que havia feito.
 ###### 67 
 Isaque levou Rebeca para a tenda de sua mãe Sara; fez dela sua mulher, e a amou; assim Isaque foi consolado após a morte de sua mãe.
 
-***
 
-[[Gen 23|← Gênesis 23]] | [[Gênesis]] | [[Gen 25|Gênesis 25 →]]

@@ -1,8 +1,6 @@
 # Mateus 15
 
-[[Mat 14|← Mateus 14]] | [[Mateus]] | [[Mat 16|Mateus 16 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Os que comeram foram quatro mil homens, sem contar mulheres e crianças.
 ###### 39 
 E, havendo despedido a multidão, Jesus entrou no barco e foi para a região de Magadã.
 
-***
 
-[[Mat 14|← Mateus 14]] | [[Mateus]] | [[Mat 16|Mateus 16 →]]

@@ -1,8 +1,6 @@
 # Efésios 4
 
-[[Efes 3|← Efésios 3]] | [[Efésios]] | [[Efes 5|Efésios 5 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Livrem-se de toda amargura, indignação e ira, gritaria e calúnia, bem como de
 ###### 32 
 Sejam bondosos e compassivos uns para com os outros, perdoando-se mutuamente, assim como Deus os perdoou em Cristo.
 
-***
 
-[[Efes 3|← Efésios 3]] | [[Efésios]] | [[Efes 5|Efésios 5 →]]

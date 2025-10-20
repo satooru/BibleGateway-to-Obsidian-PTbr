@@ -1,8 +1,6 @@
 # Marcos 9
 
-[[Mar 8|← Marcos 8]] | [[Marcos]] | [[Mar 10|Marcos 10 →]]
 
-***
 
 
 ###### 1 
@@ -155,6 +153,4 @@ Cada um será salgado com fogo.
 ###### 50 
 "O sal é bom, mas se deixar de ser salgado, como restaurar o seu sabor? Tenham sal em vocês mesmos e vivam em paz uns com os outros."
 
-***
 
-[[Mar 8|← Marcos 8]] | [[Marcos]] | [[Mar 10|Marcos 10 →]]

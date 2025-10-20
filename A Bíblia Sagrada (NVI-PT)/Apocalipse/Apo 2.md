@@ -1,8 +1,6 @@
 # Apocalipse 2
 
-[[Apo 1|← Apocalipse 1]] | [[Apocalipse]] | [[Apo 3|Apocalipse 3 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ tão-somente apeguem-se com firmeza ao que vocês têm, até que eu venha.
 ###### 29 
 Aquele que tem ouvidos ouça o que o Espírito diz às igrejas.
 
-***
 
-[[Apo 1|← Apocalipse 1]] | [[Apocalipse]] | [[Apo 3|Apocalipse 3 →]]

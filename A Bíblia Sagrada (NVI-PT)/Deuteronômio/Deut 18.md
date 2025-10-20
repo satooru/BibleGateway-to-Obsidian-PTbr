@@ -1,8 +1,6 @@
 # Deuteronômio 18
 
-[[Deut 17|← Deuteronômio 17]] | [[Deuteronômio]] | [[Deut 19|Deuteronômio 19 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Mas o profeta que ousar falar em meu nome alguma coisa que não lhe ordenei, ou 
 ###### 22 
 Se o que o profeta proclamar em nome do Senhor não acontecer nem se cumprir, essa mensagem não vem do Senhor. Aquele profeta falou com presunção. Não tenham medo dele.
 
-***
 
-[[Deut 17|← Deuteronômio 17]] | [[Deuteronômio]] | [[Deut 19|Deuteronômio 19 →]]

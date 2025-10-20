@@ -1,8 +1,6 @@
 # Isaías 46
 
-[[Isa 45|← Isaías 45]] | [[Isaías]] | [[Isa 47|Isaías 47 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Escutem-me, vocês de coração obstinado, vocês que estão longe da retidão.
 ###### 13 
 Estou trazendo para perto a minha retidão, ela não está distante; e a minha salvação não será adiada. Concederei salvação a Sião, meu esplendor a Israel.
 
-***
 
-[[Isa 45|← Isaías 45]] | [[Isaías]] | [[Isa 47|Isaías 47 →]]

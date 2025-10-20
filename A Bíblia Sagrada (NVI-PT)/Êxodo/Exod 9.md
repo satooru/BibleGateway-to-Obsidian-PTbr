@@ -1,8 +1,6 @@
 # Êxodo 9
 
-[[Exod 8|← Êxodo 8]] | [[Êxodo]] | [[Exod 10|Êxodo 10 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Quando o faraó viu que a chuva, o granizo e os trovões haviam cessado, pecou n
 ###### 35 
 O coração do faraó continuou endurecido, e ele não deixou que os israelitas saíssem, como o Senhor tinha dito por meio de Moisés.
 
-***
 
-[[Exod 8|← Êxodo 8]] | [[Êxodo]] | [[Exod 10|Êxodo 10 →]]

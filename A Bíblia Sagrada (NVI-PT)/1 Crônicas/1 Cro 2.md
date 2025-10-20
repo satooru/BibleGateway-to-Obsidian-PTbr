@@ -1,8 +1,6 @@
 # 1 Crônicas 2
 
-[[1 Cro 1|← 1 Crônicas 1]] | [[1 Crônicas]] | [[1 Cro 3|1 Crônicas 3 →]]
 
-***
 
 
 ###### 1 
@@ -170,6 +168,4 @@ Os descendentes de Salma: O povo de Belém e de Atarote-Bete-Joabe, os netofatit
 ###### 55 
 e os clãs dos escribas que viviam em Jabez: os tiratitas, os simeatitas e os sucatitas. Esses foram os queneus, descendentes de Hamate, antepassado da família de Recabe.
 
-***
 
-[[1 Cro 1|← 1 Crônicas 1]] | [[1 Crônicas]] | [[1 Cro 3|1 Crônicas 3 →]]

@@ -1,8 +1,6 @@
 # Eclesiastes 11
 
-[[Ecl 10|← Eclesiastes 10]] | [[Eclesiastes]] | [[Ecl 12|Eclesiastes 12 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Alegre-se, jovem, na sua mocidade! Seja feliz o seu coração nos dias da sua ju
 ###### 10 
 Afaste do coração a ansiedade e acabe com o sofrimento do seu corpo, pois a juventude e o vigor são passageiros.
 
-***
 
-[[Ecl 10|← Eclesiastes 10]] | [[Eclesiastes]] | [[Ecl 12|Eclesiastes 12 →]]

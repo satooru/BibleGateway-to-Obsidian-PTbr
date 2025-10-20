@@ -1,8 +1,6 @@
 # Colossenses 2
 
-[[Col 1|← Colossenses 1]] | [[Colossenses]] | [[Col 3|Colossenses 3 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Todas essas coisas estão destinadas a perecer pelo uso, pois se baseiam em mand
 ###### 23 
 Essas regras têm, de fato, aparência de sabedoria, com sua pretensa religiosidade, falsa humildade e severidade com o corpo, mas não têm valor algum para refrear os impulsos da carne.
 
-***
 
-[[Col 1|← Colossenses 1]] | [[Colossenses]] | [[Col 3|Colossenses 3 →]]

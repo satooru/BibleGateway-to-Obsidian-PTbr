@@ -1,8 +1,6 @@
 # Números 23
 
-[[Num 22|← Números 22]] | [[Números]] | [[Num 24|Números 24 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Balaão disse a Balaque: "Edifique-me aqui sete altares e prepare-me sete novilh
 ###### 30 
 Balaque fez o que Balaão disse, e ofereceu um novilho e um carneiro em cada altar.
 
-***
 
-[[Num 22|← Números 22]] | [[Números]] | [[Num 24|Números 24 →]]

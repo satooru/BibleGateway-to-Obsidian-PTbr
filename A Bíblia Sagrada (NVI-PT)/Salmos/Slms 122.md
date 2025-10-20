@@ -1,8 +1,6 @@
 # Salmos 122
 
-[[Slms 121|← Salmos 121]] | [[Salmos]] | [[Slms 123|Salmos 123 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Em favor de meus irmãos e amigos, direi: Paz seja com você!
 ###### 9 
 Em favor da casa do Senhor, nosso Deus, buscarei o seu bem.
 
-***
 
-[[Slms 121|← Salmos 121]] | [[Salmos]] | [[Slms 123|Salmos 123 →]]

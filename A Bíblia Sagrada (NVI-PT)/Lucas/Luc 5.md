@@ -1,8 +1,6 @@
 # Lucas 5
 
-[[Luc 4|← Lucas 4]] | [[Lucas]] | [[Luc 6|Lucas 6 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Ao contrário, vinho novo deve ser posto em vasilha de couro nova.
 ###### 39 
 E ninguém, depois de beber o vinho velho, prefere o novo, pois diz: 'O vinho velho é melhor!'"
 
-***
 
-[[Luc 4|← Lucas 4]] | [[Lucas]] | [[Luc 6|Lucas 6 →]]

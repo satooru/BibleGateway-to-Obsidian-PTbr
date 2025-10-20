@@ -1,8 +1,6 @@
 # Eclesiastes 1
 
-[[Eclesiastes]] | [[Ecl 2|Eclesiastes 2 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Por isso me esforcei para compreender a sabedoria, bem como a loucura e a insens
 ###### 18 
 Pois quanto maior a sabedoria, maior o sofrimento; e quanto maior o conhecimento, maior o desgosto.
 
-***
 
-[[Eclesiastes]] | [[Ecl 2|Eclesiastes 2 →]]

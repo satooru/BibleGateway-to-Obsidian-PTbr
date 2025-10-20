@@ -1,8 +1,6 @@
 # Mateus 27
 
-[[Mat 26|← Mateus 26]] | [[Mateus]] | [[Mat 28|Mateus 28 →]]
 
-***
 
 
 ###### 1 
@@ -203,6 +201,4 @@ Ordena, pois, que o sepulcro dele seja guardado até o terceiro dia, para que n�
 ###### 66 
 Eles foram e armaram um esquema de segurança no sepulcro; e além de deixarem um destacamento montando guarda, lacraram a pedra.
 
-***
 
-[[Mat 26|← Mateus 26]] | [[Mateus]] | [[Mat 28|Mateus 28 →]]

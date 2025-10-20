@@ -1,8 +1,6 @@
 # Provérbios 30
 
-[[Prov 29|← Provérbios 29]] | [[Provérbios]] | [[Prov 31|Provérbios 31 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ o galo de andar altivo; o bode; e o rei à frente do seu exército.
 ###### 33 
 Pois assim como bater o leite produz manteiga, e assim como torcer o nariz produz sangue, também suscitar a raiva produz contenda".
 
-***
 
-[[Prov 29|← Provérbios 29]] | [[Provérbios]] | [[Prov 31|Provérbios 31 →]]

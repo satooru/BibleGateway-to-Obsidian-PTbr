@@ -1,8 +1,6 @@
 # 1 Samuel 4
 
-[[1 Sam 3|← 1 Samuel 3]] | [[1 Samuel]] | [[1 Sam 5|1 Samuel 5 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Ela deu ao menino o nome de Icabode, e disse: "A glória se foi de Israel", porq
 ###### 22 
 E ainda acrescentou: "A glória se foi de Israel, pois a arca de Deus foi tomada".
 
-***
 
-[[1 Sam 3|← 1 Samuel 3]] | [[1 Samuel]] | [[1 Sam 5|1 Samuel 5 →]]

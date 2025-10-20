@@ -1,8 +1,6 @@
 # Salmos 126
 
-[[Slms 125|← Salmos 125]] | [[Salmos]] | [[Slms 127|Salmos 127 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Aqueles que semeiam com lágrimas, com cantos de alegria colherão.
 ###### 6 
 Aquele que sai chorando enquanto lança a semente, voltará com cantos de alegria, trazendo os seus feixes.
 
-***
 
-[[Slms 125|← Salmos 125]] | [[Salmos]] | [[Slms 127|Salmos 127 →]]

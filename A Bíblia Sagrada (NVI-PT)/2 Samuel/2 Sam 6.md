@@ -1,8 +1,6 @@
 # 2 Samuel 6
 
-[[2 Sam 5|← 2 Samuel 5]] | [[2 Samuel]] | [[2 Sam 7|2 Samuel 7 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ e me rebaixarei ainda mais, e me humilharei aos meus próprios olhos. Mas serei 
 ###### 23 
 E até o dia de sua morte, Mical, filha de Saul, jamais teve filhos.
 
-***
 
-[[2 Sam 5|← 2 Samuel 5]] | [[2 Samuel]] | [[2 Sam 7|2 Samuel 7 →]]

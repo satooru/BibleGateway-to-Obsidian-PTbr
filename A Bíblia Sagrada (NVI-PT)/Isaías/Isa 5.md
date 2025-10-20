@@ -1,8 +1,6 @@
 # Isaías 5
 
-[[Isa 4|← Isaías 4]] | [[Isaías]] | [[Isa 6|Isaías 6 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ O rugido deles é como o do leão; rugem como leões ferozes; rosnam enquanto se
 ###### 30 
 Naquele dia rugirão sobre Judá como o rugir do mar. E, se alguém olhar para a terra de Israel, verá trevas e aflição; até a luz do dia será obscurecida pelas nuvens.
 
-***
 
-[[Isa 4|← Isaías 4]] | [[Isaías]] | [[Isa 6|Isaías 6 →]]

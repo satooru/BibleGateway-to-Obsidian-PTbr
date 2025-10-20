@@ -1,8 +1,6 @@
 # Colossenses 4
 
-[[Col 3|← Colossenses 3]] | [[Colossenses]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Digam a Arquipo: "Cuide em cumprir o ministério que você recebeu no Senhor".
 ###### 18 
 Eu, Paulo, escrevo esta saudação de próprio punho. Lembrem-se das minhas algemas. A graça seja com vocês.
 
-***
 
-[[Col 3|← Colossenses 3]] | [[Colossenses]]

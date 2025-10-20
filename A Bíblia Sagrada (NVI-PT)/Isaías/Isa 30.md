@@ -1,8 +1,6 @@
 # Isaías 30
 
-[[Isa 29|← Isaías 29]] | [[Isaías]] | [[Isa 31|Isaías 31 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Cada pancada que com a vara o Senhor desferir para a castigar será dada ao som 
 ###### 33 
 Tofete está pronta já faz tempo; foi preparada para o rei. Sua fogueira é funda e larga, com muita lenha e muito fogo; o sopro do Senhor, como uma torrente de enxofre ardente, a incendeia.
 
-***
 
-[[Isa 29|← Isaías 29]] | [[Isaías]] | [[Isa 31|Isaías 31 →]]

@@ -1,8 +1,6 @@
 # 2 Reis 16
 
-[[2 Reis 15|← 2 Reis 15]] | [[2 Reis]] | [[2 Reis 17|2 Reis 17 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Os demais acontecimentos do reinado de Acaz e suas realizações estão escritos
 ###### 20 
 Acaz descansou com os seus antepassados e foi sepultado junto a eles na Cidade de Davi. Seu filho Ezequias foi o seu sucessor.
 
-***
 
-[[2 Reis 15|← 2 Reis 15]] | [[2 Reis]] | [[2 Reis 17|2 Reis 17 →]]

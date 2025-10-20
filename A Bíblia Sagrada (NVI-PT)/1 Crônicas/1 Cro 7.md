@@ -1,8 +1,6 @@
 # 1 Crônicas 7
 
-[[1 Cro 6|← 1 Crônicas 6]] | [[1 Crônicas]] | [[1 Cro 8|1 Crônicas 8 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Estes foram os filhos de Ula: Ara, Haniel e Rizia.
 ###### 40 
 Todos esses foram descendentes de Aser. Eram chefes de famílias, homens escolhidos, soldados valentes e líderes de destaque. O número dos alistados para combate no exército deles foi 26.000.
 
-***
 
-[[1 Cro 6|← 1 Crônicas 6]] | [[1 Crônicas]] | [[1 Cro 8|1 Crônicas 8 →]]

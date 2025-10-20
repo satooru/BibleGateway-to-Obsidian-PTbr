@@ -1,8 +1,6 @@
 # Salmos 136
 
-[[Slms 135|← Salmos 135]] | [[Salmos]] | [[Slms 137|Salmos 137 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ E nos livrou dos nossos adversários; O seu amor dura para sempre!
 ###### 26 
 Dêem graças ao Deus dos céus. O seu amor dura para sempre!
 
-***
 
-[[Slms 135|← Salmos 135]] | [[Salmos]] | [[Slms 137|Salmos 137 →]]

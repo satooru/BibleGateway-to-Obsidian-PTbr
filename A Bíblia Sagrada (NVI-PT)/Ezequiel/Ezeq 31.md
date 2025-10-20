@@ -1,8 +1,6 @@
 # Ezequiel 31
 
-[[Ezeq 30|← Ezequiel 30]] | [[Ezequiel]] | [[Ezeq 32|Ezequiel 32 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Todos os que viviam à sombra dele, seus aliados entre as nações, também havi
 ###### 18 
 "Qual das árvores do Éden pode comparar-se com você em esplendor e majestade? No entanto, você também será derrubado e irá para baixo da terra, junto com as árvores do Éden; você jazerá entre os incircuncisos, com os que foram mortos à espada. "Eis aí o faraó e todo o seu grande povo. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 30|← Ezequiel 30]] | [[Ezequiel]] | [[Ezeq 32|Ezequiel 32 →]]

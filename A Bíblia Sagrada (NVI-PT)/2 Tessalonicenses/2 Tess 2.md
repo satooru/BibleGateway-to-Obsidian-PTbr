@@ -1,8 +1,6 @@
 # 2 Tessalonicenses 2
 
-[[2 Tess 1|← 2 Tessalonicenses 1]] | [[2 Tessalonicenses]] | [[2 Tess 3|2 Tessalonicenses 3 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Que o próprio Senhor Jesus Cristo e Deus nosso Pai, que nos amou e nos deu eter
 ###### 17 
 dêem ânimo ao coração de vocês e os fortaleçam para fazerem sempre o bem, tanto em atos como em palavras.
 
-***
 
-[[2 Tess 1|← 2 Tessalonicenses 1]] | [[2 Tessalonicenses]] | [[2 Tess 3|2 Tessalonicenses 3 →]]

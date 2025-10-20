@@ -1,8 +1,6 @@
 # Números 2
 
-[[Num 1|← Números 1]] | [[Números]] | [[Num 3|Números 3 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Os levitas, contudo, não foram contados com os outros israelitas, conforme o Se
 ###### 34 
 Assim os israelitas fizeram tudo o que o Senhor tinha ordenado a Moisés; eles acampavam junto às suas bandeiras e depois partiam, cada um com o seu clã e com a sua família.
 
-***
 
-[[Num 1|← Números 1]] | [[Números]] | [[Num 3|Números 3 →]]

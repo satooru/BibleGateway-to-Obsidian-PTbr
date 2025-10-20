@@ -1,8 +1,6 @@
 # Êxodo 10
 
-[[Exod 9|← Êxodo 9]] | [[Êxodo]] | [[Exod 11|Êxodo 11 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Disse o faraó a Moisés: "Saia da minha presença! Trate de não aparecer nunca
 ###### 29 
 Respondeu Moisés: "Será como disseste; nunca mais verei a tua face".
 
-***
 
-[[Exod 9|← Êxodo 9]] | [[Êxodo]] | [[Exod 11|Êxodo 11 →]]

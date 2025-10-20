@@ -1,8 +1,6 @@
 # Neemias 2
 
-[[Nee 1|← Neemias 1]] | [[Neemias]] | [[Nee 3|Neemias 3 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Quando, porém, Sambalate, o horonita, Tobias, o oficial amonita, e Gesém, o á
 ###### 20 
 Eu lhes respondi: O Deus dos céus fará que sejamos bem-sucedidos. Nós, os seus servos, começaremos a reconstrução, mas, no que lhes diz respeito, vocês não têm parte nem direito legal sobre Jerusalém, e em sua história não há nada de memorável que favoreça vocês!
 
-***
 
-[[Nee 1|← Neemias 1]] | [[Neemias]] | [[Nee 3|Neemias 3 →]]

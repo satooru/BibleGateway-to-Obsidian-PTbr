@@ -1,8 +1,6 @@
 # Eclesiastes 12
 
-[[Ecl 11|← Eclesiastes 11]] | [[Eclesiastes]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Agora que já se ouviu tudo, aqui está a conclusão: Tema a Deus e obedeça aos
 ###### 14 
 Pois Deus trará a julgamento tudo o que foi feito, inclusive tudo o que está escondido, seja bom, seja mau.
 
-***
 
-[[Ecl 11|← Eclesiastes 11]] | [[Eclesiastes]]

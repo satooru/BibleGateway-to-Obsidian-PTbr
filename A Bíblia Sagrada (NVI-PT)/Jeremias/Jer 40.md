@@ -1,8 +1,6 @@
 # Jeremias 40
 
-[[Jer 39|← Jeremias 39]] | [[Jeremias]] | [[Jer 41|Jeremias 41 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Então Joanã, filho de Careá, disse em particular a Gedalias, em Mispá: "Irei
 ###### 16 
 Mas Gedalias, filho de Aicam, disse a Joanã, filho de Careá: "Não faça uma coisa dessas. O que você está dizendo sobre Ismael não é verdade".
 
-***
 
-[[Jer 39|← Jeremias 39]] | [[Jeremias]] | [[Jer 41|Jeremias 41 →]]

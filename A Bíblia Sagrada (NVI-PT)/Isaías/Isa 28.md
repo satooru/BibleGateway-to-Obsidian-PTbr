@@ -1,8 +1,6 @@
 # Isaías 28
 
-[[Isa 27|← Isaías 27]] | [[Isaías]] | [[Isa 29|Isaías 29 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Não se debulha o endro com trilhadeira, e sobre o cominho não se faz passar ro
 ###### 29 
 Isso tudo vem da parte do Senhor dos Exércitos, maravilhoso em conselhos e magnífico em sabedoria.
 
-***
 
-[[Isa 27|← Isaías 27]] | [[Isaías]] | [[Isa 29|Isaías 29 →]]

@@ -1,8 +1,6 @@
 # Números 7
 
-[[Num 6|← Números 6]] | [[Números]] | [[Num 8|Números 8 →]]
 
-***
 
 
 ###### 1 
@@ -272,6 +270,4 @@ O total de animais oferecidos em sacrifício de comunhão foi vinte e quatro boi
 ###### 89 
 Quando entrava na Tenda do Encontro para falar com o Senhor, Moisés ouvia a voz que lhe falava do meio dos dois querubins, de cima da tampa da arca da aliança. Era assim que o Senhor falava com ele.
 
-***
 
-[[Num 6|← Números 6]] | [[Números]] | [[Num 8|Números 8 →]]

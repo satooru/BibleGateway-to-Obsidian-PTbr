@@ -1,8 +1,6 @@
 # Apocalipse 17
 
-[[Apo 16|← Apocalipse 16]] | [[Apocalipse]] | [[Apo 18|Apocalipse 18 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ pois Deus colocou no coração deles o desejo de realizar o propósito que ele t
 ###### 18 
 A mulher que você viu é a grande cidade que reina sobre os reis da terra".
 
-***
 
-[[Apo 16|← Apocalipse 16]] | [[Apocalipse]] | [[Apo 18|Apocalipse 18 →]]

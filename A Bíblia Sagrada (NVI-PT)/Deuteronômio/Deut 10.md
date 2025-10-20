@@ -1,8 +1,6 @@
 # Deuteronômio 10
 
-[[Deut 9|← Deuteronômio 9]] | [[Deuteronômio]] | [[Deut 11|Deuteronômio 11 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Seja ele o motivo do seu louvor, pois ele é o seu Deus, que por vocês fez aque
 ###### 22 
 Os seus antepassados que desceram ao Egito eram setenta ao todo, mas agora o Senhor, o seu Deus, os tornou tão numerosos quanto as estrelas do céu.
 
-***
 
-[[Deut 9|← Deuteronômio 9]] | [[Deuteronômio]] | [[Deut 11|Deuteronômio 11 →]]

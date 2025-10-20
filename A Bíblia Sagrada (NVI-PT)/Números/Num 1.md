@@ -1,8 +1,6 @@
 # Números 1
 
-[[Números]] | [[Num 2|Números 2 →]]
 
-***
 
 
 ###### 1 
@@ -167,6 +165,4 @@ Os levitas, porém, armarão as suas tendas ao redor do tabernáculo que guarda 
 ###### 54 
 Os israelitas fizeram tudo exatamente como o Senhor tinha ordenado a Moisés.
 
-***
 
-[[Números]] | [[Num 2|Números 2 →]]

@@ -1,8 +1,6 @@
 # Ezequiel 14
 
-[[Ezeq 13|← Ezequiel 13]] | [[Ezequiel]] | [[Ezeq 15|Ezequiel 15 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Contudo, haverá alguns sobreviventes; filhos e filhas que serão retirados dela
 ###### 23 
 Vocês se sentirão consolados quando virem a conduta e as ações deles, pois saberão que não agi sem motivo em tudo quanto fiz ali. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 13|← Ezequiel 13]] | [[Ezequiel]] | [[Ezeq 15|Ezequiel 15 →]]

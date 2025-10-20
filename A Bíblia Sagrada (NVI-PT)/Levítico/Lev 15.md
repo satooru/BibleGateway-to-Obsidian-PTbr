@@ -1,8 +1,6 @@
 # Levítico 15
 
-[[Lev 14|← Levítico 14]] | [[Levítico]] | [[Lev 16|Levítico 16 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Essa é a regulamentação acerca do homem que tem fluxo e daquele de quem sai o
 ###### 33 
 da mulher em sua menstruação, do homem ou da mulher que têm fluxo e do homem que se deita com uma mulher que está impura.
 
-***
 
-[[Lev 14|← Levítico 14]] | [[Levítico]] | [[Lev 16|Levítico 16 →]]

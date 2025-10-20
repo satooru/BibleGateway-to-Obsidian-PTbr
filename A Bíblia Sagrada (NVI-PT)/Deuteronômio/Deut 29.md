@@ -1,8 +1,6 @@
 # Deuteronômio 29
 
-[[Deut 28|← Deuteronômio 28]] | [[Deuteronômio]] | [[Deut 30|Deuteronômio 30 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Cheio de ira, indignação e grande furor, o Senhor os desarraigou da sua terra 
 ###### 29 
 "As coisas encobertas pertencem ao Senhor, o nosso Deus, mas as reveladas pertencem a nós e aos nossos filhos para sempre, para que sigamos todas as palavras desta lei.
 
-***
 
-[[Deut 28|← Deuteronômio 28]] | [[Deuteronômio]] | [[Deut 30|Deuteronômio 30 →]]

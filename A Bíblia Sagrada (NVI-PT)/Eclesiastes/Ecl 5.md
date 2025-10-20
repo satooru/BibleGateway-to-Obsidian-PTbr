@@ -1,8 +1,6 @@
 # Eclesiastes 5
 
-[[Ecl 4|← Eclesiastes 4]] | [[Eclesiastes]] | [[Ecl 6|Eclesiastes 6 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ E quando Deus concede riquezas e bens a alguém e o capacita a desfrutá-los, a 
 ###### 20 
 Raramente essa pessoa fica pensando na brevidade de sua vida, porque Deus o mantém ocupado com a alegria do coração.
 
-***
 
-[[Ecl 4|← Eclesiastes 4]] | [[Eclesiastes]] | [[Ecl 6|Eclesiastes 6 →]]

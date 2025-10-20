@@ -1,8 +1,6 @@
 # Isaías 27
 
-[[Isa 26|← Isaías 26]] | [[Isaías]] | [[Isa 28|Isaías 28 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Naquele dia o Senhor debulhará as suas espigas desde as margens do Eufrates at�
 ###### 13 
 E naquele dia soará uma grande trombeta. Os que estavam perecendo na Assíria e os que estavam exilados no Egito virão e adorarão o Senhor no monte santo, em Jerusalém.
 
-***
 
-[[Isa 26|← Isaías 26]] | [[Isaías]] | [[Isa 28|Isaías 28 →]]

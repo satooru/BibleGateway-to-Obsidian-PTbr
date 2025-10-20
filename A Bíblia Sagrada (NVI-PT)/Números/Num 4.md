@@ -1,8 +1,6 @@
 # Números 4
 
-[[Num 3|← Números 3]] | [[Números]] | [[Num 5|Números 5 →]]
 
-***
 
 
 ###### 1 
@@ -152,6 +150,4 @@ somavam 8.580.
 ###### 49 
 Conforme a ordem do Senhor anunciada por Moisés, a cada um foi designado o seu trabalho e foi dito o que deveria carregar. Assim foram todos contados, conforme o Senhor tinha ordenado a Moisés.
 
-***
 
-[[Num 3|← Números 3]] | [[Números]] | [[Num 5|Números 5 →]]

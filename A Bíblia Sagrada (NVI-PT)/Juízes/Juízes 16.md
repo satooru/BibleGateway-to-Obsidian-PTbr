@@ -1,8 +1,6 @@
 # Juízes 16
 
-[[Juízes 15|← Juízes 15]] | [[Juízes]] | [[Juízes 17|Juízes 17 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ disse: "Que eu morra com os filisteus!" Em seguida ele as empurrou com toda a fo
 ###### 31 
 Foram, então, os seus irmãos e toda a família do seu pai para buscá-lo. Trouxeram-no e o sepultaram entre Zorá e Estaol, no túmulo de Manoá, seu pai. Sansão liderou Israel durante vinte anos.
 
-***
 
-[[Juízes 15|← Juízes 15]] | [[Juízes]] | [[Juízes 17|Juízes 17 →]]

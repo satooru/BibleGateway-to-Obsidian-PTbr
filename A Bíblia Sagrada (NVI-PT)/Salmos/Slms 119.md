@@ -1,8 +1,6 @@
 # Salmos 119
 
-[[Slms 118|← Salmos 118]] | [[Salmos]] | [[Slms 120|Salmos 120 →]]
 
-***
 
 
 ###### 1 
@@ -533,6 +531,4 @@ Permite-me viver para que eu te louve; e que as tuas ordenanças me sustentem.
 ###### 176 
 Andei vagando como ovelha perdida; vem em busca do teu servo, pois não me esqueci dos teus mandamentos.
 
-***
 
-[[Slms 118|← Salmos 118]] | [[Salmos]] | [[Slms 120|Salmos 120 →]]

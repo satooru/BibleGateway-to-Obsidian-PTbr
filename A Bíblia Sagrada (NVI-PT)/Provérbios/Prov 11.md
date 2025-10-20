@@ -1,8 +1,6 @@
 # Provérbios 11
 
-[[Prov 10|← Provérbios 10]] | [[Provérbios]] | [[Prov 12|Provérbios 12 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ O fruto da retidão é árvore de vida, e aquele que conquista almas é sábio.
 ###### 31 
 Se os justos recebem na terra a punição que merecem, quanto mais o ímpio e o pecador!
 
-***
 
-[[Prov 10|← Provérbios 10]] | [[Provérbios]] | [[Prov 12|Provérbios 12 →]]

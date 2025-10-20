@@ -1,8 +1,6 @@
 # Gênesis 38
 
-[[Gen 37|← Gênesis 37]] | [[Gênesis]] | [[Gen 39|Gênesis 39 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Mas quando ele recolheu a mão, seu irmão saiu e ela disse: "Então você conse
 ###### 30 
 Depois saiu seu irmão que estava com o fio vermelho no pulso, e foi-lhe dado o nome de Zerá.
 
-***
 
-[[Gen 37|← Gênesis 37]] | [[Gênesis]] | [[Gen 39|Gênesis 39 →]]

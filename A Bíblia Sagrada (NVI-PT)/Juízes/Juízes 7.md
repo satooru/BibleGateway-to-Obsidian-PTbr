@@ -1,8 +1,6 @@
 # Juízes 7
 
-[[Juízes 6|← Juízes 6]] | [[Juízes]] | [[Juízes 8|Juízes 8 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Gideão enviou mensageiros a todos os montes de Efraim, dizendo: "Desçam para a
 ###### 25 
 Eles prenderam dois líderes midianitas, Orebe e Zeebe. Mataram Orebe na rocha de Orebe, e Zeebe no tanque de prensar uvas de Zeebe. E, depois de perseguir os midianitas, trouxeram a cabeça de Orebe e a de Zeebe a Gideão, que estava do outro lado do Jordão.
 
-***
 
-[[Juízes 6|← Juízes 6]] | [[Juízes]] | [[Juízes 8|Juízes 8 →]]

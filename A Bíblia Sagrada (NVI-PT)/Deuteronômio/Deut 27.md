@@ -1,8 +1,6 @@
 # Deuteronômio 27
 
-[[Deut 26|← Deuteronômio 26]] | [[Deuteronômio]] | [[Deut 28|Deuteronômio 28 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ E as tribos que estarão no monte Ebal para declararem maldições serão: Rúbe
 ###### 26 
 'Maldito quem não puser em prática as palavras desta lei'. Todo o povo dirá: 'Amém!'
 
-***
 
-[[Deut 26|← Deuteronômio 26]] | [[Deuteronômio]] | [[Deut 28|Deuteronômio 28 →]]

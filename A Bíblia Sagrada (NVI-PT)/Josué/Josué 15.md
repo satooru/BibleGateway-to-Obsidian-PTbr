@@ -1,8 +1,6 @@
 # Josué 15
 
-[[Josué 14|← Josué 14]] | [[Josué]] | [[Josué 16|Josué 16 →]]
 
-***
 
 
 ###### 1 
@@ -194,6 +192,4 @@ Nibsã, Cidade do Sal e En-Gedi. Eram seis cidades com seus povoados.
 ###### 63 
 Os descendentes de Judá não conseguiram expulsar os jebuseus, que viviam em Jerusalém; até hoje os jebuseus vivem ali com o povo de Judá.
 
-***
 
-[[Josué 14|← Josué 14]] | [[Josué]] | [[Josué 16|Josué 16 →]]

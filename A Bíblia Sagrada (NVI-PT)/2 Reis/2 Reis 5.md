@@ -1,8 +1,6 @@
 # 2 Reis 5
 
-[[2 Reis 4|← 2 Reis 4]] | [[2 Reis]] | [[2 Reis 6|2 Reis 6 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Mas Eliseu lhe disse: "Você acha que eu não estava com você em espírito quan
 ###### 27 
 Por isso a lepra de Naamã atingirá você e os seus descendentes para sempre". Então Geazi saiu da presença de Eliseu já leproso, parecendo neve.
 
-***
 
-[[2 Reis 4|← 2 Reis 4]] | [[2 Reis]] | [[2 Reis 6|2 Reis 6 →]]

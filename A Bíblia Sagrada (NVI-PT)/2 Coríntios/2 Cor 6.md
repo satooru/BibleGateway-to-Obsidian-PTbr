@@ -1,8 +1,6 @@
 # 2 Coríntios 6
 
-[[2 Cor 5|← 2 Coríntios 5]] | [[2 Coríntios]] | [[2 Cor 7|2 Coríntios 7 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Portanto, "saiam do meio deles e separem-se", diz o Senhor. "Não toquem em cois
 ###### 18 
 "e lhes serei Pai, e vocês serão meus filhos e minhas filhas", diz o Senhor todo-poderoso.
 
-***
 
-[[2 Cor 5|← 2 Coríntios 5]] | [[2 Coríntios]] | [[2 Cor 7|2 Coríntios 7 →]]

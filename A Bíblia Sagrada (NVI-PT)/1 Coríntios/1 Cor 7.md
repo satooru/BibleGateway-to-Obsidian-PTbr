@@ -1,8 +1,6 @@
 # 1 Coríntios 7
 
-[[1 Cor 6|← 1 Coríntios 6]] | [[1 Coríntios]] | [[1 Cor 8|1 Coríntios 8 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ A mulher está ligada a seu marido enquanto ele viver. Mas, se o seu marido morr
 ###### 40 
 Em meu parecer, ela será mais feliz se permanecer como está; e penso que também tenho o Espírito de Deus.
 
-***
 
-[[1 Cor 6|← 1 Coríntios 6]] | [[1 Coríntios]] | [[1 Cor 8|1 Coríntios 8 →]]

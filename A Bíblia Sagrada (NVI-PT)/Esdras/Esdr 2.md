@@ -1,8 +1,6 @@
 # Esdras 2
 
-[[Esdr 1|← Esdras 1]] | [[Esdras]] | [[Esdr 3|Esdras 3 →]]
 
-***
 
 
 ###### 1 
@@ -215,6 +213,4 @@ De acordo com as suas possibilidades, deram à tesouraria para essa obra quinhen
 ###### 70 
 Os sacerdotes, os levitas, os cantores, os porteiros e os servidores do templo, bem como os demais israelitas, estabeleceram-se em suas cidades de origem.
 
-***
 
-[[Esdr 1|← Esdras 1]] | [[Esdras]] | [[Esdr 3|Esdras 3 →]]

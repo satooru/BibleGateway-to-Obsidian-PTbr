@@ -1,8 +1,6 @@
 # 2 Crônicas 2
 
-[[2 Cro 1|← 2 Crônicas 1]] | [[2 Crônicas]] | [[2 Cro 3|2 Crônicas 3 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Salomão fez um recenseamento de todos os estrangeiros que viviam em Israel, com
 ###### 18 
 Ele designou setenta mil deles para serem carregadores e oitenta mil para serem cortadores de pedras nas colinas, com três mil e seiscentos capatazes para manter o povo trabalhando.
 
-***
 
-[[2 Cro 1|← 2 Crônicas 1]] | [[2 Crônicas]] | [[2 Cro 3|2 Crônicas 3 →]]

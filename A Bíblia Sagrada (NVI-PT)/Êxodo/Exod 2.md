@@ -1,8 +1,6 @@
 # Êxodo 2
 
-[[Exod 1|← Êxodo 1]] | [[Êxodo]] | [[Exod 3|Êxodo 3 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Ouviu Deus o lamento deles e lembrou-se da aliança que fizera com Abraão, Isaq
 ###### 25 
 Deus olhou para os israelitas e viu a situação deles.
 
-***
 
-[[Exod 1|← Êxodo 1]] | [[Êxodo]] | [[Exod 3|Êxodo 3 →]]

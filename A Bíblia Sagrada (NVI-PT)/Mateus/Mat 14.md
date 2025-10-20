@@ -1,8 +1,6 @@
 # Mateus 14
 
-[[Mat 13|← Mateus 13]] | [[Mateus]] | [[Mat 15|Mateus 15 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Quando os homens daquele lugar reconheceram Jesus, espalharam a notícia em toda
 ###### 36 
 Suplicavam-lhe que apenas pudessem tocar na borda do seu manto; e todos os que nele tocaram foram curados.
 
-***
 
-[[Mat 13|← Mateus 13]] | [[Mateus]] | [[Mat 15|Mateus 15 →]]

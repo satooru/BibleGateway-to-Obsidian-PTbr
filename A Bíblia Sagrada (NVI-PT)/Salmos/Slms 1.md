@@ -1,8 +1,6 @@
 # Salmos 1
 
-[[Salmos]] | [[Slms 2|Salmos 2 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Por isso os ímpios não resistirão no julgamento, nem os pecadores na comunida
 ###### 6 
 Pois o Senhor aprova o caminho dos justos, mas o caminho dos ímpios leva à destruição!
 
-***
 
-[[Salmos]] | [[Slms 2|Salmos 2 →]]

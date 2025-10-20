@@ -1,8 +1,6 @@
 # Números 15
 
-[[Num 14|← Números 14]] | [[Números]] | [[Num 16|Números 16 →]]
 
-***
 
 
 ###### 1 
@@ -128,6 +126,4 @@ Assim vocês se lembrarão de obedecer a todos os meus mandamentos, e para o seu
 ###### 41 
 Eu sou o Senhor, o seu Deus, que os trouxe do Egito para ser o Deus de vocês. Eu sou o Senhor, o seu Deus".
 
-***
 
-[[Num 14|← Números 14]] | [[Números]] | [[Num 16|Números 16 →]]

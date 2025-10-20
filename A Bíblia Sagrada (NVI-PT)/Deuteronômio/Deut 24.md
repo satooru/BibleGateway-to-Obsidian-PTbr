@@ -1,8 +1,6 @@
 # Deuteronômio 24
 
-[[Deut 23|← Deuteronômio 23]] | [[Deuteronômio]] | [[Deut 25|Deuteronômio 25 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ E quando colherem as uvas da sua vinha, não passem de novo por ela. Deixem o qu
 ###### 22 
 Lembrem-se de que vocês foram escravos no Egito; por isso lhes ordeno que façam tudo isso.
 
-***
 
-[[Deut 23|← Deuteronômio 23]] | [[Deuteronômio]] | [[Deut 25|Deuteronômio 25 →]]

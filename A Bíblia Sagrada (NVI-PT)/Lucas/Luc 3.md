@@ -1,8 +1,6 @@
 # Lucas 3
 
-[[Luc 2|← Lucas 2]] | [[Lucas]] | [[Luc 4|Lucas 4 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ filho de Matusalém, filho de Enoque, filho de Jarede, filho de Maalaleel, filho
 ###### 38 
 filho de Enos, filho de Sete, filho de Adão, filho de Deus.
 
-***
 
-[[Luc 2|← Lucas 2]] | [[Lucas]] | [[Luc 4|Lucas 4 →]]

@@ -1,8 +1,6 @@
 # Mateus 28
 
-[[Mat 27|← Mateus 27]] | [[Mateus]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Portanto, vão e façam discípulos de todas as nações, batizando-os em nome d
 ###### 20 
 ensinando-os a obedecer a tudo o que eu lhes ordenei. E eu estarei sempre com vocês, até o fim dos tempos".
 
-***
 
-[[Mat 27|← Mateus 27]] | [[Mateus]]

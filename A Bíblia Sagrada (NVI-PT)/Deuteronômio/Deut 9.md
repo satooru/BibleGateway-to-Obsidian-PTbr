@@ -1,8 +1,6 @@
 # Deuteronômio 9
 
-[[Deut 8|← Deuteronômio 8]] | [[Deuteronômio]] | [[Deut 10|Deuteronômio 10 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ se não os habitantes da terra de onde nos tiraste dirão: 'Como o Senhor não c
 ###### 29 
 Mas eles são o teu povo, a tua herança, que tiraste do Egito com o teu grande poder e com o teu braço forte.
 
-***
 
-[[Deut 8|← Deuteronômio 8]] | [[Deuteronômio]] | [[Deut 10|Deuteronômio 10 →]]

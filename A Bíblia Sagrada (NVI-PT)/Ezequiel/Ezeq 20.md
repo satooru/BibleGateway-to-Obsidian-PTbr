@@ -1,8 +1,6 @@
 # Ezequiel 20
 
-[[Ezeq 19|← Ezequiel 19]] | [[Ezequiel]] | [[Ezeq 21|Ezequiel 21 →]]
 
-***
 
 
 ###### 1 
@@ -152,6 +150,4 @@ Todos verão que eu, o Senhor, a acendi; não será apagada".
 ###### 49 
 Então eu disse: Ah, Soberano Senhor! Estão dizendo a meu respeito: "Acaso ele não está apenas contando parábolas?"
 
-***
 
-[[Ezeq 19|← Ezequiel 19]] | [[Ezequiel]] | [[Ezeq 21|Ezequiel 21 →]]

@@ -1,8 +1,6 @@
 # Efésios 6
 
-[[Efes 5|← Efésios 5]] | [[Efésios]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Paz seja com os irmãos, e amor com fé da parte de Deus Pai e do Senhor Jesus C
 ###### 24 
 A graça seja com todos os que amam a nosso Senhor Jesus Cristo com amor incorruptível.
 
-***
 
-[[Efes 5|← Efésios 5]] | [[Efésios]]

@@ -1,8 +1,6 @@
 # Jeremias 19
 
-[[Jer 18|← Jeremias 18]] | [[Jeremias]] | [[Jer 20|Jeremias 20 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Jeremias voltou então de Tofete para onde o Senhor o mandara profetizar e, entr
 ###### 15 
 "Assim diz o Senhor dos Exércitos, o Deus de Israel: 'Ouçam! Trarei sobre esta cidade, e sobre todos os povoados ao redor, todas as desgraças contra eles anunciadas, porque se obstinaram e não quiseram obedecer às minhas palavras'".
 
-***
 
-[[Jer 18|← Jeremias 18]] | [[Jeremias]] | [[Jer 20|Jeremias 20 →]]

@@ -1,8 +1,6 @@
 # 1 Reis 16
 
-[[1 Reis 15|← 1 Reis 15]] | [[1 Reis]] | [[1 Reis 17|1 Reis 17 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Fez também um poste sagrado. Ele provocou a ira do Senhor, o Deus de Israel, ma
 ###### 34 
 Durante o seu reinado, Hiel, de Betel, reconstruiu Jericó. Lançou os alicerces à custa da vida do seu filho mais velho, Abirão, e instalou as suas portas à custa da vida do seu filho mais novo, Segube, de acordo com a palavra que o Senhor tinha falado por meio de Josué, filho de Num.
 
-***
 
-[[1 Reis 15|← 1 Reis 15]] | [[1 Reis]] | [[1 Reis 17|1 Reis 17 →]]

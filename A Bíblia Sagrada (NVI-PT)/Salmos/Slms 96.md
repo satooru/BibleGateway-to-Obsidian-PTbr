@@ -1,8 +1,6 @@
 # Salmos 96
 
-[[Slms 95|← Salmos 95]] | [[Salmos]] | [[Slms 97|Salmos 97 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Regozijem-se os campos e tudo o que neles há! Cantem de alegria todas as árvor
 ###### 13 
 cantem diante do Senhor, porque ele vem, vem julgar a terra; julgará o mundo com justiça e os povos, com a sua fidelidade!
 
-***
 
-[[Slms 95|← Salmos 95]] | [[Salmos]] | [[Slms 97|Salmos 97 →]]

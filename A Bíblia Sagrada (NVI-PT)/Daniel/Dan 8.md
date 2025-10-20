@@ -1,8 +1,6 @@
 # Daniel 8
 
-[[Dan 7|← Daniel 7]] | [[Daniel]] | [[Dan 9|Daniel 9 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Com o intuito de prosperar, ele enganará a muitos e se considerará superior ao
 ###### 27 
 Eu, Daniel, fiquei exausto e doente por vários dias. Depois levantei-me e voltei a cuidar dos negócios do rei. Fiquei assustado com a visão; estava além da compreensão humana.
 
-***
 
-[[Dan 7|← Daniel 7]] | [[Daniel]] | [[Dan 9|Daniel 9 →]]

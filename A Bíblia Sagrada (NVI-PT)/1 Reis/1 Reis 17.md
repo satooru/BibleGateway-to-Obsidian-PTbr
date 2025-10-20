@@ -1,8 +1,6 @@
 # 1 Reis 17
 
-[[1 Reis 16|← 1 Reis 16]] | [[1 Reis]] | [[1 Reis 18|1 Reis 18 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Então Elias levou o menino para baixo, entregou-o à mãe e disse: "Veja, seu f
 ###### 24 
 Então a mulher disse a Elias: "Agora sei que tu és um homem de Deus e que a palavra do Senhor, vinda da tua boca, é a verdade".
 
-***
 
-[[1 Reis 16|← 1 Reis 16]] | [[1 Reis]] | [[1 Reis 18|1 Reis 18 →]]

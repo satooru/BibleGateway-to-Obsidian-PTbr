@@ -1,8 +1,6 @@
 # Números 28
 
-[[Num 27|← Números 27]] | [[Números]] | [[Num 29|Números 29 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Ofereçam também um bode para fazer propiciação por vocês.
 ###### 31 
 Preparem tudo isso junto com a oferta derramada, além do holocausto diário e da oferta de cereal. Verifiquem que os animais sejam sem defeito.
 
-***
 
-[[Num 27|← Números 27]] | [[Números]] | [[Num 29|Números 29 →]]

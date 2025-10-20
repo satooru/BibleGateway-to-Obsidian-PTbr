@@ -1,8 +1,6 @@
 # Levítico 24
 
-[[Lev 23|← Levítico 23]] | [[Levítico]] | [[Lev 25|Levítico 25 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Vocês terão a mesma lei para o estrangeiro e para o natural da terra. Eu sou o
 ###### 23 
 Depois que Moisés falou aos israelitas, levaram o que blasfemou para fora do acampamento e o apedrejaram. Os israelitas fizeram conforme o Senhor tinha ordenado a Moisés.
 
-***
 
-[[Lev 23|← Levítico 23]] | [[Levítico]] | [[Lev 25|Levítico 25 →]]

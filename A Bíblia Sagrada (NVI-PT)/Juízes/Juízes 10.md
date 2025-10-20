@@ -1,8 +1,6 @@
 # Juízes 10
 
-[[Juízes 9|← Juízes 9]] | [[Juízes]] | [[Juízes 11|Juízes 11 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Quando os amonitas foram convocados e acamparam em Gileade, os israelitas reunir
 ###### 18 
 Os líderes do povo de Gileade disseram uns aos outros: "Quem iniciar o ataque contra os amonitas será chefe dos que vivem em Gileade".
 
-***
 
-[[Juízes 9|← Juízes 9]] | [[Juízes]] | [[Juízes 11|Juízes 11 →]]

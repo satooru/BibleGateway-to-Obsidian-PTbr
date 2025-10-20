@@ -1,8 +1,6 @@
 # Isaías 7
 
-[[Isa 6|← Isaías 6]] | [[Isaías]] | [[Isa 8|Isaías 8 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Os homens entrarão ali com arcos e flechas, pois todo o país estará coberto d
 ###### 25 
 E às colinas antes lavradas com enxada você não irá mais, porque terá medo das roseiras bravas e dos espinheiros; nesses lugares os bois ficarão à solta e as ovelhas correrão livremente.
 
-***
 
-[[Isa 6|← Isaías 6]] | [[Isaías]] | [[Isa 8|Isaías 8 →]]

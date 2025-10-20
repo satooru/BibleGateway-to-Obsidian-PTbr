@@ -1,8 +1,6 @@
 # Deuteronômio 7
 
-[[Deut 6|← Deuteronômio 6]] | [[Deuteronômio]] | [[Deut 8|Deuteronômio 8 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Vocês queimarão as imagens dos deuses dessas nações. Não cobicem a prata e 
 ###### 26 
 Não levem coisa alguma que seja detestável para dentro de casa, se não também vocês serão separados para a destruição. Considerem tudo isso proibido e detestem-no totalmente, pois está separado para a destruição.
 
-***
 
-[[Deut 6|← Deuteronômio 6]] | [[Deuteronômio]] | [[Deut 8|Deuteronômio 8 →]]

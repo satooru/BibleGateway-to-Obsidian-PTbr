@@ -1,8 +1,6 @@
 # Êxodo 25
 
-[[Exod 24|← Êxodo 24]] | [[Êxodo]] | [[Exod 26|Êxodo 26 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Com trinta e cinco quilos de ouro puro faça o candelabro e todos esses utensíl
 ###### 40 
 Tenha o cuidado de fazê-lo segundo o modelo que lhe foi mostrado no monte.
 
-***
 
-[[Exod 24|← Êxodo 24]] | [[Êxodo]] | [[Exod 26|Êxodo 26 →]]

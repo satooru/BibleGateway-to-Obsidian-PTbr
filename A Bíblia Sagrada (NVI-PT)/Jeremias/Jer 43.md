@@ -1,8 +1,6 @@
 # Jeremias 43
 
-[[Jer 42|← Jeremias 42]] | [[Jeremias]] | [[Jer 44|Jeremias 44 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Ele incendiará os templos dos deuses do Egito; queimará seus templos e levará
 ###### 13 
 Ele despedaçará as colunas no templo do sol, no Egito, e incendiará os templos dos deuses do Egito".
 
-***
 
-[[Jer 42|← Jeremias 42]] | [[Jeremias]] | [[Jer 44|Jeremias 44 →]]

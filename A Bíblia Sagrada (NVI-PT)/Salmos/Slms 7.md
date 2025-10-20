@@ -1,8 +1,6 @@
 # Salmos 7
 
-[[Slms 6|← Salmos 6]] | [[Salmos]] | [[Slms 8|Salmos 8 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Sua maldade se voltará contra ele; sua violência cairá sobre a sua própria c
 ###### 17 
 Darei graças ao Senhor por sua justiça; ao nome do Senhor Altíssimo cantarei louvores.
 
-***
 
-[[Slms 6|← Salmos 6]] | [[Salmos]] | [[Slms 8|Salmos 8 →]]

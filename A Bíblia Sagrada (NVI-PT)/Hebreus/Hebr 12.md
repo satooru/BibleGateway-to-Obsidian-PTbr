@@ -1,8 +1,6 @@
 # Hebreus 12
 
-[[Hebr 11|← Hebreus 11]] | [[Hebreus]] | [[Hebr 13|Hebreus 13 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Portanto, já que estamos recebendo um Reino inabalável, sejamos agradecidos e,
 ###### 29 
 pois o nosso "Deus é fogo consumidor!"
 
-***
 
-[[Hebr 11|← Hebreus 11]] | [[Hebreus]] | [[Hebr 13|Hebreus 13 →]]

@@ -1,8 +1,6 @@
 # Gênesis 16
 
-[[Gen 15|← Gênesis 15]] | [[Gênesis]] | [[Gen 17|Gênesis 17 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Hagar teve um filho de Abrão, e este lhe deu o nome de Ismael.
 ###### 16 
 Abrão estava com oitenta e seis anos de idade quando Hagar lhe deu Ismael.
 
-***
 
-[[Gen 15|← Gênesis 15]] | [[Gênesis]] | [[Gen 17|Gênesis 17 →]]

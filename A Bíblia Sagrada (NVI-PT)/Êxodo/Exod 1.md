@@ -1,8 +1,6 @@
 # Êxodo 1
 
-[[Êxodo]] | [[Exod 2|Êxodo 2 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Visto que as parteiras temeram a Deus, ele concedeu-lhes que tivessem suas próp
 ###### 22 
 Por isso o faraó ordenou a todo o seu povo: "Lancem ao Nilo todo menino recém-nascido, mas deixem viver as meninas".
 
-***
 
-[[Êxodo]] | [[Exod 2|Êxodo 2 →]]

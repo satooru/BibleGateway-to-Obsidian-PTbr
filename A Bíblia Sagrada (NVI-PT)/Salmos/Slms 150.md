@@ -1,8 +1,6 @@
 # Salmos 150
 
-[[Slms 149|← Salmos 149]] | [[Salmos]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ louvem-no com címbalos sonoros, louvem-no com címbalos ressonantes.
 ###### 6 
 Tudo o que tem vida louve o Senhor! Aleluia!
 
-***
 
-[[Slms 149|← Salmos 149]] | [[Salmos]]

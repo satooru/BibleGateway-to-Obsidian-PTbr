@@ -1,8 +1,6 @@
 # Romanos 4
 
-[[Rom 3|← Romanos 3]] | [[Romanos]] | [[Rom 5|Romanos 5 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ mas também para nós, a quem Deus creditará justiça, a nós, que cremos naque
 ###### 25 
 Ele foi entregue à morte por nossos pecados e ressuscitado para nossa justificação.
 
-***
 
-[[Rom 3|← Romanos 3]] | [[Romanos]] | [[Rom 5|Romanos 5 →]]

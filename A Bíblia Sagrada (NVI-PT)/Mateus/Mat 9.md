@@ -1,8 +1,6 @@
 # Mateus 9
 
-[[Mat 8|← Mateus 8]] | [[Mateus]] | [[Mat 10|Mateus 10 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Então disse aos seus discípulos: "A colheita é grande, mas os trabalhadores s
 ###### 38 
 Peçam, pois, ao Senhor da colheita que envie trabalhadores para a sua colheita".
 
-***
 
-[[Mat 8|← Mateus 8]] | [[Mateus]] | [[Mat 10|Mateus 10 →]]

@@ -1,8 +1,6 @@
 # Provérbios 23
 
-[[Prov 22|← Provérbios 22]] | [[Provérbios]] | [[Prov 24|Provérbios 24 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Você será como quem dorme no meio do mar, como quem se deita no alto das corda
 ###### 35 
 E dirá: "Espancaram-me, mas eu nada senti! Bateram em mim, mas nem percebi! Quando acordarei para que possa beber mais uma vez?"
 
-***
 
-[[Prov 22|← Provérbios 22]] | [[Provérbios]] | [[Prov 24|Provérbios 24 →]]

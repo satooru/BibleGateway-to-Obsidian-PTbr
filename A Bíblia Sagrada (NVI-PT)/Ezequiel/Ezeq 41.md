@@ -1,8 +1,6 @@
 # Ezequiel 41
 
-[[Ezeq 40|← Ezequiel 40]] | [[Ezequiel]] | [[Ezeq 42|Ezequiel 42 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ E nas portas do santuário externo havia querubins e tamareiras esculpidos em re
 ###### 26 
 Nas paredes laterais do pórtico havia janelas estreitas com tamareiras em relevo em cada lado. Os quartos laterais do templo também tinham saliências.
 
-***
 
-[[Ezeq 40|← Ezequiel 40]] | [[Ezequiel]] | [[Ezeq 42|Ezequiel 42 →]]

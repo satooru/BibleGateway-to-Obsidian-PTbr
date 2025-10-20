@@ -1,8 +1,6 @@
 # Esdras 3
 
-[[Esdr 2|← Esdras 2]] | [[Esdras]] | [[Esdr 4|Esdras 4 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Mas muitos dos sacerdotes, dos levitas e dos chefes das famílias mais velhos, q
 ###### 13 
 Não era possível distinguir entre o som dos gritos de alegria e o som do choro, pois o povo fazia enorme barulho. E o som foi ouvido a grande distância.
 
-***
 
-[[Esdr 2|← Esdras 2]] | [[Esdras]] | [[Esdr 4|Esdras 4 →]]

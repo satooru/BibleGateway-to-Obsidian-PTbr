@@ -1,8 +1,6 @@
 # Lucas 4
 
-[[Luc 3|← Lucas 3]] | [[Lucas]] | [[Luc 5|Lucas 5 →]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ Mas ele disse: "É necessário que eu pregue as boas novas do Reino de Deus nout
 ###### 44 
 E continuava pregando nas sinagogas da Judéia.
 
-***
 
-[[Luc 3|← Lucas 3]] | [[Lucas]] | [[Luc 5|Lucas 5 →]]

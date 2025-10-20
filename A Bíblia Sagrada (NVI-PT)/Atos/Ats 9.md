@@ -1,8 +1,6 @@
 # Atos 9
 
-[[Ats 8|← Atos 8]] | [[Atos]] | [[Ats 10|Atos 10 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Este fato se tornou conhecido em toda a cidade de Jope, e muitos creram no Senho
 ###### 43 
 Pedro ficou em Jope durante algum tempo, com um curtidor de couro chamado Simão.
 
-***
 
-[[Ats 8|← Atos 8]] | [[Atos]] | [[Ats 10|Atos 10 →]]

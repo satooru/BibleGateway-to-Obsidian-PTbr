@@ -1,8 +1,6 @@
 # Rute 4
 
-[[Rute 3|← Rute 3]] | [[Rute]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Salmom gerou Boaz; Boaz gerou Obede;
 ###### 22 
 Obede gerou Jessé; e Jessé gerou Davi.
 
-***
 
-[[Rute 3|← Rute 3]] | [[Rute]]

@@ -1,8 +1,6 @@
 # Ezequiel 40
 
-[[Ezeq 39|← Ezequiel 39]] | [[Ezequiel]] | [[Ezeq 41|Ezequiel 41 →]]
 
-***
 
 
 ###### 1 
@@ -152,6 +150,4 @@ A seguir levou-me ao pórtico do templo e mediu os seus batentes; eles tinham do
 ###### 49 
 O pórtico tinha dez metros de largura e seis metros da frente aos fundos. Havia um lance de escadas que dava acesso a ele, e três colunas em cada lado dos batentes.
 
-***
 
-[[Ezeq 39|← Ezequiel 39]] | [[Ezequiel]] | [[Ezeq 41|Ezequiel 41 →]]

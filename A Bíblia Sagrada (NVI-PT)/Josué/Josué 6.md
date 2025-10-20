@@ -1,8 +1,6 @@
 # Josué 6
 
-[[Josué 5|← Josué 5]] | [[Josué]] | [[Josué 7|Josué 7 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Naquela ocasião Josué pronunciou este juramento solene: "Maldito seja diante d
 ###### 27 
 Assim o Senhor esteve com Josué, cuja fama espalhou-se por toda a região.
 
-***
 
-[[Josué 5|← Josué 5]] | [[Josué]] | [[Josué 7|Josué 7 →]]

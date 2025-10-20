@@ -1,8 +1,6 @@
 # Salmos 85
 
-[[Slms 84|← Salmos 84]] | [[Salmos]] | [[Slms 86|Salmos 86 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ O Senhor nos trará bênçãos, e a nossa terra dará a sua colheita.
 ###### 13 
 A justiça irá adiante dele e preparará o caminho para os seus passos.
 
-***
 
-[[Slms 84|← Salmos 84]] | [[Salmos]] | [[Slms 86|Salmos 86 →]]

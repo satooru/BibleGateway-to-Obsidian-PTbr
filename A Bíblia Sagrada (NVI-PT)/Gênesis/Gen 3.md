@@ -1,8 +1,6 @@
 # Gênesis 3
 
-[[Gen 2|← Gênesis 2]] | [[Gênesis]] | [[Gen 4|Gênesis 4 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Por isso o Senhor Deus o mandou embora do jardim do Éden para cultivar o solo d
 ###### 24 
 Depois de expulsar o homem, colocou a leste do jardim do Éden querubins e uma espada flamejante que se movia, guardando o caminho para a árvore da vida.
 
-***
 
-[[Gen 2|← Gênesis 2]] | [[Gênesis]] | [[Gen 4|Gênesis 4 →]]

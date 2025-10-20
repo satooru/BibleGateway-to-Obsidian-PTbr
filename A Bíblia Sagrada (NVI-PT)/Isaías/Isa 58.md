@@ -1,8 +1,6 @@
 # Isaías 58
 
-[[Isa 57|← Isaías 57]] | [[Isaías]] | [[Isa 59|Isaías 59 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Seu povo reconstruirá as velhas ruínas e restaurará os alicerces antigos; voc
 ###### 14 
 então você terá no Senhor a sua alegria, e eu farei com que você cavalgue nos altos da terra e se banqueteie com a herança de Jacó, seu pai." É o Senhor quem fala.
 
-***
 
-[[Isa 57|← Isaías 57]] | [[Isaías]] | [[Isa 59|Isaías 59 →]]

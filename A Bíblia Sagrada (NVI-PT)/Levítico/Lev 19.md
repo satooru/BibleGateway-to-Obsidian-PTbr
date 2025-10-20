@@ -1,8 +1,6 @@
 # Levítico 19
 
-[[Lev 18|← Levítico 18]] | [[Levítico]] | [[Lev 20|Levítico 20 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Usem balanças de pesos honestos, tanto para cereais quanto para líquidos. Eu s
 ###### 37 
 "Obedeçam a todos os meus decretos e a todas as minhas leis e pratiquem-nos. Eu sou o Senhor".
 
-***
 
-[[Lev 18|← Levítico 18]] | [[Levítico]] | [[Lev 20|Levítico 20 →]]

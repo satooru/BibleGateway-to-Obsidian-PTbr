@@ -1,8 +1,6 @@
 # Gênesis 33
 
-[[Gen 32|← Gênesis 32]] | [[Gênesis]] | [[Gen 34|Gênesis 34 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Por cem peças de prata comprou dos filhos de Hamor, pai de Siquém, a parte do 
 ###### 20 
 Ali edificou um altar e lhe chamou El Elohe Israel.
 
-***
 
-[[Gen 32|← Gênesis 32]] | [[Gênesis]] | [[Gen 34|Gênesis 34 →]]

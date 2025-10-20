@@ -1,8 +1,6 @@
 # Números 5
 
-[[Num 4|← Números 4]] | [[Números]] | [[Num 6|Números 6 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ ou quando o ciúme se apoderar de um homem porque suspeita de sua mulher. O sace
 ###### 31 
 Se a suspeita se confirmar ou não, o marido estará inocente; mas a mulher sofrerá as conseqüências da sua iniqüidade".
 
-***
 
-[[Num 4|← Números 4]] | [[Números]] | [[Num 6|Números 6 →]]

@@ -1,8 +1,6 @@
 # Jeremias 45
 
-[[Jer 44|← Jeremias 44]] | [[Jeremias]] | [[Jer 46|Jeremias 46 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ No quarto ano do reinado de Jeoaquim, filho de Josias, rei de Judá, depois que 
 ###### 5 
 E então? Você deveria buscar coisas especiais para você? Não as busque, pois trarei desgraça sobre toda a humanidade', diz o Senhor, 'mas eu o deixarei escapar com vida onde quer que você vá'".
 
-***
 
-[[Jer 44|← Jeremias 44]] | [[Jeremias]] | [[Jer 46|Jeremias 46 →]]

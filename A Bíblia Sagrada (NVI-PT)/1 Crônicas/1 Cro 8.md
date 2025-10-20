@@ -1,8 +1,6 @@
 # 1 Crônicas 8
 
-[[1 Cro 7|← 1 Crônicas 7]] | [[1 Crônicas]] | [[1 Cro 9|1 Crônicas 9 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Estes foram os filhos de Eseque, seu irmão: Ulão, o mais velho, Jeús, o segun
 ###### 40 
 Os filhos de Ulão eram soldados valentes e bons flecheiros. Tiveram muitos filhos e netos; eram cento e cinqüenta ao todo. Todos esses foram descendentes de Benjamim.
 
-***
 
-[[1 Cro 7|← 1 Crônicas 7]] | [[1 Crônicas]] | [[1 Cro 9|1 Crônicas 9 →]]

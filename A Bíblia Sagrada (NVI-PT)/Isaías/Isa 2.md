@@ -1,8 +1,6 @@
 # Isaías 2
 
-[[Isa 1|← Isaías 1]] | [[Isaías]] | [[Isa 3|Isaías 3 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Fugirão para as cavernas das rochas e para as brechas dos penhascos, por causa 
 ###### 22 
 Parem de confiar no homem, cuja vida não passa de um sopro em suas narinas. Que valor ele tem?
 
-***
 
-[[Isa 1|← Isaías 1]] | [[Isaías]] | [[Isa 3|Isaías 3 →]]

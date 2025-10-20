@@ -1,8 +1,6 @@
 # Jeremias 3
 
-[[Jer 2|← Jeremias 2]] | [[Jeremias]] | [[Jer 4|Jeremias 4 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Desde a nossa juventude, Baal, o deus da vergonha, tem consumido o fruto do trab
 ###### 25 
 Seja a vergonha a nossa cama e a desonra, o nosso cobertor. Pecamos contra o Senhor, o nosso Deus, tanto nós como os nossos antepassados, desde a nossa juventude até o dia de hoje; e não temos obedecido ao Senhor, ao nosso Deus."
 
-***
 
-[[Jer 2|← Jeremias 2]] | [[Jeremias]] | [[Jer 4|Jeremias 4 →]]

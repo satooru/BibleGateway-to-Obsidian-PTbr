@@ -1,8 +1,6 @@
 # Miqueias 6
 
-[[Miq 5|← Miqueias 5]] | [[Miqueias]] | [[Miq 7|Miqueias 7 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Vocês plantarão, mas não colherão; espremerão azeitonas, mas não se ungir�
 ###### 16 
 Vocês têm obedecido aos decretos de Onri e a todas as práticas da família de Acabe, e têm seguido as tradições deles. Por isso os entregarei à ruína, e o seu povo ao desprezo; vocês sofrerão a zombaria das nações."
 
-***
 
-[[Miq 5|← Miqueias 5]] | [[Miqueias]] | [[Miq 7|Miqueias 7 →]]

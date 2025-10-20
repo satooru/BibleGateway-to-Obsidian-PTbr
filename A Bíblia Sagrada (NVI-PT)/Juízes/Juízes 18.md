@@ -1,8 +1,6 @@
 # Juízes 18
 
-[[Juízes 17|← Juízes 17]] | [[Juízes]] | [[Juízes 19|Juízes 19 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Eles levantaram para si o ídolo, e Jônatas, filho de Gérson, neto de Moisés,
 ###### 31 
 Ficaram com o ídolo feito por Mica durante todo o tempo em que o santuário de Deus esteve em Siló.
 
-***
 
-[[Juízes 17|← Juízes 17]] | [[Juízes]] | [[Juízes 19|Juízes 19 →]]

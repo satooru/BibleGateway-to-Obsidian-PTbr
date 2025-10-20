@@ -1,8 +1,6 @@
 # Ester 10
 
-[[Estr 9|← Ester 9]] | [[Ester]]
 
-***
 
 
 ###### 1 
@@ -14,6 +12,4 @@ Todos os seus atos de força e de poder, e o relato completo da grandeza de Mard
 ###### 3 
 O judeu Mardoqueu foi o segundo na hierarquia, depois do rei Xerxes. Era homem importante entre os judeus e foi muito amado por eles, pois trabalhou para o bem do seu povo e promoveu o bem-estar de todos.
 
-***
 
-[[Estr 9|← Ester 9]] | [[Ester]]

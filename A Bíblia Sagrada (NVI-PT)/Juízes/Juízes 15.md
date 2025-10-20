@@ -1,8 +1,6 @@
 # Juízes 15
 
-[[Juízes 14|← Juízes 14]] | [[Juízes]] | [[Juízes 16|Juízes 16 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Deus então abriu a rocha que há em Leí, e dela saiu água. Sansão bebeu, sua
 ###### 20 
 Sansão liderou Israel durante vinte anos, no tempo do domínio dos filisteus.
 
-***
 
-[[Juízes 14|← Juízes 14]] | [[Juízes]] | [[Juízes 16|Juízes 16 →]]

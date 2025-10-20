@@ -1,8 +1,6 @@
 # Jonas 2
 
-[[Jon 1|← Jonas 1]] | [[Jonas]] | [[Jon 3|Jonas 3 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Mas eu, com um cântico de gratidão, oferecerei sacrifício a ti. O que eu prom
 ###### 10 
 E o Senhor deu ordens ao peixe, e ele vomitou Jonas em terra firme.
 
-***
 
-[[Jon 1|← Jonas 1]] | [[Jonas]] | [[Jon 3|Jonas 3 →]]

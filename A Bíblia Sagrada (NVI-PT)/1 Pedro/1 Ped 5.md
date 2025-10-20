@@ -1,8 +1,6 @@
 # 1 Pedro 5
 
-[[1 Ped 4|← 1 Pedro 4]] | [[1 Pedro]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Aquela que está em Babilônia, também eleita, envia-lhes saudações, e també
 ###### 14 
 Saúdem uns aos outros com beijo de santo amor. Paz a todos vocês que estão em Cristo.
 
-***
 
-[[1 Ped 4|← 1 Pedro 4]] | [[1 Pedro]]

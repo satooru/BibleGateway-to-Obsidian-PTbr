@@ -1,8 +1,6 @@
 # Colossenses 1
 
-[[Colossenses]] | [[Col 2|Colossenses 2 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Nós o proclamamos, advertindo e ensinando a cada um com toda a sabedoria, para 
 ###### 29 
 Para isso eu me esforço, lutando conforme a sua força, que atua poderosamente em mim.
 
-***
 
-[[Colossenses]] | [[Col 2|Colossenses 2 →]]

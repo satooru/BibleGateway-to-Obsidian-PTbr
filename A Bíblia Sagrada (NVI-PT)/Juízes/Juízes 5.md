@@ -1,8 +1,6 @@
 # Juízes 5
 
-[[Juízes 4|← Juízes 4]] | [[Juízes]] | [[Juízes 6|Juízes 6 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ As mais sábias de suas damas respondiam, e ela continuava falando consigo mesma
 ###### 31 
 "Assim pereçam todos os teus inimigos, ó Senhor! Mas os que te amam sejam como o sol quando se levanta na sua força". E a terra teve paz durante quarenta anos.
 
-***
 
-[[Juízes 4|← Juízes 4]] | [[Juízes]] | [[Juízes 6|Juízes 6 →]]

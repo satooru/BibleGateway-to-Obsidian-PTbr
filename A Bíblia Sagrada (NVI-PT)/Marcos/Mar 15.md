@@ -1,8 +1,6 @@
 # Marcos 15
 
-[[Mar 14|← Marcos 14]] | [[Marcos]] | [[Mar 16|Marcos 16 →]]
 
-***
 
 
 ###### 1 
@@ -146,6 +144,4 @@ Então José comprou um lençol de linho, baixou o corpo da cruz, envolveu-o no 
 ###### 47 
 Maria Madalena e Maria, mãe de José, viram onde ele fora colocado.
 
-***
 
-[[Mar 14|← Marcos 14]] | [[Marcos]] | [[Mar 16|Marcos 16 →]]

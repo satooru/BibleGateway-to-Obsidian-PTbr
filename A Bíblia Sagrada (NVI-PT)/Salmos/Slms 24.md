@@ -1,8 +1,6 @@
 # Salmos 24
 
-[[Slms 23|← Salmos 23]] | [[Salmos]] | [[Slms 25|Salmos 25 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Abram-se, ó portais; abram-se, ó portas antigas, para que o Rei da glória ent
 ###### 10 
 Quem é esse Rei da glória? O Senhor dos Exércitos; ele é o Rei da glória!Pausa
 
-***
 
-[[Slms 23|← Salmos 23]] | [[Salmos]] | [[Slms 25|Salmos 25 →]]

@@ -1,8 +1,6 @@
 # 2 Reis 10
 
-[[2 Reis 9|← 2 Reis 9]] | [[2 Reis]] | [[2 Reis 11|2 Reis 11 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Jeú descansou com os seus antepassados e foi sepultado em Samaria. Seu filho Je
 ###### 36 
 Reinou Jeú vinte e oito anos sobre Israel em Samaria.
 
-***
 
-[[2 Reis 9|← 2 Reis 9]] | [[2 Reis]] | [[2 Reis 11|2 Reis 11 →]]

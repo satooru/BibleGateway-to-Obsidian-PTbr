@@ -1,8 +1,6 @@
 # Josué 13
 
-[[Josué 12|← Josué 12]] | [[Josué]] | [[Josué 14|Josué 14 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Essa foi a herança que Moisés lhes deu quando estava na planície de Moabe, do
 ###### 33 
 Mas à tribo de Levi Moisés não deu herança alguma; o Senhor, o Deus de Israel, é a herança deles, como já lhes dissera.
 
-***
 
-[[Josué 12|← Josué 12]] | [[Josué]] | [[Josué 14|Josué 14 →]]

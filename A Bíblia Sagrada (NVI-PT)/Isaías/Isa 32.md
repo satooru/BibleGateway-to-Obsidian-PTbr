@@ -1,8 +1,6 @@
 # Isaías 32
 
-[[Isa 31|← Isaías 31]] | [[Isaías]] | [[Isa 33|Isaías 33 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ mesmo que a saraiva arrase a floresta e a cidade seja nivelada ao pó.
 ###### 20 
 Como vocês serão felizes, semeando perto das águas, e deixando soltos os bois e os jumentos!
 
-***
 
-[[Isa 31|← Isaías 31]] | [[Isaías]] | [[Isa 33|Isaías 33 →]]

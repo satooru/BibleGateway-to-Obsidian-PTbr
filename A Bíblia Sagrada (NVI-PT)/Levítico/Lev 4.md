@@ -1,8 +1,6 @@
 # Levítico 4
 
-[[Lev 3|← Levítico 3]] | [[Levítico]] | [[Lev 5|Levítico 5 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Então o sacerdote pegará com o dedo um pouco do sangue da oferta pelo pecado e
 ###### 35 
 Retirará toda a gordura, como se retira a gordura do cordeiro do sacrifício de comunhão; o sacerdote a queimará no altar, em cima das ofertas dedicadas ao Senhor, preparadas no fogo. Assim o sacerdote fará em favor dele propiciação pelo pecado que cometeu, e ele será perdoado.
 
-***
 
-[[Lev 3|← Levítico 3]] | [[Levítico]] | [[Lev 5|Levítico 5 →]]

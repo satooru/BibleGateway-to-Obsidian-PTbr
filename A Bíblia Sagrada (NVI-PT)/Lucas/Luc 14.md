@@ -1,8 +1,6 @@
 # Lucas 14
 
-[[Luc 13|← Lucas 13]] | [[Lucas]] | [[Luc 15|Lucas 15 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Da mesma forma, qualquer de vocês que não renunciar a tudo o que possui não p
 ###### 35 
 Não serve nem para o solo nem para adubo; é jogado fora. "Aquele que tem ouvidos para ouvir, ouça".
 
-***
 
-[[Luc 13|← Lucas 13]] | [[Lucas]] | [[Luc 15|Lucas 15 →]]

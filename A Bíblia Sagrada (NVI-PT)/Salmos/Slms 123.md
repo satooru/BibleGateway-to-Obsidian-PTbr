@@ -1,8 +1,6 @@
 # Salmos 123
 
-[[Slms 122|← Salmos 122]] | [[Salmos]] | [[Slms 124|Salmos 124 →]]
 
-***
 
 
 ###### 1 
@@ -17,6 +15,4 @@ Misericórdia, Senhor! Tem misericórdia de nós! Já estamos cansados de tanto 
 ###### 4 
 Estamos cansados de tanta zombaria dos orgulhosos e do desprezo dos arrogantes.
 
-***
 
-[[Slms 122|← Salmos 122]] | [[Salmos]] | [[Slms 124|Salmos 124 →]]

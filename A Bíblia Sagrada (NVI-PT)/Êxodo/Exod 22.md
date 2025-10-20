@@ -1,8 +1,6 @@
 # Êxodo 22
 
-[[Exod 21|← Êxodo 21]] | [[Êxodo]] | [[Exod 23|Êxodo 23 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ e a primeira cria das vacas, das ovelhas e das cabras. Durante sete dias a cria 
 ###### 31 
 "Vocês serão meu povo santo. Não comam a carne de nenhum animal despedaçado por feras no campo; joguem-na aos cães.
 
-***
 
-[[Exod 21|← Êxodo 21]] | [[Êxodo]] | [[Exod 23|Êxodo 23 →]]

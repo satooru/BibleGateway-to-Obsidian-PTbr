@@ -1,8 +1,6 @@
 # 1 Reis 12
 
-[[1 Reis 11|← 1 Reis 11]] | [[1 Reis]] | [[1 Reis 13|1 Reis 13 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Instituiu uma festa no décimo quinto dia do oitavo mês, semelhante à festa re
 ###### 33 
 No décimo quinto dia do oitavo mês, data que ele mesmo escolheu, ofereceu sacrifícios no altar que havia construído em Betel. Assim ele instituiu a festa para os israelitas e foi ao altar para queimar incenso.
 
-***
 
-[[1 Reis 11|← 1 Reis 11]] | [[1 Reis]] | [[1 Reis 13|1 Reis 13 →]]

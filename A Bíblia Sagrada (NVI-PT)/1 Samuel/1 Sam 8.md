@@ -1,8 +1,6 @@
 # 1 Samuel 8
 
-[[1 Sam 7|← 1 Samuel 7]] | [[1 Samuel]] | [[1 Sam 9|1 Samuel 9 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Depois de ter ouvido tudo o que o povo disse, Samuel o repetiu perante o Senhor.
 ###### 22 
 E o Senhor respondeu: "Atenda-os e dê-lhes um rei". Então Samuel disse aos homens de Israel: "Volte cada um para a sua cidade".
 
-***
 
-[[1 Sam 7|← 1 Samuel 7]] | [[1 Samuel]] | [[1 Sam 9|1 Samuel 9 →]]

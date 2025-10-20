@@ -1,8 +1,6 @@
 # Provérbios 21
 
-[[Prov 20|← Provérbios 20]] | [[Provérbios]] | [[Prov 22|Provérbios 22 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Não há sabedoria alguma, nem discernimento algum, nem plano algum que possa op
 ###### 31 
 Prepara-se o cavalo para o dia da batalha, mas o Senhor é que dá a vitória.
 
-***
 
-[[Prov 20|← Provérbios 20]] | [[Provérbios]] | [[Prov 22|Provérbios 22 →]]

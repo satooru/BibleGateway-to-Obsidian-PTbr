@@ -1,8 +1,6 @@
 # 1 Samuel 9
 
-[[1 Sam 8|← 1 Samuel 8]] | [[1 Samuel]] | [[1 Sam 10|1 Samuel 10 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Ao romper do dia, quando se levantaram, Samuel chamou Saul no terraço e disse: 
 ###### 27 
 Enquanto desciam para a saída da cidade, Samuel disse a Saul: "Diga ao servo que vá na frente". O servo foi e Samuel prosseguiu: "Fique você aqui um instante, para que eu lhe dê uma mensagem da parte de Deus".
 
-***
 
-[[1 Sam 8|← 1 Samuel 8]] | [[1 Samuel]] | [[1 Sam 10|1 Samuel 10 →]]

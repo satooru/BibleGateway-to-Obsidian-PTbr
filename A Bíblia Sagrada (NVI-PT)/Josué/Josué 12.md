@@ -1,8 +1,6 @@
 # Josué 12
 
-[[Josué 11|← Josué 11]] | [[Josué]] | [[Josué 13|Josué 13 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ o rei de Dor em Nafote-Dor, o rei de Goim de Gilgal,
 ###### 24 
 e o rei de Tirza. Trinta e um reis ao todo.
 
-***
 
-[[Josué 11|← Josué 11]] | [[Josué]] | [[Josué 13|Josué 13 →]]

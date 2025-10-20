@@ -1,8 +1,6 @@
 # Gênesis 12
 
-[[Gen 11|← Gênesis 11]] | [[Gênesis]] | [[Gen 13|Gênesis 13 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Por que disse que era sua irmã? Foi por isso que eu a tomei para ser minha mulh
 ###### 20 
 A seguir o faraó deu ordens para que providenciassem o necessário para que Abrão partisse, com sua mulher e com tudo o que possuía.
 
-***
 
-[[Gen 11|← Gênesis 11]] | [[Gênesis]] | [[Gen 13|Gênesis 13 →]]

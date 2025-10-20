@@ -1,8 +1,6 @@
 # Filipenses 4
 
-[[Fil 3|← Filipenses 3]] | [[Filipenses]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Todos os santos lhes enviam saudações, especialmente os que estão no palácio
 ###### 23 
 A graça do Senhor Jesus Cristo seja com o espírito de vocês. Amém.
 
-***
 
-[[Fil 3|← Filipenses 3]] | [[Filipenses]]

@@ -1,8 +1,6 @@
 # Provérbios 27
 
-[[Prov 26|← Provérbios 26]] | [[Provérbios]] | [[Prov 28|Provérbios 28 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ os cordeiros lhe fornecerão roupa, e os bodes lhe renderão o preço de um camp
 ###### 27 
 Haverá fartura de leite de cabra para alimentar você e sua família, e para sustentar as suas servas.
 
-***
 
-[[Prov 26|← Provérbios 26]] | [[Provérbios]] | [[Prov 28|Provérbios 28 →]]

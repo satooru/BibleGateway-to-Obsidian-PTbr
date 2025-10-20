@@ -1,8 +1,6 @@
 # Salmos 23
 
-[[Slms 22|← Salmos 22]] | [[Salmos]] | [[Slms 24|Salmos 24 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Preparas um banquete para mim à vista dos meus inimigos. Tu me honras, ungindo 
 ###### 6 
 Sei que a bondade e a fidelidade me acompanharão todos os dias da minha vida, e voltarei à casa do Senhor enquanto eu viver.
 
-***
 
-[[Slms 22|← Salmos 22]] | [[Salmos]] | [[Slms 24|Salmos 24 →]]

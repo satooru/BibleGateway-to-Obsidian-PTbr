@@ -1,8 +1,6 @@
 # Números 25
 
-[[Num 24|← Números 24]] | [[Números]] | [[Num 26|Números 26 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ O Senhor disse a Moisés:
 ###### 18 
 porque trataram vocês como inimigos quando os enganaram no caso de Peor e de Cosbi, filha de um líder midianita, mulher do povo deles que foi morta pela praga que enviei por causa de Peor".
 
-***
 
-[[Num 24|← Números 24]] | [[Números]] | [[Num 26|Números 26 →]]

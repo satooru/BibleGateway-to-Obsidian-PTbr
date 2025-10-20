@@ -1,8 +1,6 @@
 # 1 Reis 1
 
-[[1 Reis]] | [[1 Reis 2|1 Reis 2 →]]
 
-***
 
 
 ###### 1 
@@ -164,6 +162,4 @@ Salomão respondeu: "Se ele se mostrar confiável, não cairá nem um só fio de
 ###### 53 
 Então o rei enviou alguns soldados, e eles o fizeram descer do altar. E Adonias veio e se curvou solenemente perante o rei Salomão, que lhe disse: "Vá para casa".
 
-***
 
-[[1 Reis]] | [[1 Reis 2|1 Reis 2 →]]

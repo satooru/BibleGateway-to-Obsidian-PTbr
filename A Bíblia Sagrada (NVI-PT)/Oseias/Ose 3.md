@@ -1,8 +1,6 @@
 # Oseias 3
 
-[[Ose 2|← Oseias 2]] | [[Oseias]] | [[Ose 4|Oseias 4 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ Pois os israelitas viverão muitos dias sem rei e sem líder, sem sacrifício e 
 ###### 5 
 Depois disso os israelitas voltarão e buscarão o Senhor, o seu Deus, e Davi, seu rei. Virão tremendo atrás do Senhor e das suas bênçãos, nos últimos dias.
 
-***
 
-[[Ose 2|← Oseias 2]] | [[Oseias]] | [[Ose 4|Oseias 4 →]]

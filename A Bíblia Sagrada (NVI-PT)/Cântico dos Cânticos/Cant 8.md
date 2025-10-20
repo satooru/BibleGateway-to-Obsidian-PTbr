@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 8
 
-[[Cant 7|← Cântico dos Cânticos 7]] | [[Cântico dos Cânticos]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Você, que habita nos jardins, os amigos desejam ouvi-la; deixe-me ouvir a sua v
 ###### 14 
 Venha depressa, meu amado, e seja como uma gazela, ou como um cervo novo saltando sobre os montes cobertos de especiarias.
 
-***
 
-[[Cant 7|← Cântico dos Cânticos 7]] | [[Cântico dos Cânticos]]

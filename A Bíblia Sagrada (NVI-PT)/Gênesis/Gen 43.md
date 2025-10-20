@@ -1,8 +1,6 @@
 # Gênesis 43
 
-[[Gen 42|← Gênesis 42]] | [[Gênesis]] | [[Gen 44|Gênesis 44 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Seus irmãos foram colocados à mesa perante ele por ordem de idade, do mais vel
 ###### 34 
 Então lhes serviram da comida da mesa de José, e a porção de Benjamim era cinco vezes maior que a dos outros. E eles festejaram e beberam à vontade.
 
-***
 
-[[Gen 42|← Gênesis 42]] | [[Gênesis]] | [[Gen 44|Gênesis 44 →]]

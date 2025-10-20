@@ -1,8 +1,6 @@
 # Salmos 4
 
-[[Slms 3|← Salmos 3]] | [[Salmos]] | [[Slms 5|Salmos 5 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Encheste o meu coração de alegria, alegria maior do que a daqueles que têm fa
 ###### 8 
 Em paz me deito e logo adormeço, pois só tu, Senhor, me fazes viver em segurança.
 
-***
 
-[[Slms 3|← Salmos 3]] | [[Salmos]] | [[Slms 5|Salmos 5 →]]

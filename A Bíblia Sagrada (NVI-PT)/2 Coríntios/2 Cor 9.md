@@ -1,8 +1,6 @@
 # 2 Coríntios 9
 
-[[2 Cor 8|← 2 Coríntios 8]] | [[2 Coríntios]] | [[2 Cor 10|2 Coríntios 10 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ E nas orações que fazem por vocês, eles estarão cheios de amor por vocês, p
 ###### 15 
 Graças a Deus por seu dom indescritível!
 
-***
 
-[[2 Cor 8|← 2 Coríntios 8]] | [[2 Coríntios]] | [[2 Cor 10|2 Coríntios 10 →]]

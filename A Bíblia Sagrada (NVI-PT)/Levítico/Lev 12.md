@@ -1,8 +1,6 @@
 # Levítico 12
 
-[[Lev 11|← Levítico 11]] | [[Levítico]] | [[Lev 13|Levítico 13 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Ele os oferecerá ao Senhor para fazer propiciação por ela, que ficará pura d
 ###### 8 
 Se ela não tiver recursos para oferecer um cordeiro, poderá trazer duas rolinhas ou dois pombinhos, um para o holocausto e o outro para a oferta pelo pecado. Assim o sacerdote fará propiciação por ela, e ela ficará pura".
 
-***
 
-[[Lev 11|← Levítico 11]] | [[Levítico]] | [[Lev 13|Levítico 13 →]]

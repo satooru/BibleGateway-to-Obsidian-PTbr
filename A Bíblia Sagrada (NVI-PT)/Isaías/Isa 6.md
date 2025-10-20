@@ -1,8 +1,6 @@
 # Isaías 6
 
-[[Isa 5|← Isaías 5]] | [[Isaías]] | [[Isa 7|Isaías 7 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ até que o Senhor tenha enviado todos para longe e a terra esteja totalmente des
 ###### 13 
 E ainda que um décimo fique no país, esses também serão destruídos. Mas, assim como o terebinto e o carvalho deixam o tronco quando são derrubados, assim a santa semente será o seu tronco".
 
-***
 
-[[Isa 5|← Isaías 5]] | [[Isaías]] | [[Isa 7|Isaías 7 →]]

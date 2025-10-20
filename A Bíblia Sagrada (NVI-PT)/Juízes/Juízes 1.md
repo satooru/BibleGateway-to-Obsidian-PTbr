@@ -1,8 +1,6 @@
 # Juízes 1
 
-[[Juízes]] | [[Juízes 2|Juízes 2 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ E os amorreus igualmente estavam decididos a resistir no monte Heres, em Aijalom
 ###### 36 
 A fronteira dos amorreus ia da subida de Acrabim até Selá, e mais adiante.
 
-***
 
-[[Juízes]] | [[Juízes 2|Juízes 2 →]]

@@ -1,8 +1,6 @@
 # Amós 1
 
-[[Amós]] | [[Amós 2|Amós 2 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ porei fogo nos muros de Rabá, e as chamas consumirão as suas fortalezas em mei
 ###### 15 
 O seu rei irá para o exílio, ele e toda a sua corte", diz o Senhor.
 
-***
 
-[[Amós]] | [[Amós 2|Amós 2 →]]

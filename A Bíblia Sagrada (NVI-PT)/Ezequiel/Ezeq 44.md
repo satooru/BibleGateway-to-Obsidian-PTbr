@@ -1,8 +1,6 @@
 # Ezequiel 44
 
-[[Ezeq 43|← Ezequiel 43]] | [[Ezequiel]] | [[Ezeq 45|Ezequiel 45 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ O melhor de todos os primeiros frutos e de todas as contribuições que vocês f
 ###### 31 
 Os sacerdotes não comerão a carne de aves ou de animais encontrados mortos ou despedaçados por animais selvagens.
 
-***
 
-[[Ezeq 43|← Ezequiel 43]] | [[Ezequiel]] | [[Ezeq 45|Ezequiel 45 →]]

@@ -1,8 +1,6 @@
 # Salmos 71
 
-[[Slms 70|← Salmos 70]] | [[Salmos]] | [[Slms 72|Salmos 72 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Os meus lábios gritarão de alegria quando eu cantar louvores a ti, pois tu me 
 ###### 24 
 Também a minha língua sempre falará dos teus atos de justiça, pois os que queriam prejudicar-me foram humilhados e ficaram frustrados.
 
-***
 
-[[Slms 70|← Salmos 70]] | [[Salmos]] | [[Slms 72|Salmos 72 →]]

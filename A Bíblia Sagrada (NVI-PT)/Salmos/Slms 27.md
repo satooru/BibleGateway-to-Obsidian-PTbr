@@ -1,8 +1,6 @@
 # Salmos 27
 
-[[Slms 26|← Salmos 26]] | [[Salmos]] | [[Slms 28|Salmos 28 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Apesar disso, esta certeza eu tenho: viverei até ver a bondade do Senhor na ter
 ###### 14 
 Espere no Senhor. Seja forte! Coragem! Espere no Senhor.
 
-***
 
-[[Slms 26|← Salmos 26]] | [[Salmos]] | [[Slms 28|Salmos 28 →]]

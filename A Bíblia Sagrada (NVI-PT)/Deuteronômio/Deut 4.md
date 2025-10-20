@@ -1,8 +1,6 @@
 # Deuteronômio 4
 
-[[Deut 3|← Deuteronômio 3]] | [[Deuteronômio]] | [[Deut 5|Deuteronômio 5 →]]
 
-***
 
 
 ###### 1 
@@ -152,6 +150,4 @@ Essa terra estendia-se desde Aroer, na margem do ribeiro do Arnom, até o monte 
 ###### 49 
 e incluía toda a região da Arabá, a leste do Jordão, até o mar da Arabá, abaixo das encostas do Pisga.
 
-***
 
-[[Deut 3|← Deuteronômio 3]] | [[Deuteronômio]] | [[Deut 5|Deuteronômio 5 →]]

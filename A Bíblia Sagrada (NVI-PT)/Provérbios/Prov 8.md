@@ -1,8 +1,6 @@
 # Provérbios 8
 
-[[Prov 7|← Provérbios 7]] | [[Provérbios]] | [[Prov 9|Provérbios 9 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Pois todo aquele que me encontra, encontra a vida e recebe o favor do Senhor.
 ###### 36 
 Mas aquele que de mim se afasta, a si mesmo se agride; todos os que me odeiam amam a morte".
 
-***
 
-[[Prov 7|← Provérbios 7]] | [[Provérbios]] | [[Prov 9|Provérbios 9 →]]

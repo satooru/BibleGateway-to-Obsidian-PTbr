@@ -1,8 +1,6 @@
 # Números 34
 
-[[Num 33|← Números 33]] | [[Números]] | [[Num 35|Números 35 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Pedael, filho de Amiúde, o líder da tribo de Naftali".
 ###### 29 
 Foram esses os homens a quem o Senhor ordenou que distribuíssem a herança aos israelitas na terra de Canaã.
 
-***
 
-[[Num 33|← Números 33]] | [[Números]] | [[Num 35|Números 35 →]]

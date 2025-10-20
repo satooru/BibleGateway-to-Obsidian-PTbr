@@ -1,8 +1,6 @@
 # Salmos 82
 
-[[Slms 81|← Salmos 81]] | [[Salmos]] | [[Slms 83|Salmos 83 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Mas vocês morrerão como simples homens; cairão como qualquer outro governante
 ###### 8 
 Levanta-te, ó Deus, julga a terra, pois todas as nações te pertencem
 
-***
 
-[[Slms 81|← Salmos 81]] | [[Salmos]] | [[Slms 83|Salmos 83 →]]

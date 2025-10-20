@@ -1,8 +1,6 @@
 # 2 Reis 19
 
-[[2 Reis 18|← 2 Reis 18]] | [[2 Reis]] | [[2 Reis 20|2 Reis 20 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Então Senaqueribe, rei da Assíria, desmontou o acampamento e foi embora. Volto
 ###### 37 
 Certo dia, enquanto ele estava adorando no templo de seu deus Nisroque, seus filhos Adrameleque e Sarezer mataram-no à espada e fugiram para a terra de Ararate. Seu filho Esar-Hadom foi o seu sucessor.
 
-***
 
-[[2 Reis 18|← 2 Reis 18]] | [[2 Reis]] | [[2 Reis 20|2 Reis 20 →]]

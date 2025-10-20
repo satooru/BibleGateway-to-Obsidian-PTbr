@@ -1,8 +1,6 @@
 # Ezequiel 8
 
-[[Ezeq 7|← Ezequiel 7]] | [[Ezequiel]] | [[Ezeq 9|Ezequiel 9 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Ele me disse: "Você viu isso, filho do homem? Será que essas práticas repugna
 ###### 18 
 Por isso com ira eu os tratarei; não olharei com piedade para eles nem os pouparei. Mesmo que gritem aos meus ouvidos, não os ouvirei".
 
-***
 
-[[Ezeq 7|← Ezequiel 7]] | [[Ezequiel]] | [[Ezeq 9|Ezequiel 9 →]]

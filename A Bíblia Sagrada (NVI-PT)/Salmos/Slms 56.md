@@ -1,8 +1,6 @@
 # Salmos 56
 
-[[Slms 55|← Salmos 55]] | [[Salmos]] | [[Slms 57|Salmos 57 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Cumprirei os votos que te fiz, ó Deus; a ti apresentarei minhas ofertas de grat
 ###### 13 
 Pois me livraste da morte e os meus pés de tropeçarem, para que eu ande diante de Deus na luz que ilumina os vivos.
 
-***
 
-[[Slms 55|← Salmos 55]] | [[Salmos]] | [[Slms 57|Salmos 57 →]]

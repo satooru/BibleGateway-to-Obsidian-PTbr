@@ -1,8 +1,6 @@
 # Lucas 22
 
-[[Luc 21|← Lucas 21]] | [[Lucas]] | [[Luc 23|Lucas 23 →]]
 
-***
 
 
 ###### 1 
@@ -218,6 +216,4 @@ Perguntaram-lhe todos: "Então, você é o Filho de Deus?" "Vós estais dizendo 
 ###### 71 
 Eles disseram: "Por que precisamos de mais testemunhas? Acabamos de ouvir dos próprios lábios dele".
 
-***
 
-[[Luc 21|← Lucas 21]] | [[Lucas]] | [[Luc 23|Lucas 23 →]]

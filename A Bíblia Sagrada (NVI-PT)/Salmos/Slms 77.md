@@ -1,8 +1,6 @@
 # Salmos 77
 
-[[Slms 76|← Salmos 76]] | [[Salmos]] | [[Slms 78|Salmos 78 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ A tua vereda passou pelo mar, o teu caminho pelas águas poderosas, e ninguém v
 ###### 20 
 Guiaste o teu povo como a um rebanho pela mão de Moisés e de Arão.
 
-***
 
-[[Slms 76|← Salmos 76]] | [[Salmos]] | [[Slms 78|Salmos 78 →]]

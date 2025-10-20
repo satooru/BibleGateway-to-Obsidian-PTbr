@@ -1,8 +1,6 @@
 # Salmos 67
 
-[[Slms 66|← Salmos 66]] | [[Salmos]] | [[Slms 68|Salmos 68 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Que a terra dê a sua colheita, e Deus, o nosso Deus, nos abençoe!
 ###### 7 
 Que Deus nos abençoe, e o temam todos os confins da terra.
 
-***
 
-[[Slms 66|← Salmos 66]] | [[Salmos]] | [[Slms 68|Salmos 68 →]]

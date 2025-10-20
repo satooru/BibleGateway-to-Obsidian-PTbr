@@ -1,8 +1,6 @@
 # Gênesis 45
 
-[[Gen 44|← Gênesis 44]] | [[Gênesis]] | [[Gen 46|Gênesis 46 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Mas, quando lhe relataram tudo o que José lhes dissera, e vendo Jacó, seu pai,
 ###### 28 
 E Israel disse: "Basta! Meu filho José ainda está vivo. Irei vê-lo antes que eu morra".
 
-***
 
-[[Gen 44|← Gênesis 44]] | [[Gênesis]] | [[Gen 46|Gênesis 46 →]]

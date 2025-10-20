@@ -1,8 +1,6 @@
 # Atos 13
 
-[[Ats 12|← Atos 12]] | [[Atos]] | [[Ats 14|Atos 14 →]]
 
-***
 
 
 ###### 1 
@@ -161,6 +159,4 @@ Estes sacudiram o pó dos seus pés em protesto contra eles e foram para Icônio
 ###### 52 
 Os discípulos continuavam cheios de alegria e do Espírito Santo.
 
-***
 
-[[Ats 12|← Atos 12]] | [[Atos]] | [[Ats 14|Atos 14 →]]

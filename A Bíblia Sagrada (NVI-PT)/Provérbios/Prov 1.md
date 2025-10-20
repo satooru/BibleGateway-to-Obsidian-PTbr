@@ -1,8 +1,6 @@
 # Provérbios 1
 
-[[Provérbios]] | [[Prov 2|Provérbios 2 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Pois a inconstância dos inexperientes os matará, e a falsa segurança dos tolo
 ###### 33 
 mas quem me ouvir viverá em segurança e estará tranqüilo, sem temer nenhum mal".
 
-***
 
-[[Provérbios]] | [[Prov 2|Provérbios 2 →]]

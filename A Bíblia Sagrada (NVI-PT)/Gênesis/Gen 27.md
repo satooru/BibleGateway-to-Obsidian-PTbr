@@ -1,8 +1,6 @@
 # Gênesis 27
 
-[[Gen 26|← Gênesis 26]] | [[Gênesis]] | [[Gen 28|Gênesis 28 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Quando seu irmão não estiver mais irado contra você e esquecer o que você lh
 ###### 46 
 Então Rebeca disse a Isaque: "Estou desgostosa da vida, por causa destas mulheres hititas. Se Jacó escolher esposa entre as mulheres desta terra, entre mulheres hititas como estas, perderei a razão de viver".
 
-***
 
-[[Gen 26|← Gênesis 26]] | [[Gênesis]] | [[Gen 28|Gênesis 28 →]]

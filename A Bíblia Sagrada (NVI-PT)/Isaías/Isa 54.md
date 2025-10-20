@@ -1,8 +1,6 @@
 # Isaías 54
 
-[[Isa 53|← Isaías 53]] | [[Isaías]] | [[Isa 55|Isaías 55 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Se alguém a atacar, não será por obra minha; todo aquele que a atacar se rend
 ###### 17 
 nenhuma arma forjada contra você prevalecerá, e você refutará toda língua que a acusar. Esta é a herança dos servos do Senhor, e esta é a defesa que faço do nome deles", declara o Senhor.
 
-***
 
-[[Isa 53|← Isaías 53]] | [[Isaías]] | [[Isa 55|Isaías 55 →]]

@@ -1,8 +1,6 @@
 # Esdras 7
 
-[[Esdr 6|← Esdras 6]] | [[Esdras]] | [[Esdr 8|Esdras 8 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Bendito seja o Senhor, o Deus de nossos antepassados, que pôs no coração do r
 ###### 28 
 e que, por sua bondade, favoreceu-me perante o rei, seus conselheiros e todos os seus altos oficiais. Como a mão do Senhor, o meu Deus, esteve sobre mim, tomei coragem e reuni alguns líderes de Israel para me acompanharem.
 
-***
 
-[[Esdr 6|← Esdras 6]] | [[Esdras]] | [[Esdr 8|Esdras 8 →]]

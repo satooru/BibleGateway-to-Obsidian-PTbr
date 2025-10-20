@@ -1,8 +1,6 @@
 # Salmos 98
 
-[[Slms 97|← Salmos 97]] | [[Salmos]] | [[Slms 99|Salmos 99 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Batam palmas os rios, e juntos cantem de alegria os montes;
 ###### 9 
 cantem diante do Senhor, porque ele vem, vem julgar a terra; julgará o mundo com justiça e os povos, com retidão.
 
-***
 
-[[Slms 97|← Salmos 97]] | [[Salmos]] | [[Slms 99|Salmos 99 →]]

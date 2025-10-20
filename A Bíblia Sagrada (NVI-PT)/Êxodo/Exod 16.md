@@ -1,8 +1,6 @@
 # Êxodo 16
 
-[[Exod 15|← Êxodo 15]] | [[Êxodo]] | [[Exod 17|Êxodo 17 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Os israelitas comeram maná durante quarenta anos, até chegarem a uma terra hab
 ###### 36 
 (O jarro é a décima parte de uma arroba.)
 
-***
 
-[[Exod 15|← Êxodo 15]] | [[Êxodo]] | [[Exod 17|Êxodo 17 →]]

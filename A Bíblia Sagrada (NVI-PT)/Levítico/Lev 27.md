@@ -1,8 +1,6 @@
 # Levítico 27
 
-[[Lev 26|← Levítico 26]] | [[Levítico]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ O dono não poderá retirar os bons dentre os ruins, nem fazer qualquer troca. S
 ###### 34 
 São esses os mandamentos que o Senhor ordenou a Moisés, no monte Sinai, para os israelitas.
 
-***
 
-[[Lev 26|← Levítico 26]] | [[Levítico]]

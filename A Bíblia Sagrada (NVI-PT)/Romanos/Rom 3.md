@@ -1,8 +1,6 @@
 # Romanos 3
 
-[[Rom 2|← Romanos 2]] | [[Romanos]] | [[Rom 4|Romanos 4 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ visto que existe um só Deus, que pela fé justificará os circuncisos e os inci
 ###### 31 
 Anulamos então a Lei pela fé? De maneira nenhuma! Ao contrário, confirmamos a Lei.
 
-***
 
-[[Rom 2|← Romanos 2]] | [[Romanos]] | [[Rom 4|Romanos 4 →]]

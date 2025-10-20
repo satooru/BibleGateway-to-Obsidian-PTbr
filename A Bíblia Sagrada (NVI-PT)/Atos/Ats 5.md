@@ -1,8 +1,6 @@
 # Atos 5
 
-[[Ats 4|← Atos 4]] | [[Atos]] | [[Ats 6|Atos 6 →]]
 
-***
 
 
 ###### 1 
@@ -131,6 +129,4 @@ Os apóstolos saíram do Sinédrio, alegres por terem sido considerados dignos d
 ###### 42 
 Todos os dias, no templo e de casa em casa, não deixavam de ensinar e proclamar que Jesus é o Cristo.
 
-***
 
-[[Ats 4|← Atos 4]] | [[Atos]] | [[Ats 6|Atos 6 →]]

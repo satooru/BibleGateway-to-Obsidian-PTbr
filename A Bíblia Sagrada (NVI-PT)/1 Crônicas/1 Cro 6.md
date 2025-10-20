@@ -1,8 +1,6 @@
 # 1 Crônicas 6
 
-[[1 Cro 5|← 1 Crônicas 5]] | [[1 Crônicas]] | [[1 Cro 7|1 Crônicas 7 →]]
 
-***
 
 
 ###### 1 
@@ -248,6 +246,4 @@ e da tribo de Gade, Ramote, em Gileade, Maanaim,
 ###### 81 
 Hesbom e Jazar, com suas respectivas pastagens.
 
-***
 
-[[1 Cro 5|← 1 Crônicas 5]] | [[1 Crônicas]] | [[1 Cro 7|1 Crônicas 7 →]]

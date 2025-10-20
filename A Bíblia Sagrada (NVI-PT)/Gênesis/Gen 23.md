@@ -1,8 +1,6 @@
 # Gênesis 23
 
-[[Gen 22|← Gênesis 22]] | [[Gênesis]] | [[Gen 24|Gênesis 24 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Depois disso, Abraão sepultou sua mulher Sara na caverna do campo de Macpela, p
 ###### 20 
 Assim o campo e a caverna que nele há foram transferidos a Abraão pelos hititas como propriedade para sepultura.
 
-***
 
-[[Gen 22|← Gênesis 22]] | [[Gênesis]] | [[Gen 24|Gênesis 24 →]]

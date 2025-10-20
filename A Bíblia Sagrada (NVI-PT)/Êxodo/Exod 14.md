@@ -1,8 +1,6 @@
 # Êxodo 14
 
-[[Exod 13|← Êxodo 13]] | [[Êxodo]] | [[Exod 15|Êxodo 15 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Naquele dia o Senhor salvou Israel das mãos dos egípcios, e os israelitas vira
 ###### 31 
 Israel viu o grande poder do Senhor contra os egípcios, temeu o Senhor e pôs nele a sua confiança, como também em Moisés, seu servo.
 
-***
 
-[[Exod 13|← Êxodo 13]] | [[Êxodo]] | [[Exod 15|Êxodo 15 →]]

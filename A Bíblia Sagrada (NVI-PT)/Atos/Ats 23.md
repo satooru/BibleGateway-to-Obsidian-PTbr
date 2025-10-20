@@ -1,8 +1,6 @@
 # Atos 23
 
-[[Ats 22|← Atos 22]] | [[Atos]] | [[Ats 24|Atos 24 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ O governador leu a carta e perguntou de que província era ele. Informado de que
 ###### 35 
 disse: "Ouvirei seu caso quando os seus acusadores chegarem aqui". Então ordenou que Paulo fosse mantido sob custódia no palácio de Herodes.
 
-***
 
-[[Ats 22|← Atos 22]] | [[Atos]] | [[Ats 24|Atos 24 →]]

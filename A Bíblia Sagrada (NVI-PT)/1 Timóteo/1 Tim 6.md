@@ -1,8 +1,6 @@
 # 1 Timóteo 6
 
-[[1 Tim 5|← 1 Timóteo 5]] | [[1 Timóteo]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Timóteo, guarde o que lhe foi confiado. Evite as conversas inúteis e profanas 
 ###### 21 
 professando-o, alguns desviaram-se da fé. A graça seja com vocês.
 
-***
 
-[[1 Tim 5|← 1 Timóteo 5]] | [[1 Timóteo]]

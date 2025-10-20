@@ -1,8 +1,6 @@
 # 2 Samuel 5
 
-[[2 Sam 4|← 2 Samuel 4]] | [[2 Samuel]] | [[2 Sam 6|2 Samuel 6 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Assim que você ouvir um som de passos por cima das amoreiras, saia rapidamente,
 ###### 25 
 Davi fez como o Senhor lhe tinha ordenado, e derrotou os filisteus por todo o caminho, desde Gibeom até Gezer.
 
-***
 
-[[2 Sam 4|← 2 Samuel 4]] | [[2 Samuel]] | [[2 Sam 6|2 Samuel 6 →]]

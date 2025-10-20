@@ -1,8 +1,6 @@
 # Êxodo 13
 
-[[Exod 12|← Êxodo 12]] | [[Êxodo]] | [[Exod 14|Êxodo 14 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Durante o dia o Senhor ia adiante deles, numa coluna de nuvem, para guiá-los no
 ###### 22 
 A coluna de nuvem não se afastava do povo de dia, nem a coluna de fogo, de noite.
 
-***
 
-[[Exod 12|← Êxodo 12]] | [[Êxodo]] | [[Exod 14|Êxodo 14 →]]

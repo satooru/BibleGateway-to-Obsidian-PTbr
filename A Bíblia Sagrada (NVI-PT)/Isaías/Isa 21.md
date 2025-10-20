@@ -1,8 +1,6 @@
 # Isaías 21
 
-[[Isa 20|← Isaías 20]] | [[Isaías]] | [[Isa 22|Isaías 22 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Assim me diz o Senhor: "Dentro de um ano, e nem um dia mais, toda a pompa de Que
 ###### 17 
 Poucos serão os sobreviventes dos flecheiros, dos guerreiros de Quedar". O Senhor, o Deus de Israel, falou.
 
-***
 
-[[Isa 20|← Isaías 20]] | [[Isaías]] | [[Isa 22|Isaías 22 →]]

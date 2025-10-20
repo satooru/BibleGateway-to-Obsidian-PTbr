@@ -1,8 +1,6 @@
 # Apocalipse 3
 
-[[Apo 2|← Apocalipse 2]] | [[Apocalipse]] | [[Apo 4|Apocalipse 4 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Eis que estou à porta e bato. Se alguém ouvir a minha voz e abrir a porta, ent
 ###### 22 
 Aquele que tem ouvidos ouça o que o Espírito diz às igrejas".
 
-***
 
-[[Apo 2|← Apocalipse 2]] | [[Apocalipse]] | [[Apo 4|Apocalipse 4 →]]

@@ -1,8 +1,6 @@
 # Amós 6
 
-[[Amós 5|← Amós 5]] | [[Amós]] | [[Amós 7|Amós 7 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ vocês que se regozijam pela conquista de Lo-Debar e dizem: "Acaso não conquist
 ###### 14 
 Palavra do Senhor, o Deus dos Exércitos: "Farei vir uma nação contra você, ó nação de Israel, e ela a oprimirá desde Lebo-Hamate até o vale da Arabá".
 
-***
 
-[[Amós 5|← Amós 5]] | [[Amós]] | [[Amós 7|Amós 7 →]]

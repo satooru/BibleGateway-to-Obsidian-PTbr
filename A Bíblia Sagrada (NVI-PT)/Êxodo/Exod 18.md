@@ -1,8 +1,6 @@
 # Êxodo 18
 
-[[Exod 17|← Êxodo 17]] | [[Êxodo]] | [[Exod 19|Êxodo 19 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Estes ficaram como juízes permanentes do povo. As questões difíceis levavam a
 ###### 27 
 Então Moisés e seu sogro se despediram, e este voltou para a sua terra.
 
-***
 
-[[Exod 17|← Êxodo 17]] | [[Êxodo]] | [[Exod 19|Êxodo 19 →]]

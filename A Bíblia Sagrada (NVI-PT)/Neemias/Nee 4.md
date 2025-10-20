@@ -1,8 +1,6 @@
 # Neemias 4
 
-[[Nee 3|← Neemias 3]] | [[Neemias]] | [[Nee 5|Neemias 5 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Naquela ocasião eu também disse ao povo: Cada um de vocês e o seu ajudante de
 ###### 23 
 Eu, os meus irmãos, os meus homens de confiança e os guardas que estavam comigo nem tirávamos a roupa, e cada um permanecia de arma na mão.
 
-***
 
-[[Nee 3|← Neemias 3]] | [[Neemias]] | [[Nee 5|Neemias 5 →]]

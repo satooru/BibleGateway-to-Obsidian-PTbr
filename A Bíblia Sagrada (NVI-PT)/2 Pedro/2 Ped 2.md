@@ -1,8 +1,6 @@
 # 2 Pedro 2
 
-[[2 Ped 1|← 2 Pedro 1]] | [[2 Pedro]] | [[2 Ped 3|2 Pedro 3 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Teria sido melhor que não tivessem conhecido o caminho da justiça, do que, dep
 ###### 22 
 Confirma-se neles que é verdadeiro o provérbio: "O cão volta ao seu vômito" e ainda: "A porca lavada volta a revolver-se na lama".
 
-***
 
-[[2 Ped 1|← 2 Pedro 1]] | [[2 Pedro]] | [[2 Ped 3|2 Pedro 3 →]]

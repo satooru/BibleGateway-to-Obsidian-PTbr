@@ -1,8 +1,6 @@
 # Hebreus 10
 
-[[Hebr 9|← Hebreus 9]] | [[Hebreus]] | [[Hebr 11|Hebreus 11 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Mas o meu justo viverá pela fé. E, se retroceder, não me agradarei dele".
 ###### 39 
 Nós, porém, não somos dos que retrocedem e são destruídos, mas dos que crêem e são salvos.
 
-***
 
-[[Hebr 9|← Hebreus 9]] | [[Hebreus]] | [[Hebr 11|Hebreus 11 →]]

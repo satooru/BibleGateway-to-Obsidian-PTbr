@@ -1,8 +1,6 @@
 # Mateus 11
 
-[[Mat 10|← Mateus 10]] | [[Mateus]] | [[Mat 12|Mateus 12 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Tomem sobre vocês o meu jugo e aprendam de mim, pois sou manso e humilde de cor
 ###### 30 
 Pois o meu jugo é suave e o meu fardo é leve".
 
-***
 
-[[Mat 10|← Mateus 10]] | [[Mateus]] | [[Mat 12|Mateus 12 →]]

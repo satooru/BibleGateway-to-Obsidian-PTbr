@@ -1,8 +1,6 @@
 # Jeremias 7
 
-[[Jer 6|← Jeremias 6]] | [[Jeremias]] | [[Jer 8|Jeremias 8 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Então os cadáveres deste povo servirão de comida para as aves e para os anima
 ###### 34 
 Darei fim às vozes de júbilo e de alegria, às vozes do noivo e da noiva nas cidades de Judá e nas ruas de Jerusalém, pois esta terra se tornará um deserto.
 
-***
 
-[[Jer 6|← Jeremias 6]] | [[Jeremias]] | [[Jer 8|Jeremias 8 →]]

@@ -1,8 +1,6 @@
 # Efésios 2
 
-[[Efes 1|← Efésios 1]] | [[Efésios]] | [[Efes 3|Efésios 3 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ no qual todo o edifício é ajustado e cresce para tornar-se um santuário santo
 ###### 22 
 Nele vocês também estão sendo edificados juntos, para se tornarem morada de Deus por seu Espírito.
 
-***
 
-[[Efes 1|← Efésios 1]] | [[Efésios]] | [[Efes 3|Efésios 3 →]]

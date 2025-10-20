@@ -1,8 +1,6 @@
 # Salmos 97
 
-[[Slms 96|← Salmos 96]] | [[Salmos]] | [[Slms 98|Salmos 98 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ A luz nasce sobre o justo e a alegria sobre os retos de coração.
 ###### 12 
 Alegrem-se no Senhor, justos, e louvem o seu santo nome.
 
-***
 
-[[Slms 96|← Salmos 96]] | [[Salmos]] | [[Slms 98|Salmos 98 →]]

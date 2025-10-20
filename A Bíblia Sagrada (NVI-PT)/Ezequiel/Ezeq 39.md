@@ -1,8 +1,6 @@
 # Ezequiel 39
 
-[[Ezeq 38|← Ezequiel 38]] | [[Ezequiel]] | [[Ezeq 40|Ezequiel 40 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Então eles saberão que eu sou o Senhor, o seu Deus, pois, embora os tenha envi
 ###### 29 
 Não mais esconderei deles o rosto, pois derramarei o meu Espírito sobre a nação de Israel. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 38|← Ezequiel 38]] | [[Ezequiel]] | [[Ezeq 40|Ezequiel 40 →]]

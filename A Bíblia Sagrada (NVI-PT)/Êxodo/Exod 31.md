@@ -1,8 +1,6 @@
 # Êxodo 31
 
-[[Exod 30|← Êxodo 30]] | [[Êxodo]] | [[Exod 32|Êxodo 32 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Isso será um sinal perpétuo entre mim e os israelitas, pois em seis dias o Sen
 ###### 18 
 Quando o Senhor terminou de falar com Moisés no monte Sinai, deu-lhe as duas tábuas da aliança, tábuas de pedra, escritas pelo dedo de Deus.
 
-***
 
-[[Exod 30|← Êxodo 30]] | [[Êxodo]] | [[Exod 32|Êxodo 32 →]]

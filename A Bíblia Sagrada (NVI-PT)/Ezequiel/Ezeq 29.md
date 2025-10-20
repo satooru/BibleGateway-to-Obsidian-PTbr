@@ -1,8 +1,6 @@
 # Ezequiel 29
 
-[[Ezeq 28|← Ezequiel 28]] | [[Ezequiel]] | [[Ezeq 30|Ezequiel 30 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Eu lhe dei o Egito como recompensa por seus esforços, por aquilo que ele e o se
 ###### 21 
 "Naquele dia farei crescer o poder da nação de Israel, e abrirei a minha boca no meio deles. Então eles saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 28|← Ezequiel 28]] | [[Ezequiel]] | [[Ezeq 30|Ezequiel 30 →]]

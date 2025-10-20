@@ -1,8 +1,6 @@
 # Ezequiel 26
 
-[[Ezeq 25|← Ezequiel 25]] | [[Ezequiel]] | [[Ezeq 27|Ezequiel 27 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ então farei você descer com os que descem à cova, para fazer companhia aos an
 ###### 21 
 Levarei você a um fim terrível e você já não existirá. Será procurada, e jamais será achada. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 25|← Ezequiel 25]] | [[Ezequiel]] | [[Ezeq 27|Ezequiel 27 →]]

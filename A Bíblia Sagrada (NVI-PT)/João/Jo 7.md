@@ -1,8 +1,6 @@
 # João 7
 
-[[Jo 6|← João 6]] | [[João]] | [[Jo 8|João 8 →]]
 
-***
 
 
 ###### 1 
@@ -164,6 +162,4 @@ Eles responderam: "Você também é da Galiléia? Verifique, e descobrirá que d
 ###### 53 
 Então cada um foi para a sua casa.
 
-***
 
-[[Jo 6|← João 6]] | [[João]] | [[Jo 8|João 8 →]]

@@ -1,8 +1,6 @@
 # 2 Reis 8
 
-[[2 Reis 7|← 2 Reis 7]] | [[2 Reis]] | [[2 Reis 9|2 Reis 9 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Acazias aliou-se a Jorão, filho de Acabe, e saiu à guerra contra Hazael, rei d
 ###### 29 
 e voltou a Jezreel para recuperar-se dos ferimentos sofridos em Ramote, na batalha contra Hazael, rei da Síria. Acazias, rei de Judá, foi a Jezreel visitar Jorão, que se recuperava de seus ferimentos.
 
-***
 
-[[2 Reis 7|← 2 Reis 7]] | [[2 Reis]] | [[2 Reis 9|2 Reis 9 →]]

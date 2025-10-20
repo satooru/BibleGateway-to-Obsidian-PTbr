@@ -1,8 +1,6 @@
 # Romanos 1
 
-[[Romanos]] | [[Rom 2|Romanos 2 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ são insensatos, desleais, sem amor pela família, implacáveis.
 ###### 32 
 Embora conheçam o justo decreto de Deus, de que as pessoas que praticam tais coisas merecem a morte, não somente continuam a praticá-las, mas também aprovam aqueles que as praticam.
 
-***
 
-[[Romanos]] | [[Rom 2|Romanos 2 →]]

@@ -1,8 +1,6 @@
 # Hebreus 1
 
-[[Hebreus]] | [[Hebr 2|Hebreus 2 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ A qual dos anjos Deus alguma vez disse: "Senta-te à minha direita, até que eu 
 ###### 14 
 Os anjos não são, todos eles, espíritos ministradores enviados para servir aqueles que hão de herdar a salvação?
 
-***
 
-[[Hebreus]] | [[Hebr 2|Hebreus 2 →]]

@@ -1,8 +1,6 @@
 # 1 Reis 4
 
-[[1 Reis 3|← 1 Reis 3]] | [[1 Reis]] | [[1 Reis 5|1 Reis 5 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Descreveu as plantas, desde o cedro do Líbano até o hissopo que brota nos muro
 ###### 34 
 Homens de todas as nações vinham ouvir a sabedoria de Salomão. Eram enviados por todos os reis que tinham ouvido falar de sua sabedoria.
 
-***
 
-[[1 Reis 3|← 1 Reis 3]] | [[1 Reis]] | [[1 Reis 5|1 Reis 5 →]]

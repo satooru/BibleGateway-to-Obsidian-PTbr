@@ -1,8 +1,6 @@
 # Habacuque 1
 
-[[Habacuque]] | [[Hab 2|Habacuque 2 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ E por essa razão ele oferece sacrifício à sua rede e queima incenso em sua ho
 ###### 17 
 Mas, continuará ele esvaziando a sua rede, destruindo sem misericórdia as nações?
 
-***
 
-[[Habacuque]] | [[Hab 2|Habacuque 2 →]]

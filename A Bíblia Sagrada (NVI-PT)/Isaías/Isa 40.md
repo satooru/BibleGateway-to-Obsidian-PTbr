@@ -1,8 +1,6 @@
 # Isaías 40
 
-[[Isa 39|← Isaías 39]] | [[Isaías]] | [[Isa 41|Isaías 41 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Até os jovens se cansam e ficam exaustos, e os moços tropeçam e caem;
 ###### 31 
 mas aqueles que esperam no Senhor renovam as suas forças. Voam alto como águias; correm e não ficam exaustos, andam e não se cansam.
 
-***
 
-[[Isa 39|← Isaías 39]] | [[Isaías]] | [[Isa 41|Isaías 41 →]]

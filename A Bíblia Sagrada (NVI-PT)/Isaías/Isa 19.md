@@ -1,8 +1,6 @@
 # Isaías 19
 
-[[Isa 18|← Isaías 18]] | [[Isaías]] | [[Isa 20|Isaías 20 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Naquele dia Israel será um mediador entre o Egito e a Assíria, uma bênção n
 ###### 25 
 O Senhor dos Exércitos os abençoará, dizendo: "Bendito sejam o Egito, meu povo, a Assíria, obra de minhas mãos, e Israel, minha herança".
 
-***
 
-[[Isa 18|← Isaías 18]] | [[Isaías]] | [[Isa 20|Isaías 20 →]]

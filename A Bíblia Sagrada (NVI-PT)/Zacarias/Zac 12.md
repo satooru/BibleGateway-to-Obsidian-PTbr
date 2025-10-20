@@ -1,8 +1,6 @@
 # Zacarias 12
 
-[[Zac 11|← Zacarias 11]] | [[Zacarias]] | [[Zac 13|Zacarias 13 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ a família de Levi com suas mulheres, a família de Simei com suas mulheres,
 ###### 14 
 e todas as demais famílias com suas mulheres.
 
-***
 
-[[Zac 11|← Zacarias 11]] | [[Zacarias]] | [[Zac 13|Zacarias 13 →]]

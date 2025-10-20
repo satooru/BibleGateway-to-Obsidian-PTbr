@@ -1,8 +1,6 @@
 # Marcos 10
 
-[[Mar 9|← Marcos 9]] | [[Marcos]] | [[Mar 11|Marcos 11 →]]
 
-***
 
 
 ###### 1 
@@ -161,6 +159,4 @@ Lançando sua capa para o lado, de um salto pôs-se em pé e dirigiu-se a Jesus.
 ###### 52 
 "Vá", disse Jesus, "a sua fé o curou". Imediatamente ele recuperou a visão e seguiu Jesus pelo caminho.
 
-***
 
-[[Mar 9|← Marcos 9]] | [[Marcos]] | [[Mar 11|Marcos 11 →]]

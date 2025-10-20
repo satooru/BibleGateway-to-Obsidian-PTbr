@@ -1,8 +1,6 @@
 # Ezequiel 33
 
-[[Ezeq 32|← Ezequiel 32]] | [[Ezequiel]] | [[Ezeq 34|Ezequiel 34 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ De fato, para eles você não é nada mais que um cantor que entoa cânticos de 
 ###### 33 
 "Quando tudo isso acontecer -- e certamente acontecerá -- eles saberão que um profeta esteve no meio deles".
 
-***
 
-[[Ezeq 32|← Ezequiel 32]] | [[Ezequiel]] | [[Ezeq 34|Ezequiel 34 →]]

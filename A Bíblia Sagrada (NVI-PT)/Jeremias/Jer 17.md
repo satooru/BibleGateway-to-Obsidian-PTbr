@@ -1,8 +1,6 @@
 # Jeremias 17
 
-[[Jer 16|← Jeremias 16]] | [[Jeremias]] | [[Jer 18|Jeremias 18 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Virá gente das cidades de Judá e dos povoados ao redor de Jerusalém, do terri
 ###### 27 
 Mas, se vocês não me obedecerem e deixarem de guardar o sábado como dia consagrado, fazendo passar cargas pelas portas de Jerusalém no dia de sábado, porei fogo nas suas portas, que consumirá os seus palácios".
 
-***
 
-[[Jer 16|← Jeremias 16]] | [[Jeremias]] | [[Jer 18|Jeremias 18 →]]

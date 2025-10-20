@@ -1,8 +1,6 @@
 # Levítico 18
 
-[[Lev 17|← Levítico 17]] | [[Levítico]] | [[Lev 19|Levítico 19 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ E, se vocês contaminarem a terra, ela os vomitará, como vomitou os povos que a
 ###### 30 
 Obedeçam aos meus preceitos, e não pratiquem os costumes repugnantes praticados antes de vocês, nem se contaminem com eles. Eu sou o Senhor, o Deus de vocês".
 
-***
 
-[[Lev 17|← Levítico 17]] | [[Levítico]] | [[Lev 19|Levítico 19 →]]

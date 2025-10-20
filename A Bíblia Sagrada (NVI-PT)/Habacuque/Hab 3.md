@@ -1,8 +1,6 @@
 # Habacuque 3
 
-[[Hab 2|← Habacuque 2]] | [[Habacuque]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ ainda assim eu exultarei no Senhor e me alegrarei no Deus da minha salvação.
 ###### 19 
 O Senhor, o Soberano, é a minha força; ele faz os meus pés como os do cervo; faz-me andar em lugares altos. Para o mestre de música. Para os meus instrumentos de cordas.
 
-***
 
-[[Hab 2|← Habacuque 2]] | [[Habacuque]]

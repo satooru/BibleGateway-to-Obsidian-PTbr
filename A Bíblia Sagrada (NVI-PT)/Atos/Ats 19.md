@@ -1,8 +1,6 @@
 # Atos 19
 
-[[Ats 18|← Atos 18]] | [[Atos]] | [[Ats 20|Atos 20 →]]
 
-***
 
 
 ###### 1 
@@ -128,6 +126,4 @@ Da maneira como está, corremos o perigo de sermos acusados de perturbar a ordem
 ###### 41 
 E, tendo dito isso, encerrou a assembléia.
 
-***
 
-[[Ats 18|← Atos 18]] | [[Atos]] | [[Ats 20|Atos 20 →]]

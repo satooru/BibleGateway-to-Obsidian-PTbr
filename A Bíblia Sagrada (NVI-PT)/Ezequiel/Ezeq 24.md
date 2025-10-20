@@ -1,8 +1,6 @@
 # Ezequiel 24
 
-[[Ezeq 23|← Ezequiel 23]] | [[Ezequiel]] | [[Ezeq 25|Ezequiel 25 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ naquele dia um fugitivo virá dar-lhe a notícia.
 ###### 27 
 Naquela hora sua boca será aberta; você falará com ele e não ficará calado. E assim você será um sinal para eles, e eles saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 23|← Ezequiel 23]] | [[Ezequiel]] | [[Ezeq 25|Ezequiel 25 →]]

@@ -1,8 +1,6 @@
 # Apocalipse 8
 
-[[Apo 7|← Apocalipse 7]] | [[Apocalipse]] | [[Apo 9|Apocalipse 9 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ O quarto anjo tocou a sua trombeta, e foi ferido um terço do sol, um terço da 
 ###### 13 
 Enquanto eu olhava, ouvi uma águia que voava pelo meio do céu e dizia em alta voz: "Ai, ai, ai dos que habitam na terra, por causa do toque das trombetas que está prestes a ser dado pelos três outros anjos!"
 
-***
 
-[[Apo 7|← Apocalipse 7]] | [[Apocalipse]] | [[Apo 9|Apocalipse 9 →]]

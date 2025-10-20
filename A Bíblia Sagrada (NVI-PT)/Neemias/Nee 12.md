@@ -1,8 +1,6 @@
 # Neemias 12
 
-[[Nee 11|← Neemias 11]] | [[Neemias]] | [[Nee 13|Neemias 13 →]]
 
-***
 
 
 ###### 1 
@@ -146,6 +144,4 @@ Pois muito tempo antes, nos dias de Davi e de Asafe, havia dirigentes dos cantor
 ###### 47 
 Assim, nos dias de Zorobabel e de Neemias, todo o Israel contribuía com ofertas diárias para os cantores e para os porteiros. Também separavam a parte pertencente aos outros levitas, e os levitas separavam a porção dos descendentes de Arão.
 
-***
 
-[[Nee 11|← Neemias 11]] | [[Neemias]] | [[Nee 13|Neemias 13 →]]

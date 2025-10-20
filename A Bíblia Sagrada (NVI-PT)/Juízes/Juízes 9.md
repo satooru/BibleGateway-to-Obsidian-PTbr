@@ -1,8 +1,6 @@
 # Juízes 9
 
-[[Juízes 8|← Juízes 8]] | [[Juízes]] | [[Juízes 10|Juízes 10 →]]
 
-***
 
 
 ###### 1 
@@ -176,6 +174,4 @@ Assim Deus retribuiu a maldade que Abimeleque praticara contra o seu pai, matand
 ###### 57 
 Deus fez também os homens de Siquém pagarem por toda a sua maldade. A maldição de Jotão, filho de Jerubaal, caiu sobre eles.
 
-***
 
-[[Juízes 8|← Juízes 8]] | [[Juízes]] | [[Juízes 10|Juízes 10 →]]

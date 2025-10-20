@@ -1,8 +1,6 @@
 # Números 14
 
-[[Num 13|← Números 13]] | [[Números]] | [[Num 15|Números 15 →]]
 
-***
 
 
 ###### 1 
@@ -140,6 +138,4 @@ Apesar disso, eles subiram desafiadoramente ao alto da região montanhosa, mas n
 ###### 45 
 Então os amalequitas e os cananeus que lá viviam desceram, derrotaram-nos e os perseguiram até Hormá.
 
-***
 
-[[Num 13|← Números 13]] | [[Números]] | [[Num 15|Números 15 →]]

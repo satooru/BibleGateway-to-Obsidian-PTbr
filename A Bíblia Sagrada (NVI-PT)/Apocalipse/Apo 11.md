@@ -1,8 +1,6 @@
 # Apocalipse 11
 
-[[Apo 10|← Apocalipse 10]] | [[Apocalipse]] | [[Apo 12|Apocalipse 12 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ As nações se iraram; e chegou a tua ira. Chegou o tempo de julgares os mortos 
 ###### 19 
 Então foi aberto o santuário de Deus nos céus, e ali foi vista a arca da sua aliança. Houve relâmpagos, vozes, trovões, um terremoto e um grande temporal de granizo.
 
-***
 
-[[Apo 10|← Apocalipse 10]] | [[Apocalipse]] | [[Apo 12|Apocalipse 12 →]]

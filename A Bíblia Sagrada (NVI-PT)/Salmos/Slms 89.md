@@ -1,8 +1,6 @@
 # Salmos 89
 
-[[Slms 88|← Salmos 88]] | [[Salmos]] | [[Slms 90|Salmos 90 →]]
 
-***
 
 
 ###### 1 
@@ -161,6 +159,4 @@ das zombarias dos teus inimigos, Senhor, com que afrontam a cada passo o teu ung
 ###### 52 
 Bendito seja o Senhor para sempre! Amém e amém.
 
-***
 
-[[Slms 88|← Salmos 88]] | [[Salmos]] | [[Slms 90|Salmos 90 →]]

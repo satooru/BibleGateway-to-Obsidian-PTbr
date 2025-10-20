@@ -1,8 +1,6 @@
 # Isaías 1
 
-[[Isaías]] | [[Isa 2|Isaías 2 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Vocês serão como um terebinto cujas folhas estão caindo, como um jardim sem �
 ###### 31 
 O poderoso se tornará como estopa, e sua obra como fagulha; ambos serão queimados juntos sem que ninguém apague o fogo".
 
-***
 
-[[Isaías]] | [[Isa 2|Isaías 2 →]]

@@ -1,8 +1,6 @@
 # Daniel 6
 
-[[Dan 5|← Daniel 5]] | [[Daniel]] | [[Dan 7|Daniel 7 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Ele livra e salva; faz sinais e maravilhas nos céus e na terra. Ele livrou Dani
 ###### 28 
 Assim Daniel prosperou durante os reinados de Dario e de Ciro, o Persa.
 
-***
 
-[[Dan 5|← Daniel 5]] | [[Daniel]] | [[Dan 7|Daniel 7 →]]

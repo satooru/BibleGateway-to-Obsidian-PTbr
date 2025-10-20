@@ -1,8 +1,6 @@
 # Salmos 49
 
-[[Slms 48|← Salmos 48]] | [[Salmos]] | [[Slms 50|Salmos 50 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ ele se juntará aos seus antepassados, que nunca mais verão a luz.
 ###### 20 
 O homem, mesmo que muito importante, não tem entendimento; é como os animais, que perecem.
 
-***
 
-[[Slms 48|← Salmos 48]] | [[Salmos]] | [[Slms 50|Salmos 50 →]]

@@ -1,8 +1,6 @@
 # Gênesis 42
 
-[[Gen 41|← Gênesis 41]] | [[Gênesis]] | [[Gen 43|Gênesis 43 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Então Rúben disse ao pai: "Podes matar meus dois filhos se eu não o trouxer d
 ###### 38 
 Mas o pai respondeu: "Meu filho não descerá com vocês; seu irmão está morto, e ele é o único que resta. Se qualquer mal lhe acontecer na viagem que estão por fazer, vocês farão estes meus cabelos brancos descerem à sepultura com tristeza".
 
-***
 
-[[Gen 41|← Gênesis 41]] | [[Gênesis]] | [[Gen 43|Gênesis 43 →]]

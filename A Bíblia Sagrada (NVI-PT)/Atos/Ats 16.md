@@ -1,8 +1,6 @@
 # Atos 16
 
-[[Ats 15|← Atos 15]] | [[Atos]] | [[Ats 17|Atos 17 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Vieram para se desculpar diante deles e, conduzindo-os para fora da prisão, ped
 ###### 40 
 Depois de saírem da prisão, Paulo e Silas foram à casa de Lídia, onde se encontraram com os irmãos e os encorajaram. E então partiram.
 
-***
 
-[[Ats 15|← Atos 15]] | [[Atos]] | [[Ats 17|Atos 17 →]]

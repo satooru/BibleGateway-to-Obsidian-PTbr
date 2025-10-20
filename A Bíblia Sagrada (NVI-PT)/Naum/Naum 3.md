@@ -1,8 +1,6 @@
 # Naum 3
 
-[[Naum 2|← Naum 2]] | [[Naum]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Os seus guardas são como gafanhotos peregrinos, os seus oficiais, como enxames 
 ###### 19 
 Não há cura para a sua chaga; a sua ferida é mortal. Quem ouve notícias a seu respeito bate palmas pela sua queda, pois, quem não sofreu por sua crueldade sem limites?
 
-***
 
-[[Naum 2|← Naum 2]] | [[Naum]]

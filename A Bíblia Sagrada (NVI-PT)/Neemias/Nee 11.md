@@ -1,8 +1,6 @@
 # Neemias 11
 
-[[Nee 10|← Neemias 10]] | [[Neemias]] | [[Nee 12|Neemias 12 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Lode e Ono, e no vale dos Artesãos.
 ###### 36 
 Alguns grupos dos levitas de Judá se estabeleceram em Benjamim.
 
-***
 
-[[Nee 10|← Neemias 10]] | [[Neemias]] | [[Nee 12|Neemias 12 →]]

@@ -1,8 +1,6 @@
 # Provérbios 26
 
-[[Prov 25|← Provérbios 25]] | [[Provérbios]] | [[Prov 27|Provérbios 27 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Quem faz uma cova, nela cairá; se alguém rola uma pedra, esta rolará de volta
 ###### 28 
 A língua mentirosa odeia aqueles a quem fere, e a boca lisonjeira provoca a ruína.
 
-***
 
-[[Prov 25|← Provérbios 25]] | [[Provérbios]] | [[Prov 27|Provérbios 27 →]]

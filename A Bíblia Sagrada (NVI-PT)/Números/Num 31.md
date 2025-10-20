@@ -1,8 +1,6 @@
 # Números 31
 
-[[Num 30|← Números 30]] | [[Números]] | [[Num 32|Números 32 →]]
 
-***
 
 
 ###### 1 
@@ -167,6 +165,4 @@ Cada soldado tinha tomado despojos para si mesmo.
 ###### 54 
 Moisés e o sacerdote Eleazar receberam o ouro dado pelos líderes de milhares e pelos líderes de centenas e o levaram para a Tenda do Encontro como memorial, para que o Senhor se lembrasse dos israelitas.
 
-***
 
-[[Num 30|← Números 30]] | [[Números]] | [[Num 32|Números 32 →]]

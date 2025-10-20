@@ -1,8 +1,6 @@
 # Marcos 11
 
-[[Mar 10|← Marcos 10]] | [[Marcos]] | [[Mar 12|Marcos 12 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Mas se dissermos: Dos homens..." Eles temiam o povo, pois todos realmente consid
 ###### 33 
 Eles responderam a Jesus: "Não sabemos". Disse então Jesus: "Tampouco lhes direi com que autoridade estou fazendo estas coisas".
 
-***
 
-[[Mar 10|← Marcos 10]] | [[Marcos]] | [[Mar 12|Marcos 12 →]]

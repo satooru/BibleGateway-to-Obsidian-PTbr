@@ -1,8 +1,6 @@
 # Levítico 11
 
-[[Lev 10|← Levítico 10]] | [[Levítico]] | [[Lev 12|Levítico 12 →]]
 
-***
 
 
 ###### 1 
@@ -146,6 +144,4 @@ Eu sou o Senhor que os tirou da terra do Egito para ser o seu Deus; por isso, se
 ###### 47 
 Vocês farão separação entre o impuro e o puro, entre os animais que podem ser comidos e os que não podem".
 
-***
 
-[[Lev 10|← Levítico 10]] | [[Levítico]] | [[Lev 12|Levítico 12 →]]

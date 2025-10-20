@@ -1,8 +1,6 @@
 # Salmos 28
 
-[[Slms 27|← Salmos 27]] | [[Salmos]] | [[Slms 29|Salmos 29 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ O Senhor é a força do seu povo, a fortaleza que salva o seu ungido.
 ###### 9 
 Salva o teu povo e abençoa a tua herança! Cuida deles como o seu pastor e conduze-os para sempre.
 
-***
 
-[[Slms 27|← Salmos 27]] | [[Salmos]] | [[Slms 29|Salmos 29 →]]

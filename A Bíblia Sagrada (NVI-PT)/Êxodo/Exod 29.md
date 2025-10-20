@@ -1,8 +1,6 @@
 # Êxodo 29
 
-[[Exod 28|← Êxodo 28]] | [[Êxodo]] | [[Exod 30|Êxodo 30 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ E habitarei no meio dos israelitas e serei o seu Deus.
 ###### 46 
 Saberão que eu sou o Senhor, o seu Deus, que os tirou do Egito para habitar no meio deles. Eu sou o Senhor, o seu Deus.
 
-***
 
-[[Exod 28|← Êxodo 28]] | [[Êxodo]] | [[Exod 30|Êxodo 30 →]]

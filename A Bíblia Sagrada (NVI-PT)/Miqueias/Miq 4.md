@@ -1,8 +1,6 @@
 # Miqueias 4
 
-[[Miq 3|← Miqueias 3]] | [[Miqueias]] | [[Miq 5|Miqueias 5 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Mas elas não conhecem os pensamentos do Senhor; não compreendem o plano daquel
 ###### 13 
 "Levante-se e debulhe, ó cidade de Sião, pois eu darei a você chifres de ferro e cascos de bronze para despedaçar muitas nações." Você consagrará ao Senhor ao Soberano de toda a terra, os ganhos ilícitos e a riqueza delas
 
-***
 
-[[Miq 3|← Miqueias 3]] | [[Miqueias]] | [[Miq 5|Miqueias 5 →]]

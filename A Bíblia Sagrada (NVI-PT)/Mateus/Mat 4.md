@@ -1,8 +1,6 @@
 # Mateus 4
 
-[[Mat 3|← Mateus 3]] | [[Mateus]] | [[Mat 5|Mateus 5 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Notícias sobre ele se espalharam por toda a Síria, e o povo lhe trouxe todos o
 ###### 25 
 Grandes multidões o seguiam, vindas da Galiléia, Decápolis, Jerusalém, Judéia e da região do outro lado do Jordão.
 
-***
 
-[[Mat 3|← Mateus 3]] | [[Mateus]] | [[Mat 5|Mateus 5 →]]

@@ -1,8 +1,6 @@
 # Mateus 25
 
-[[Mat 24|← Mateus 24]] | [[Mateus]] | [[Mat 26|Mateus 26 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ fui estrangeiro, e vocês não me acolheram; necessitei de roupas, e vocês não
 ###### 46 
 "E estes irão para o castigo eterno, mas os justos para a vida eterna".
 
-***
 
-[[Mat 24|← Mateus 24]] | [[Mateus]] | [[Mat 26|Mateus 26 →]]

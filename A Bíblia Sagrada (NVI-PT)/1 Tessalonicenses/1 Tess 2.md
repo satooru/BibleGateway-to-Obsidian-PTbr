@@ -1,8 +1,6 @@
 # 1 Tessalonicenses 2
 
-[[1 Tess 1|← 1 Tessalonicenses 1]] | [[1 Tessalonicenses]] | [[1 Tess 3|1 Tessalonicenses 3 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Pois quem é a nossa esperança, alegria ou coroa em que nos gloriamos perante o
 ###### 20 
 De fato, vocês são a nossa glória e a nossa alegria.
 
-***
 
-[[1 Tess 1|← 1 Tessalonicenses 1]] | [[1 Tessalonicenses]] | [[1 Tess 3|1 Tessalonicenses 3 →]]

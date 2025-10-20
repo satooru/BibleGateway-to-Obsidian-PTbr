@@ -1,8 +1,6 @@
 # Joel 1
 
-[[Joel]] | [[Joel 2|Joel 2 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ A ti, Senhor, eu clamo, pois o fogo devorou as pastagens e as chamas consumiram 
 ###### 20 
 Até os animais do campo clamam a ti, pois os canais de água se secaram e o fogo devorou as pastagens.
 
-***
 
-[[Joel]] | [[Joel 2|Joel 2 →]]

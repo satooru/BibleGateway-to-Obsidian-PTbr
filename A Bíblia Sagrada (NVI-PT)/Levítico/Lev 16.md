@@ -1,8 +1,6 @@
 # Levítico 16
 
-[[Lev 15|← Levítico 15]] | [[Levítico]] | [[Lev 17|Levítico 17 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ e fará propiciação pelo Lugar Santíssimo, pela Tenda do Encontro, pelo altar
 ###### 34 
 "Este é um decreto perpétuo para vocês: A propiciação será feita uma vez por ano, por todos os pecados dos israelitas". E tudo foi feito conforme o Senhor tinha ordenado a Moisés.
 
-***
 
-[[Lev 15|← Levítico 15]] | [[Levítico]] | [[Lev 17|Levítico 17 →]]

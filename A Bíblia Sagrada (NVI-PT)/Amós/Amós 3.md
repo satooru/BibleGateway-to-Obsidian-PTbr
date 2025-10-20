@@ -1,8 +1,6 @@
 # Amós 3
 
-[[Amós 2|← Amós 2]] | [[Amós]] | [[Amós 4|Amós 4 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Assim diz o Senhor: "Assim como o pastor livra a ovelha, arrancando da boca do l
 ###### 15 
 Derrubarei a casa de inverno junto com a casa de verão; as casas enfeitadas de marfim serão destruídas, e as mansões desaparecerão", declara o Senhor.
 
-***
 
-[[Amós 2|← Amós 2]] | [[Amós]] | [[Amós 4|Amós 4 →]]

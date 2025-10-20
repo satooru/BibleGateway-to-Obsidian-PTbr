@@ -1,8 +1,6 @@
 # 2 Reis 21
 
-[[2 Reis 20|← 2 Reis 20]] | [[2 Reis]] | [[2 Reis 22|2 Reis 22 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Os demais acontecimentos do reinado de Amom e as suas realizações estão escri
 ###### 26 
 Ele foi sepultado em seu túmulo no jardim de Uzá. Seu filho Josias foi o seu sucessor.
 
-***
 
-[[2 Reis 20|← 2 Reis 20]] | [[2 Reis]] | [[2 Reis 22|2 Reis 22 →]]

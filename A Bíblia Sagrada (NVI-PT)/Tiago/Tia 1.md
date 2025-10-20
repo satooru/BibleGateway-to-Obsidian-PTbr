@@ -1,8 +1,6 @@
 # Tiago 1
 
-[[Tiago]] | [[Tia 2|Tiago 2 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Se alguém se considera religioso, mas não refreia a sua língua, engana-se a s
 ###### 27 
 A religião que Deus, o nosso Pai, aceita como pura e imaculada é esta: cuidar dos órfãos e das viúvas em suas dificuldades e não se deixar corromper pelo mundo.
 
-***
 
-[[Tiago]] | [[Tia 2|Tiago 2 →]]

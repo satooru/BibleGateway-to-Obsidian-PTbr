@@ -1,8 +1,6 @@
 # Apocalipse 6
 
-[[Apo 5|← Apocalipse 5]] | [[Apocalipse]] | [[Apo 7|Apocalipse 7 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Eles gritavam às montanhas e às rochas: "Caiam sobre nós e escondam-nos da fa
 ###### 17 
 Pois chegou o grande dia da ira deles; e quem poderá suportar?"
 
-***
 
-[[Apo 5|← Apocalipse 5]] | [[Apocalipse]] | [[Apo 7|Apocalipse 7 →]]

@@ -1,8 +1,6 @@
 # Provérbios 16
 
-[[Prov 15|← Provérbios 15]] | [[Provérbios]] | [[Prov 17|Provérbios 17 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Melhor é o homem paciente do que o guerreiro, mais vale controlar o seu espíri
 ###### 33 
 A sorte é lançada no colo, mas a decisão vem do Senhor.
 
-***
 
-[[Prov 15|← Provérbios 15]] | [[Provérbios]] | [[Prov 17|Provérbios 17 →]]

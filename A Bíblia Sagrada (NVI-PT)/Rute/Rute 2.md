@@ -1,8 +1,6 @@
 # Rute 2
 
-[[Rute 1|← Rute 1]] | [[Rute]] | [[Rute 3|Rute 3 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Então Noemi aconselhou à sua nora Rute: "É melhor mesmo você ir com as serva
 ###### 23 
 Assim Rute ficou com as servas de Boaz para recolher espigas, até acabarem as colheitas de cevada e de trigo. E continuou morando com a sua sogra.
 
-***
 
-[[Rute 1|← Rute 1]] | [[Rute]] | [[Rute 3|Rute 3 →]]

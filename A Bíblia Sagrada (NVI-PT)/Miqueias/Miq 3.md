@@ -1,8 +1,6 @@
 # Miqueias 3
 
-[[Miq 2|← Miqueias 2]] | [[Miqueias]] | [[Miq 4|Miqueias 4 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Seus líderes julgam sob suborno, seus sacerdotes ensinam visando lucro, e seus 
 ###### 12 
 Por isso, por causa de vocês, Sião será arada como um campo, Jerusalém se tornará um monte de entulho, e a colina do templo, um matagal.
 
-***
 
-[[Miq 2|← Miqueias 2]] | [[Miqueias]] | [[Miq 4|Miqueias 4 →]]

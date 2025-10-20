@@ -1,8 +1,6 @@
 # 1 Coríntios 3
 
-[[1 Cor 2|← 1 Coríntios 2]] | [[1 Coríntios]] | [[1 Cor 4|1 Coríntios 4 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ seja Paulo, seja Apolo, seja Pedro, seja o mundo, a vida, a morte, o presente ou
 ###### 23 
 e vocês são de Cristo, e Cristo, de Deus.
 
-***
 
-[[1 Cor 2|← 1 Coríntios 2]] | [[1 Coríntios]] | [[1 Cor 4|1 Coríntios 4 →]]

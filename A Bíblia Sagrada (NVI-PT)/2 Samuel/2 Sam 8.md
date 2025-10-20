@@ -1,8 +1,6 @@
 # 2 Samuel 8
 
-[[2 Sam 7|← 2 Samuel 7]] | [[2 Samuel]] | [[2 Sam 9|2 Samuel 9 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Zadoque, filho de Aitube, e Aimeleque, filho de Abiatar, eram sacerdotes; Seraí
 ###### 18 
 Benaia, filho de Joiada, comandava os queretitas e os peletitas; e os filhos de Davi eram sacerdotes.
 
-***
 
-[[2 Sam 7|← 2 Samuel 7]] | [[2 Samuel]] | [[2 Sam 9|2 Samuel 9 →]]

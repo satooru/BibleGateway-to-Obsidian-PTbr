@@ -1,8 +1,6 @@
 # Daniel 5
 
-[[Dan 4|← Daniel 4]] | [[Daniel]] | [[Dan 6|Daniel 6 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Naquela mesma noite Belsazar, rei dos babilônios, foi morto,
 ###### 31 
 e Dario, o medo, apoderou-se do reino, com a idade de sessenta e dois anos.
 
-***
 
-[[Dan 4|← Daniel 4]] | [[Daniel]] | [[Dan 6|Daniel 6 →]]

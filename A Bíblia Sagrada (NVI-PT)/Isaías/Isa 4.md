@@ -1,8 +1,6 @@
 # Isaías 4
 
-[[Isa 3|← Isaías 3]] | [[Isaías]] | [[Isa 5|Isaías 5 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ o Senhor criará sobre todo o monte Sião e sobre aqueles que se reunirem ali um
 ###### 6 
 e será um abrigo e sombra para o calor do dia, refúgio e esconderijo contra a tempestade e a chuva.
 
-***
 
-[[Isa 3|← Isaías 3]] | [[Isaías]] | [[Isa 5|Isaías 5 →]]

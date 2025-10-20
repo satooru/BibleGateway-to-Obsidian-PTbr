@@ -1,8 +1,6 @@
 # Provérbios 9
 
-[[Prov 8|← Provérbios 8]] | [[Provérbios]] | [[Prov 10|Provérbios 10 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ clama aos que passam por ali seguindo o seu caminho:
 ###### 18 
 Mas eles nem imaginam que ali estão os espíritos dos mortos, que os seus convidados estão nas profundezas da sepultura.
 
-***
 
-[[Prov 8|← Provérbios 8]] | [[Provérbios]] | [[Prov 10|Provérbios 10 →]]

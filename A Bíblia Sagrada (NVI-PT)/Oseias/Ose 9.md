@@ -1,8 +1,6 @@
 # Oseias 9
 
-[[Ose 8|← Oseias 8]] | [[Oseias]] | [[Ose 10|Oseias 10 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Efraim está ferido, sua raiz está seca, eles não produzem frutos. Mesmo que c
 ###### 17 
 Meu Deus os rejeitará porque não lhe deram ouvidos; serão peregrinos entre as nações.
 
-***
 
-[[Ose 8|← Oseias 8]] | [[Oseias]] | [[Ose 10|Oseias 10 →]]

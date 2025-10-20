@@ -1,8 +1,6 @@
 # Provérbios 13
 
-[[Prov 12|← Provérbios 12]] | [[Provérbios]] | [[Prov 14|Provérbios 14 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Quem se nega a castigar seu filho não o ama; quem o ama não hesita em discipli
 ###### 25 
 O justo come até satisfazer o apetite, mas os ímpios permanecem famintos.
 
-***
 
-[[Prov 12|← Provérbios 12]] | [[Provérbios]] | [[Prov 14|Provérbios 14 →]]

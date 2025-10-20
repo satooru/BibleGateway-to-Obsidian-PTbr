@@ -1,8 +1,6 @@
 # Jeremias 26
 
-[[Jer 25|← Jeremias 25]] | [[Jeremias]] | [[Jer 27|Jeremias 27 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ os quais trouxeram Urias do Egito e o levaram ao rei Jeoaquim, que o mandou mata
 ###### 24 
 Mas Aicam, filho de Safã, protegeu Jeremias, impedindo que ele fosse entregue ao povo para ser executado.
 
-***
 
-[[Jer 25|← Jeremias 25]] | [[Jeremias]] | [[Jer 27|Jeremias 27 →]]

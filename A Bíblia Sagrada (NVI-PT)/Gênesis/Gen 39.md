@@ -1,8 +1,6 @@
 # Gênesis 39
 
-[[Gen 38|← Gênesis 38]] | [[Gênesis]] | [[Gen 40|Gênesis 40 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Por isso o carcereiro encarregou José de todos os que estavam na prisão, e ele
 ###### 23 
 O carcereiro não se preocupava com nada do que estava a cargo de José, porque o Senhor estava com José e lhe concedia bom êxito em tudo o que realizava.
 
-***
 
-[[Gen 38|← Gênesis 38]] | [[Gênesis]] | [[Gen 40|Gênesis 40 →]]

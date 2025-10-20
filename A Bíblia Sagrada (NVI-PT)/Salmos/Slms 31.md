@@ -1,8 +1,6 @@
 # Salmos 31
 
-[[Slms 30|← Salmos 30]] | [[Salmos]] | [[Slms 32|Salmos 32 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Amem o Senhor, todos vocês, os seus santos! O Senhor preserva os fiéis, mas ao
 ###### 24 
 Sejam fortes e corajosos, todos vocês que esperam no Senhor!
 
-***
 
-[[Slms 30|← Salmos 30]] | [[Salmos]] | [[Slms 32|Salmos 32 →]]

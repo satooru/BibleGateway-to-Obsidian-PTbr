@@ -1,8 +1,6 @@
 # Gênesis 48
 
-[[Gen 47|← Gênesis 47]] | [[Gênesis]] | [[Gen 49|Gênesis 49 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ A seguir, Israel disse a José: "Estou para morrer, mas Deus estará com vocês 
 ###### 22 
 E a você, como alguém que está acima de seus irmãos, dou a região montanhosa que tomei dos amorreus com a minha espada e com o meu arco".
 
-***
 
-[[Gen 47|← Gênesis 47]] | [[Gênesis]] | [[Gen 49|Gênesis 49 →]]

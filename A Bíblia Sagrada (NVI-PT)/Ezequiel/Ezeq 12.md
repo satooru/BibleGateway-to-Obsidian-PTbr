@@ -1,8 +1,6 @@
 # Ezequiel 12
 
-[[Ezeq 11|← Ezequiel 11]] | [[Ezequiel]] | [[Ezeq 13|Ezequiel 13 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Veio a mim esta palavra do Senhor:
 ###### 28 
 "Pois diga a eles: Assim diz o Soberano, o Senhor: Nenhuma de minhas palavras sofrerá mais demora; tudo o que eu disser se cumprirá. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 11|← Ezequiel 11]] | [[Ezequiel]] | [[Ezeq 13|Ezequiel 13 →]]

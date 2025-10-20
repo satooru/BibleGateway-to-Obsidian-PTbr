@@ -1,8 +1,6 @@
 # Mateus 19
 
-[[Mat 18|← Mateus 18]] | [[Mateus]] | [[Mat 20|Mateus 20 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ E todos os que tiverem deixado casas, irmãos, irmãs, pai, mãe, filhos ou camp
 ###### 30 
 Contudo, muitos primeiros serão últimos, e muitos últimos serão primeiros.
 
-***
 
-[[Mat 18|← Mateus 18]] | [[Mateus]] | [[Mat 20|Mateus 20 →]]

@@ -1,8 +1,6 @@
 # Jonas 1
 
-[[Jonas]] | [[Jon 2|Jonas 2 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Ao verem isso, os homens adoraram o Senhor com temor, oferecendo-lhe sacrifício
 ###### 17 
 O Senhor fez com que um grande peixe engolisse Jonas, e ele ficou dentro do peixe três dias e três noites.
 
-***
 
-[[Jonas]] | [[Jon 2|Jonas 2 →]]

@@ -1,8 +1,6 @@
 # Marcos 4
 
-[[Mar 3|← Marcos 3]] | [[Marcos]] | [[Mar 5|Marcos 5 →]]
 
-***
 
 
 ###### 1 
@@ -128,6 +126,4 @@ Então perguntou aos seus discípulos: "Por que vocês estão com tanto medo? Ai
 ###### 41 
 Eles estavam apavorados e perguntavam uns aos outros: "Quem é este que até o vento e o mar lhe obedecem?"
 
-***
 
-[[Mar 3|← Marcos 3]] | [[Marcos]] | [[Mar 5|Marcos 5 →]]

@@ -1,8 +1,6 @@
 # Mateus 13
 
-[[Mat 12|← Mateus 12]] | [[Mateus]] | [[Mat 14|Mateus 14 →]]
 
-***
 
 
 ###### 1 
@@ -179,6 +177,4 @@ E ficavam escandalizados por causa dele. Mas Jesus lhes disse: "Só em sua próp
 ###### 58 
 E não realizou muitos milagres ali, por causa da incredulidade deles.
 
-***
 
-[[Mat 12|← Mateus 12]] | [[Mateus]] | [[Mat 14|Mateus 14 →]]

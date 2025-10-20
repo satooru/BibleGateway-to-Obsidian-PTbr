@@ -1,8 +1,6 @@
 # Oseias 1
 
-[[Oseias]] | [[Ose 2|Oseias 2 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Então o Senhor disse: "Dê-lhe o nome de Lo-Ami, pois vocês não são meu povo
 ###### 11 
 O povo de Judá e o povo de Israel serão reunidos, e eles designarão para si um só líder, e se levantarão da terra, pois será grande o dia de Jezreel.
 
-***
 
-[[Oseias]] | [[Ose 2|Oseias 2 →]]

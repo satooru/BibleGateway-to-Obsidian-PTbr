@@ -1,8 +1,6 @@
 # João 8
 
-[[Jo 7|← João 7]] | [[João]] | [[Jo 9|João 9 →]]
 
-***
 
 
 ###### 1 
@@ -182,6 +180,4 @@ Respondeu Jesus: "Eu lhes afirmo que antes de Abraão nascer, Eu Sou!"
 ###### 59 
 Então eles apanharam pedras para apedrejá-lo, mas Jesus escondeu-se e saiu do templo.
 
-***
 
-[[Jo 7|← João 7]] | [[João]] | [[Jo 9|João 9 →]]

@@ -1,8 +1,6 @@
 # Tito 3
 
-[[Tito 2|← Tito 2]] | [[Tito]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Quanto aos nossos, que aprendam a dedicar-se à prática de boas obras, a fim de
 ###### 15 
 Todos os que estão comigo enviam-lhe saudações. Saudações àqueles que nos amam na fé. A graça seja com todos vocês.
 
-***
 
-[[Tito 2|← Tito 2]] | [[Tito]]

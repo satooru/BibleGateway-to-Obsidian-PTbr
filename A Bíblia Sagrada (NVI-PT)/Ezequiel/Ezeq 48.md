@@ -1,8 +1,6 @@
 # Ezequiel 48
 
-[[Ezeq 47|← Ezequiel 47]] | [[Ezequiel]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ as portas da cidade receberão os nomes das tribos de Israel. As três portas do
 ###### 35 
 "A distância total ao redor será de nove quilômetros. E daquele momento em diante, o nome da cidade será: O Senhor ESTÁ AQUI".
 
-***
 
-[[Ezeq 47|← Ezequiel 47]] | [[Ezequiel]]

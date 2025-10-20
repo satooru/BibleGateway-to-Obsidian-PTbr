@@ -1,8 +1,6 @@
 # Josué 5
 
-[[Josué 4|← Josué 4]] | [[Josué]] | [[Josué 6|Josué 6 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Estando Josué já perto de Jericó, olhou para cima e viu um homem em pé, empu
 ###### 15 
 O comandante do exército do Senhor respondeu: "Tire as sandálias dos pés, pois o lugar em que você está é santo". E Josué as tirou.
 
-***
 
-[[Josué 4|← Josué 4]] | [[Josué]] | [[Josué 6|Josué 6 →]]

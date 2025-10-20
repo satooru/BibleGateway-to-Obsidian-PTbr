@@ -1,8 +1,6 @@
 # Números 22
 
-[[Num 21|← Números 21]] | [[Números]] | [[Num 23|Números 23 →]]
 
-***
 
 
 ###### 1 
@@ -128,6 +126,4 @@ Balaque sacrificou bois e ovelhas, e deu parte da carne a Balaão e aos líderes
 ###### 41 
 Na manhã seguinte Balaque levou Balaão até o alto de Bamote-Baal, de onde viu uma parte do povo.
 
-***
 
-[[Num 21|← Números 21]] | [[Números]] | [[Num 23|Números 23 →]]

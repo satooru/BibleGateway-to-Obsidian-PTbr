@@ -1,8 +1,6 @@
 # Josué 14
 
-[[Josué 13|← Josué 13]] | [[Josué]] | [[Josué 15|Josué 15 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Por isso, até hoje, Hebrom pertence aos descendentes de Calebe, filho do quenez
 ###### 15 
 Hebrom era chamada Quiriate-Arba, em homenagem a Arba, o maior dos enaquins. E a terra teve descanso da guerra.
 
-***
 
-[[Josué 13|← Josué 13]] | [[Josué]] | [[Josué 15|Josué 15 →]]

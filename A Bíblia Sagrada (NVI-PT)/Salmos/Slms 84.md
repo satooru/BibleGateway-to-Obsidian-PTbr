@@ -1,8 +1,6 @@
 # Salmos 84
 
-[[Slms 83|← Salmos 83]] | [[Salmos]] | [[Slms 85|Salmos 85 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ O Senhor Deus é sol e escudo; o Senhor concede favor e honra; não recusa nenhu
 ###### 12 
 Ó Senhor dos Exércitos, como é feliz aquele que em ti confia!
 
-***
 
-[[Slms 83|← Salmos 83]] | [[Salmos]] | [[Slms 85|Salmos 85 →]]

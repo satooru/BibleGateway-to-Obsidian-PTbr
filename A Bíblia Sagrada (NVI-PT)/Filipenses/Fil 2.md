@@ -1,8 +1,6 @@
 # Filipenses 2
 
-[[Fil 1|← Filipenses 1]] | [[Filipenses]] | [[Fil 3|Filipenses 3 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ E peço que vocês o recebam no Senhor com grande alegria e honrem homens como e
 ###### 30 
 porque ele quase morreu por amor à causa de Cristo, arriscando a vida para suprir a ajuda que vocês não me podiam dar.
 
-***
 
-[[Fil 1|← Filipenses 1]] | [[Filipenses]] | [[Fil 3|Filipenses 3 →]]

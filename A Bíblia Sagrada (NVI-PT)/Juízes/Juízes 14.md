@@ -1,8 +1,6 @@
 # Juízes 14
 
-[[Juízes 13|← Juízes 13]] | [[Juízes]] | [[Juízes 15|Juízes 15 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Então o Espírito do Senhor apossou-se de Sansão. Ele desceu a Ascalom, matou 
 ###### 20 
 E a mulher de Sansão foi dada ao amigo que tinha sido o acompanhante dele no casamento.
 
-***
 
-[[Juízes 13|← Juízes 13]] | [[Juízes]] | [[Juízes 15|Juízes 15 →]]

@@ -1,8 +1,6 @@
 # Romanos 5
 
-[[Rom 4|← Romanos 4]] | [[Romanos]] | [[Rom 6|Romanos 6 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ A Lei foi introduzida para que a transgressão fosse ressaltada. Mas onde aument
 ###### 21 
 a fim de que, assim como o pecado reinou na morte, também a graça reine pela justiça para conceder vida eterna, mediante Jesus Cristo, nosso Senhor.
 
-***
 
-[[Rom 4|← Romanos 4]] | [[Romanos]] | [[Rom 6|Romanos 6 →]]

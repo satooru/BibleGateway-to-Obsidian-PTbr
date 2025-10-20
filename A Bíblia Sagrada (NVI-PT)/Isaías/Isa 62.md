@@ -1,8 +1,6 @@
 # Isaías 62
 
-[[Isa 61|← Isaías 61]] | [[Isaías]] | [[Isa 63|Isaías 63 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ O Senhor proclamou aos confins da terra: "Digam à cidade de Sião: Veja! O seu 
 ###### 12 
 Eles serão chamados povo santo, redimidos do Senhor; e você será chamada procurada, cidade não abandonada.
 
-***
 
-[[Isa 61|← Isaías 61]] | [[Isaías]] | [[Isa 63|Isaías 63 →]]

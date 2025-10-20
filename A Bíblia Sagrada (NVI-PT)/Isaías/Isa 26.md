@@ -1,8 +1,6 @@
 # Isaías 26
 
-[[Isa 25|← Isaías 25]] | [[Isaías]] | [[Isa 27|Isaías 27 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Vá, meu povo, entre em seus quartos e tranque as portas; esconda-se por um mome
 ###### 21 
 Vejam! O Senhor está saindo da sua habitação para castigar os moradores da terra por suas iniqüidades. A terra mostrará o sangue derramado sobre ela; não mais encobrirá os seus mortos.
 
-***
 
-[[Isa 25|← Isaías 25]] | [[Isaías]] | [[Isa 27|Isaías 27 →]]

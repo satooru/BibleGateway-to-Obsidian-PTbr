@@ -1,8 +1,6 @@
 # Miqueias 2
 
-[[Miq 1|← Miqueias 1]] | [[Miqueias]] | [[Miq 3|Miqueias 3 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Se um mentiroso e enganador vier e disser: 'Eu pregarei para vocês fartura de v
 ###### 13 
 Aquele que abre o caminho irá adiante deles; passarão pela porta e sairão. O rei deles, o Senhor, os guiará."
 
-***
 
-[[Miq 1|← Miqueias 1]] | [[Miqueias]] | [[Miq 3|Miqueias 3 →]]

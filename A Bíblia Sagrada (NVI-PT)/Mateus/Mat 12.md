@@ -1,8 +1,6 @@
 # Mateus 12
 
-[[Mat 11|← Mateus 11]] | [[Mateus]] | [[Mat 13|Mateus 13 →]]
 
-***
 
 
 ###### 1 
@@ -155,6 +153,4 @@ E, estendendo a mão para os discípulos, disse: "Aqui estão minha mãe e meus 
 ###### 50 
 Pois quem faz a vontade de meu Pai que está nos céus, este é meu irmão, minha irmã e minha mãe".
 
-***
 
-[[Mat 11|← Mateus 11]] | [[Mateus]] | [[Mat 13|Mateus 13 →]]

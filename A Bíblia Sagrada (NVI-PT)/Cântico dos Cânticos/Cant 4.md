@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 4
 
-[[Cant 3|← Cântico dos Cânticos 3]] | [[Cântico dos Cânticos]] | [[Cant 5|Cântico dos Cânticos 5 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Você é uma fonte de jardim, um poço de águas vivas, que descem do Líbano.A 
 ###### 16 
 Acorde, vento norte! Venha, vento sul! Soprem em meu jardim, para que a sua fragrância se espalhe ao seu redor. Que o meu amado entre em seu jardim e saboreie os seus deliciosos frutos.
 
-***
 
-[[Cant 3|← Cântico dos Cânticos 3]] | [[Cântico dos Cânticos]] | [[Cant 5|Cântico dos Cânticos 5 →]]

@@ -1,8 +1,6 @@
 # Levítico 3
 
-[[Lev 2|← Levítico 2]] | [[Levítico]] | [[Lev 4|Levítico 4 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ O sacerdote os queimará no altar como alimento, como oferta preparada no fogo, 
 ###### 17 
 "Este é um decreto perpétuo para as suas gerações, onde quer que vivam: Não comam gordura alguma, nem sangue algum".
 
-***
 
-[[Lev 2|← Levítico 2]] | [[Levítico]] | [[Lev 4|Levítico 4 →]]

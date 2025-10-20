@@ -1,8 +1,6 @@
 # Romanos 6
 
-[[Rom 5|← Romanos 5]] | [[Romanos]] | [[Rom 7|Romanos 7 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Mas agora que vocês foram libertados do pecado e se tornaram escravos de Deus, 
 ###### 23 
 Pois o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus, nosso Senhor.
 
-***
 
-[[Rom 5|← Romanos 5]] | [[Romanos]] | [[Rom 7|Romanos 7 →]]

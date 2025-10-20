@@ -1,8 +1,6 @@
 # 2 Reis 6
 
-[[2 Reis 5|← 2 Reis 5]] | [[2 Reis]] | [[2 Reis 7|2 Reis 7 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Ora, Eliseu estava sentado em sua casa, reunido com as autoridades de Israel. O 
 ###### 33 
 Enquanto ainda lhes falava, o mensageiro chegou. Na mesma hora o rei disse: "Esta desgraça vem do Senhor. Por que devo ainda ter esperança no Senhor?"
 
-***
 
-[[2 Reis 5|← 2 Reis 5]] | [[2 Reis]] | [[2 Reis 7|2 Reis 7 →]]

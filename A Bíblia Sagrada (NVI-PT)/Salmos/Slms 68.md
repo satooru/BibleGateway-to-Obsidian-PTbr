@@ -1,8 +1,6 @@
 # Salmos 68
 
-[[Slms 67|← Salmos 67]] | [[Salmos]] | [[Slms 69|Salmos 69 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Proclamem o poder de Deus! Sua majestade está sobre Israel, seu poder está nas
 ###### 35 
 Tu és temível no teu santuário, ó Deus; é o Deus de Israel que dá poder e força ao seu povo. Bendito seja Deus!
 
-***
 
-[[Slms 67|← Salmos 67]] | [[Salmos]] | [[Slms 69|Salmos 69 →]]

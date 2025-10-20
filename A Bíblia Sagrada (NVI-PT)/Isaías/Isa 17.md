@@ -1,8 +1,6 @@
 # Isaías 17
 
-[[Isa 16|← Isaías 16]] | [[Isaías]] | [[Isa 18|Isaías 18 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Embora os povos rujam como ondas encapeladas, quando ele os repreender, fugirão
 ###### 14 
 Ao cair da tarde, pavor repentino! Antes do amanhecer, já se foram! Esse é o destino dos que nos saqueiam, essa é a parte que caberá aos que roubam.
 
-***
 
-[[Isa 16|← Isaías 16]] | [[Isaías]] | [[Isa 18|Isaías 18 →]]

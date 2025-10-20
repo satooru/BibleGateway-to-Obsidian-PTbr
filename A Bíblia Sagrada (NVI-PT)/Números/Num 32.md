@@ -1,8 +1,6 @@
 # Números 32
 
-[[Num 31|← Números 31]] | [[Números]] | [[Num 33|Números 33 →]]
 
-***
 
 
 ###### 1 
@@ -131,6 +129,4 @@ Jair, descendente de Manassés, conquistou os povoados deles e os chamou Havote-
 ###### 42 
 E Noba conquistou Quenate e os seus povoados e a chamou Noba, dando-lhe seu próprio nome.
 
-***
 
-[[Num 31|← Números 31]] | [[Números]] | [[Num 33|Números 33 →]]

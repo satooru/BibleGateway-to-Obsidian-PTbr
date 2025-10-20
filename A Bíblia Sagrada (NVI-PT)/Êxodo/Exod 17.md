@@ -1,8 +1,6 @@
 # Êxodo 17
 
-[[Exod 16|← Êxodo 16]] | [[Êxodo]] | [[Exod 18|Êxodo 18 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Moisés construiu um altar e chamou-lhe "o Senhor é minha bandeira".
 ###### 16 
 E jurou: "Pelo trono do Senhor! O Senhor fará guerra contra os amalequitas de geração em geração".
 
-***
 
-[[Exod 16|← Êxodo 16]] | [[Êxodo]] | [[Exod 18|Êxodo 18 →]]

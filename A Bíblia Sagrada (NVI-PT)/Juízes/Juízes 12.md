@@ -1,8 +1,6 @@
 # Juízes 12
 
-[[Juízes 11|← Juízes 11]] | [[Juízes]] | [[Juízes 13|Juízes 13 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Teve quarenta filhos e trinta netos, que montavam setenta jumentos. Abdom lidero
 ###### 15 
 Então Abdom, filho de Hilel, morreu, e foi sepultado em Piratom, na terra de Efraim, na serra dos amalequitas.
 
-***
 
-[[Juízes 11|← Juízes 11]] | [[Juízes]] | [[Juízes 13|Juízes 13 →]]

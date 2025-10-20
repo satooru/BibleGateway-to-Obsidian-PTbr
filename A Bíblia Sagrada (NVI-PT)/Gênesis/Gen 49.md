@@ -1,8 +1,6 @@
 # Gênesis 49
 
-[[Gen 48|← Gênesis 48]] | [[Gênesis]] | [[Gen 50|Gênesis 50 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Ali foram sepultados Abraão e Sara, sua mulher, e Isaque e Rebeca, sua mulher; 
 ###### 33 
 Ao acabar de dar essas instruções a seus filhos, Jacó deitou-se, expirou e foi reunido aos seus antepassados.
 
-***
 
-[[Gen 48|← Gênesis 48]] | [[Gênesis]] | [[Gen 50|Gênesis 50 →]]

@@ -1,8 +1,6 @@
 # Efésios 1
 
-[[Efésios]] | [[Efes 2|Efésios 2 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Deus colocou todas as coisas debaixo de seus pés e o designou cabeça de todas 
 ###### 23 
 que é o seu corpo, a plenitude daquele que enche todas as coisas, em toda e qualquer circunstância.
 
-***
 
-[[Efésios]] | [[Efes 2|Efésios 2 →]]

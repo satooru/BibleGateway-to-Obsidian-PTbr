@@ -1,8 +1,6 @@
 # Gênesis 22
 
-[[Gen 21|← Gênesis 21]] | [[Gênesis]] | [[Gen 23|Gênesis 23 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ pai de Rebeca. Estes foram os oito filhos que Milca deu a Naor, irmão de Abraã
 ###### 24 
 E sua concubina, chamada Reumá, teve os seguintes filhos: Tebá, Gaã, Taás e Maaca.
 
-***
 
-[[Gen 21|← Gênesis 21]] | [[Gênesis]] | [[Gen 23|Gênesis 23 →]]

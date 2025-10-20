@@ -1,8 +1,6 @@
 # Deuteronômio 3
 
-[[Deut 2|← Deuteronômio 2]] | [[Deuteronômio]] | [[Deut 4|Deuteronômio 4 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Portanto, dê ordens a Josué, fortaleça-o e encoraje-o; porque será ele que a
 ###### 29 
 "Então ficamos acampados no vale, diante de Bete-Peor.
 
-***
 
-[[Deut 2|← Deuteronômio 2]] | [[Deuteronômio]] | [[Deut 4|Deuteronômio 4 →]]

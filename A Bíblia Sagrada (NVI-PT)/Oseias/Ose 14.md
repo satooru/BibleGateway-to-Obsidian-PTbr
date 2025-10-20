@@ -1,8 +1,6 @@
 # Oseias 14
 
-[[Ose 13|← Oseias 13]] | [[Oseias]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ O que Efraim ainda tem com ídolos? Sou eu que lhe respondo e dele cuidarei. Sou
 ###### 9 
 Quem é sábio? Aquele que considerar essas coisas. Quem tem discernimento? Aquele que as compreender. Os caminhos do Senhor são justos; os justos andam neles, mas os rebeldes neles tropeçam.
 
-***
 
-[[Ose 13|← Oseias 13]] | [[Oseias]]

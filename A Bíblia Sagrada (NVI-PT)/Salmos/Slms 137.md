@@ -1,8 +1,6 @@
 # Salmos 137
 
-[[Slms 136|← Salmos 136]] | [[Salmos]] | [[Slms 138|Salmos 138 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Lembra-te, Senhor, dos edomitas e do que fizeram quando Jerusalém foi destruíd
 ###### 9 
 Feliz aquele que pegar os seus filhos e os despedaçar contra a rocha!
 
-***
 
-[[Slms 136|← Salmos 136]] | [[Salmos]] | [[Slms 138|Salmos 138 →]]

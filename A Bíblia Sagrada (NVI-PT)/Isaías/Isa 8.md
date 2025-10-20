@@ -1,8 +1,6 @@
 # Isaías 8
 
-[[Isa 7|← Isaías 7]] | [[Isaías]] | [[Isa 9|Isaías 9 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Aflitos e famintos vaguearão pela terra; quando estiverem famintos, ficarão ir
 ###### 22 
 Depois olharão para a terra e só verão aflição, trevas e temível escuridão, e serão atirados em densas trevas.
 
-***
 
-[[Isa 7|← Isaías 7]] | [[Isaías]] | [[Isa 9|Isaías 9 →]]

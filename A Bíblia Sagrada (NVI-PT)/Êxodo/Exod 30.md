@@ -1,8 +1,6 @@
 # Êxodo 30
 
-[[Exod 29|← Êxodo 29]] | [[Êxodo]] | [[Exod 31|Êxodo 31 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Não façam nenhum outro incenso com a mesma composição para uso pessoal; cons
 ###### 38 
 Quem fizer um incenso semelhante, para usufruir sua fragrância, será eliminado do seu povo".
 
-***
 
-[[Exod 29|← Êxodo 29]] | [[Êxodo]] | [[Exod 31|Êxodo 31 →]]

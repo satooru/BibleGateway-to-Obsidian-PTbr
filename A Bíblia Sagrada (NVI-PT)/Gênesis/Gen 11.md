@@ -1,8 +1,6 @@
 # Gênesis 11
 
-[[Gen 10|← Gênesis 10]] | [[Gênesis]] | [[Gen 12|Gênesis 12 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Terá tomou seu filho Abrão, seu neto Ló, filho de Harã, e sua nora Sarai, mu
 ###### 32 
 Terá viveu 205 anos e morreu em Harã.
 
-***
 
-[[Gen 10|← Gênesis 10]] | [[Gênesis]] | [[Gen 12|Gênesis 12 →]]

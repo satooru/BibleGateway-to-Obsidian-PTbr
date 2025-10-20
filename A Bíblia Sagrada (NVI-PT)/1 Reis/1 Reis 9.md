@@ -1,8 +1,6 @@
 # 1 Reis 9
 
-[[1 Reis 8|← 1 Reis 8]] | [[1 Reis]] | [[1 Reis 10|1 Reis 10 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ E Hirão enviou em navios os seus marinheiros, homens experimentados que conheci
 ###### 28 
 Navegaram até Ofir, e de lá trouxeram catorze mil e setecentos quilos de ouro para o rei Salomão.
 
-***
 
-[[1 Reis 8|← 1 Reis 8]] | [[1 Reis]] | [[1 Reis 10|1 Reis 10 →]]

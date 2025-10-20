@@ -1,8 +1,6 @@
 # Levítico 21
 
-[[Lev 20|← Levítico 20]] | [[Levítico]] | [[Lev 22|Levítico 22 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ contudo, por causa do seu defeito, não se aproximará do véu nem do altar, par
 ###### 24 
 Foi isso que Moisés falou a Arão e a seus filhos e a todos os israelitas.
 
-***
 
-[[Lev 20|← Levítico 20]] | [[Levítico]] | [[Lev 22|Levítico 22 →]]

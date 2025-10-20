@@ -1,8 +1,6 @@
 # Números 12
 
-[[Num 11|← Números 11]] | [[Números]] | [[Num 13|Números 13 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Então Miriã ficou isolada sete dias fora do acampamento, e o povo não partiu 
 ###### 16 
 Depois disso, partiram de Hazerote e acamparam no deserto de Parã.
 
-***
 
-[[Num 11|← Números 11]] | [[Números]] | [[Num 13|Números 13 →]]

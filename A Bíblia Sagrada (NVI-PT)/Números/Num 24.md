@@ -1,8 +1,6 @@
 # Números 24
 
-[[Num 23|← Números 23]] | [[Números]] | [[Num 25|Números 25 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Navios virão da costa de Quitim e subjugarão Assur e Héber, mas o seu fim tam
 ###### 25 
 Então Balaão se levantou e voltou para casa, e Balaque seguiu o seu caminho.
 
-***
 
-[[Num 23|← Números 23]] | [[Números]] | [[Num 25|Números 25 →]]

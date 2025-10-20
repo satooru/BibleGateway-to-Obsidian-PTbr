@@ -1,8 +1,6 @@
 # Josué 20
 
-[[Josué 19|← Josué 19]] | [[Josué]] | [[Josué 21|Josué 21 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ No lado leste do Jordão, perto de Jericó, designaram Bezer, no planalto desér
 ###### 9 
 Qualquer israelita ou estrangeiro residente que matasse alguém sem intenção, poderia fugir para qualquer dessas cidades para isso designadas e escapar do vingador da vítima, antes de comparecer a julgamento perante a comunidade.
 
-***
 
-[[Josué 19|← Josué 19]] | [[Josué]] | [[Josué 21|Josué 21 →]]

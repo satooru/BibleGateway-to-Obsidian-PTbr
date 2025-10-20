@@ -1,8 +1,6 @@
 # Êxodo 27
 
-[[Exod 26|← Êxodo 26]] | [[Êxodo]] | [[Exod 28|Êxodo 28 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Todos os utensílios para o serviço do tabernáculo, inclusive todas as estacas
 ###### 21 
 Na Tenda do Encontro, do lado de fora do véu que se encontra diante das tábuas da aliança, Arão e seus filhos manterão acesas as lâmpadas diante do Senhor, do entardecer até de manhã. Este será um decreto perpétuo entre os israelitas, geração após geração.
 
-***
 
-[[Exod 26|← Êxodo 26]] | [[Êxodo]] | [[Exod 28|Êxodo 28 →]]

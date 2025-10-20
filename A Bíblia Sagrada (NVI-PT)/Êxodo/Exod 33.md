@@ -1,8 +1,6 @@
 # Êxodo 33
 
-[[Exod 32|← Êxodo 32]] | [[Êxodo]] | [[Exod 34|Êxodo 34 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Quando a minha glória passar, eu o colocarei numa fenda da rocha e o cobrirei c
 ###### 23 
 Então tirarei a minha mão e você verá as minhas costas; mas a minha face ninguém poderá ver".
 
-***
 
-[[Exod 32|← Êxodo 32]] | [[Êxodo]] | [[Exod 34|Êxodo 34 →]]

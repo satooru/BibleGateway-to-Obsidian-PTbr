@@ -1,8 +1,6 @@
 # Marcos 5
 
-[[Mar 4|← Marcos 4]] | [[Marcos]] | [[Mar 6|Marcos 6 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Imediatamente a menina, que tinha doze anos de idade, levantou-se e começou a a
 ###### 43 
 Ele deu ordens expressas para que não dissessem nada a ninguém e mandou que dessem a ela alguma coisa para comer.
 
-***
 
-[[Mar 4|← Marcos 4]] | [[Marcos]] | [[Mar 6|Marcos 6 →]]

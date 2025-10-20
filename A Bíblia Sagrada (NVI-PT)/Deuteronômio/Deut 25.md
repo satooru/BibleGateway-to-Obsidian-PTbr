@@ -1,8 +1,6 @@
 # Deuteronômio 25
 
-[[Deut 24|← Deuteronômio 24]] | [[Deuteronômio]] | [[Deut 26|Deuteronômio 26 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Quando vocês estavam cansados e exaustos, eles se encontraram com vocês no cam
 ###### 19 
 Quando o Senhor, o seu Deus, der a vocês o descanso de todos os inimigos ao seu redor, na terra que ele lhes dá para dela tomarem posse como herança, vocês farão que os amalequitas sejam esquecidos debaixo do céu. Não se esqueçam!
 
-***
 
-[[Deut 24|← Deuteronômio 24]] | [[Deuteronômio]] | [[Deut 26|Deuteronômio 26 →]]

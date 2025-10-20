@@ -1,8 +1,6 @@
 # Apocalipse 9
 
-[[Apo 8|← Apocalipse 8]] | [[Apocalipse]] | [[Apo 10|Apocalipse 10 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ O restante da humanidade que não morreu por essas pragas, nem assim se arrepend
 ###### 21 
 Também não se arrependeram dos seus assassinatos, das suas feitiçarias, da sua imoralidade sexual e dos seus roubos.
 
-***
 
-[[Apo 8|← Apocalipse 8]] | [[Apocalipse]] | [[Apo 10|Apocalipse 10 →]]

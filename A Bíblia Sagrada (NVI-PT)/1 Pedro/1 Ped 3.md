@@ -1,8 +1,6 @@
 # 1 Pedro 3
 
-[[1 Ped 2|← 1 Pedro 2]] | [[1 Pedro]] | [[1 Ped 4|1 Pedro 4 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ e isso é representado pelo batismo que agora também salva vocês -- não a rem
 ###### 22 
 que subiu aos céus e está à direita de Deus; a ele estão sujeitos anjos, autoridades e poderes.
 
-***
 
-[[1 Ped 2|← 1 Pedro 2]] | [[1 Pedro]] | [[1 Ped 4|1 Pedro 4 →]]

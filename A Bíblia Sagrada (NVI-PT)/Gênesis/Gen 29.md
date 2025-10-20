@@ -1,8 +1,6 @@
 # Gênesis 29
 
-[[Gen 28|← Gênesis 28]] | [[Gênesis]] | [[Gen 30|Gênesis 30 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ De novo engravidou e, quando deu à luz mais um filho, disse: "Agora, finalmente
 ###### 35 
 Engravidou ainda outra vez e, quando deu à luz mais outro filho, disse: "Desta vez louvarei o Senhor". Assim deu-lhe o nome de Judá. Então parou de ter filhos.
 
-***
 
-[[Gen 28|← Gênesis 28]] | [[Gênesis]] | [[Gen 30|Gênesis 30 →]]

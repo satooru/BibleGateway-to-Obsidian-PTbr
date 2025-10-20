@@ -1,8 +1,6 @@
 # Isaías 41
 
-[[Isa 40|← Isaías 40]] | [[Isaías]] | [[Isa 42|Isaías 42 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Olho, e não há ninguém entre eles, nenhum conselheiro que dê resposta quando
 ###### 29 
 Veja, são todos falsos! Seus feitos são nulos; suas imagens fundidas não passam de um sopro e de uma nulidade!
 
-***
 
-[[Isa 40|← Isaías 40]] | [[Isaías]] | [[Isa 42|Isaías 42 →]]

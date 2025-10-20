@@ -1,8 +1,6 @@
 # Salmos 115
 
-[[Slms 114|← Salmos 114]] | [[Salmos]] | [[Slms 116|Salmos 116 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Os mortos não louvam o Senhor, tampouco nenhum dos que descem ao silêncio.
 ###### 18 
 Mas nós bendiremos o Senhor, desde agora e para sempre! Aleluia!
 
-***
 
-[[Slms 114|← Salmos 114]] | [[Salmos]] | [[Slms 116|Salmos 116 →]]

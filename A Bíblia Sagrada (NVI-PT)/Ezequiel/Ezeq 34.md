@@ -1,8 +1,6 @@
 # Ezequiel 34
 
-[[Ezeq 33|← Ezequiel 33]] | [[Ezequiel]] | [[Ezeq 35|Ezequiel 35 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Então elas saberão que eu, o Senhor, o seu Deus, estou com elas, e que elas, a
 ###### 31 
 Vocês, minhas ovelhas, ovelhas da minha pastagem, são o meu povo, e eu sou o seu Deus. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 33|← Ezequiel 33]] | [[Ezequiel]] | [[Ezeq 35|Ezequiel 35 →]]

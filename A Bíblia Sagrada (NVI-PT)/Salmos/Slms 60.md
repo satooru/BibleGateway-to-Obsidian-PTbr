@@ -1,8 +1,6 @@
 # Salmos 60
 
-[[Slms 59|← Salmos 59]] | [[Salmos]] | [[Slms 61|Salmos 61 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Dá-nos ajuda contra os adversários, pois inútil é o socorro do homem.
 ###### 12 
 Com Deus conquistaremos a vitória, e ele pisoteará os nossos adversários.
 
-***
 
-[[Slms 59|← Salmos 59]] | [[Salmos]] | [[Slms 61|Salmos 61 →]]

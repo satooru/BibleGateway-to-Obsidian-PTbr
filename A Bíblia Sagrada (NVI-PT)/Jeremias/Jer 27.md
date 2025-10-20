@@ -1,8 +1,6 @@
 # Jeremias 27
 
-[[Jer 26|← Jeremias 26]] | [[Jeremias]] | [[Jer 28|Jeremias 28 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Sim, assim diz o Senhor dos Exércitos, Deus de Israel, acerca dos utensílios q
 ###### 22 
 "Serão levados para a Babilônia e ali ficarão até o dia em que eu os quiser buscar", declara o Senhor. "Então os trarei de volta e os restabelecerei neste lugar".
 
-***
 
-[[Jer 26|← Jeremias 26]] | [[Jeremias]] | [[Jer 28|Jeremias 28 →]]

@@ -1,8 +1,6 @@
 # Sofonias 2
 
-[[Sof 1|← Sofonias 1]] | [[Sofonias]] | [[Sof 3|Sofonias 3 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ No meio dela se deitarão rebanhos e todo tipo de animais selvagens. Até a coru
 ###### 15 
 Essa é a cidade que exultava, vivendo despreocupada, e dizia para si mesma: "Eu, e mais ninguém!" Que ruínas sobraram! Uma toca de animais selvagens! Todos os que passam por ela zombam e sacodem os punhos.
 
-***
 
-[[Sof 1|← Sofonias 1]] | [[Sofonias]] | [[Sof 3|Sofonias 3 →]]

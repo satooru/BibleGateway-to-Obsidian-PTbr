@@ -1,8 +1,6 @@
 # Deuteronômio 6
 
-[[Deut 5|← Deuteronômio 5]] | [[Deuteronômio]] | [[Deut 7|Deuteronômio 7 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ O Senhor nos ordenou que obedecêssemos a todos estes decretos e que temêssemos
 ###### 25 
 E, se nós nos aplicarmos a obedecer a toda esta lei perante o Senhor, o nosso Deus, conforme ele nos ordenou, esta será a nossa justiça'.
 
-***
 
-[[Deut 5|← Deuteronômio 5]] | [[Deuteronômio]] | [[Deut 7|Deuteronômio 7 →]]

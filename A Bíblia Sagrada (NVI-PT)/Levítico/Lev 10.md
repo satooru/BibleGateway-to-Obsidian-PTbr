@@ -1,8 +1,6 @@
 # Levítico 10
 
-[[Lev 9|← Levítico 9]] | [[Levítico]] | [[Lev 11|Levítico 11 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Arão respondeu a Moisés: "Hoje eles ofereceram o seu sacrifício pelo pecado e
 ###### 20 
 Essa explicação foi satisfatória para Moisés.
 
-***
 
-[[Lev 9|← Levítico 9]] | [[Levítico]] | [[Lev 11|Levítico 11 →]]

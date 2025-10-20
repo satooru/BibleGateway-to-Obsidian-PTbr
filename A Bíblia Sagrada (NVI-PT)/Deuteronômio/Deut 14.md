@@ -1,8 +1,6 @@
 # Deuteronômio 14
 
-[[Deut 13|← Deuteronômio 13]] | [[Deuteronômio]] | [[Deut 15|Deuteronômio 15 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ E nunca se esqueçam dos levitas que vivem em suas cidades, pois eles não possu
 ###### 29 
 para que os levitas, que não possuem propriedade nem herança, e os estrangeiros, os órfãos e as viúvas que vivem na sua cidade venham comer e saciar-se, e para que o Senhor, o seu Deus, os abençoe em todo o trabalho das suas mãos.
 
-***
 
-[[Deut 13|← Deuteronômio 13]] | [[Deuteronômio]] | [[Deut 15|Deuteronômio 15 →]]

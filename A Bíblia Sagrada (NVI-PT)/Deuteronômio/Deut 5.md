@@ -1,8 +1,6 @@
 # Deuteronômio 5
 
-[[Deut 4|← Deuteronômio 4]] | [[Deuteronômio]] | [[Deut 6|Deuteronômio 6 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Você ficará aqui comigo, e lhe anunciarei toda a lei, isto é, os decretos e a
 ###### 33 
 Andem sempre pelo caminho que o Senhor, o seu Deus, lhes ordenou, para que tenham vida, tudo lhes vá bem e os seus dias se prolonguem na terra da qual tomarão posse.
 
-***
 
-[[Deut 4|← Deuteronômio 4]] | [[Deuteronômio]] | [[Deut 6|Deuteronômio 6 →]]

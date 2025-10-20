@@ -1,8 +1,6 @@
 # Mateus 1
 
-[[Mateus]] | [[Mat 2|Mateus 2 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Ao acordar, José fez o que o anjo do Senhor lhe tinha ordenado e recebeu Maria 
 ###### 25 
 Mas não teve relações com ela enquanto ela não deu à luz um filho. E ele lhe pôs o nome de Jesus.
 
-***
 
-[[Mateus]] | [[Mat 2|Mateus 2 →]]

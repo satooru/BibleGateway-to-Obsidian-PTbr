@@ -1,8 +1,6 @@
 # Êxodo 5
 
-[[Exod 4|← Êxodo 4]] | [[Êxodo]] | [[Exod 6|Êxodo 6 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Moisés voltou-se para o Senhor e perguntou: "Senhor, por que maltrataste este p
 ###### 23 
 Desde que me dirigi ao faraó para falar em teu nome, ele tem maltratado este povo, e tu de modo algum libertaste o teu povo!"
 
-***
 
-[[Exod 4|← Êxodo 4]] | [[Êxodo]] | [[Exod 6|Êxodo 6 →]]

@@ -1,8 +1,6 @@
 # Ezequiel 35
 
-[[Ezeq 34|← Ezequiel 34]] | [[Ezequiel]] | [[Ezeq 36|Ezequiel 36 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Pois assim diz o Soberano, o Senhor: Enquanto a terra toda se regozija, eu o arr
 ###### 15 
 Como você se regozijou quando a herança da nação de Israel foi arrasada, é assim que eu o tratarei. Você ficará arrasado, ó monte Seir, você e todo o Edom. Então saberão que eu sou o Senhor.
 
-***
 
-[[Ezeq 34|← Ezequiel 34]] | [[Ezequiel]] | [[Ezeq 36|Ezequiel 36 →]]

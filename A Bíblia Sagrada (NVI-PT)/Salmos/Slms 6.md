@@ -1,8 +1,6 @@
 # Salmos 6
 
-[[Slms 5|← Salmos 5]] | [[Salmos]] | [[Slms 7|Salmos 7 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ O Senhor ouviu a minha súplica; o Senhor aceitou a minha oração.
 ###### 10 
 Serão humilhados e aterrorizados todos os meus inimigos; frustrados, recuarão de repente.
 
-***
 
-[[Slms 5|← Salmos 5]] | [[Salmos]] | [[Slms 7|Salmos 7 →]]

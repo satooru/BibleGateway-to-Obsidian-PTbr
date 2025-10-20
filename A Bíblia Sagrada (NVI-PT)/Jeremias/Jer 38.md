@@ -1,8 +1,6 @@
 # Jeremias 38
 
-[[Jer 37|← Jeremias 37]] | [[Jeremias]] | [[Jer 39|Jeremias 39 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Quando os líderes vieram interrogar Jeremias, ele lhes disse tudo o que o rei t
 ###### 28 
 E Jeremias permaneceu no pátio da guarda até o dia em que Jerusalém foi conquistada.
 
-***
 
-[[Jer 37|← Jeremias 37]] | [[Jeremias]] | [[Jer 39|Jeremias 39 →]]

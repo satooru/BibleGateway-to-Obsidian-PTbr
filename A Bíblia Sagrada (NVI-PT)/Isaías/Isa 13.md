@@ -1,8 +1,6 @@
 # Isaías 13
 
-[[Isa 12|← Isaías 12]] | [[Isaías]] | [[Isa 14|Isaías 14 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Mas as criaturas do deserto lá estarão, e as suas casas se encherão de chacai
 ###### 22 
 As hienas uivarão em suas fortalezas, e os chacais em seus luxuosos palácios. O tempo dela está terminando, e os seus dias não serão prolongados.
 
-***
 
-[[Isa 12|← Isaías 12]] | [[Isaías]] | [[Isa 14|Isaías 14 →]]

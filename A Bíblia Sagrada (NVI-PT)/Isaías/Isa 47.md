@@ -1,8 +1,6 @@
 # Isaías 47
 
-[[Isa 46|← Isaías 46]] | [[Isaías]] | [[Isa 48|Isaías 48 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ sem dúvida eles são como restolho; o fogo os consumirá. Eles não podem nem m
 ###### 15 
 Isso é tudo o que eles podem fazer por você, esses com quem você se afadigou e com quem teve negócios escusos desde a infância. Cada um deles prossegue em seu erro; não há ninguém que possa salvá-la.
 
-***
 
-[[Isa 46|← Isaías 46]] | [[Isaías]] | [[Isa 48|Isaías 48 →]]

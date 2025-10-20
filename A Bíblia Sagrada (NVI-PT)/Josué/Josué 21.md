@@ -1,8 +1,6 @@
 # Josué 21
 
-[[Josué 20|← Josué 20]] | [[Josué]] | [[Josué 22|Josué 22 →]]
 
-***
 
 
 ###### 1 
@@ -140,6 +138,4 @@ O Senhor lhes concedeu descanso de todos os lados, como tinha jurado aos seus an
 ###### 45 
 De todas as boas promessas do Senhor à nação de Israel, nenhuma delas falhou; todas se cumpriram.
 
-***
 
-[[Josué 20|← Josué 20]] | [[Josué]] | [[Josué 22|Josué 22 →]]

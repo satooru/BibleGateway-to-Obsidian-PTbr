@@ -1,8 +1,6 @@
 # Isaías 25
 
-[[Isa 24|← Isaías 24]] | [[Isaías]] | [[Isa 26|Isaías 26 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Ali Moabe estenderá as mãos, como faz o nadador para nadar, mas o Senhor abate
 ###### 12 
 Abaterá as torres altas dos seus altos muros e os derrubará; ele os lançará ao pó da terra.
 
-***
 
-[[Isa 24|← Isaías 24]] | [[Isaías]] | [[Isa 26|Isaías 26 →]]

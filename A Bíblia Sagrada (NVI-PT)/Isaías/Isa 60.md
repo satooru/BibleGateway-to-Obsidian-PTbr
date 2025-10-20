@@ -1,8 +1,6 @@
 # Isaías 60
 
-[[Isa 59|← Isaías 59]] | [[Isaías]] | [[Isa 61|Isaías 61 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Então todo o seu povo será justo, e possuirá a terra para sempre. Ele é o re
 ###### 22 
 O mais pequenino se tornará mil, o menor será uma nação poderosa. Eu sou o Senhor; na hora certa farei que isso aconteça depressa."
 
-***
 
-[[Isa 59|← Isaías 59]] | [[Isaías]] | [[Isa 61|Isaías 61 →]]

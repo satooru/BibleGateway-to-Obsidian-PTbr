@@ -1,8 +1,6 @@
 # Salmos 105
 
-[[Slms 104|← Salmos 104]] | [[Salmos]] | [[Slms 106|Salmos 106 →]]
 
-***
 
 
 ###### 1 
@@ -140,6 +138,4 @@ Deu-lhes as terras das nações, e eles tomaram posse do fruto do trabalho de ou
 ###### 45 
 para que obedecessem aos seus decretos e guardassem as suas leis. Aleluia!
 
-***
 
-[[Slms 104|← Salmos 104]] | [[Salmos]] | [[Slms 106|Salmos 106 →]]

@@ -1,8 +1,6 @@
 # Jeremias 18
 
-[[Jer 17|← Jeremias 17]] | [[Jeremias]] | [[Jer 19|Jeremias 19 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Seja ouvido o grito que vem de suas casas, quando repentinamente trouxeres invas
 ###### 23 
 Mas tu conheces, ó Senhor, todas as suas conspirações para me matarem. Não perdoes os seus crimes nem apagues de diante da tua vista os seus pecados. Sejam eles derrubados diante de ti; age contra eles na hora da tua ira!
 
-***
 
-[[Jer 17|← Jeremias 17]] | [[Jeremias]] | [[Jer 19|Jeremias 19 →]]

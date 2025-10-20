@@ -1,8 +1,6 @@
 # Isaías 33
 
-[[Isa 32|← Isaías 32]] | [[Isaías]] | [[Isa 34|Isaías 34 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Suas cordas se afrouxam: o mastro não está firme, as velas não estão estendi
 ###### 24 
 Nenhum morador de Sião dirá: "Estou doente!" E os pecados dos que ali habitam serão perdoados.
 
-***
 
-[[Isa 32|← Isaías 32]] | [[Isaías]] | [[Isa 34|Isaías 34 →]]

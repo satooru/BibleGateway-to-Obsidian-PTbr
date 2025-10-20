@@ -1,8 +1,6 @@
 # 2 Reis 13
 
-[[2 Reis 12|← 2 Reis 12]] | [[2 Reis]] | [[2 Reis 14|2 Reis 14 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ E Hazael, rei da Síria, morreu, e seu filho Ben-Hadade foi o seu sucessor.
 ###### 25 
 Então Jeoás, filho de Jeoacaz, conquistou de Ben-Hadade, filho de Hazael, as cidades que em combate Hazael havia tomado de seu pai Jeoacaz. Três vezes Jeoás o venceu e, assim, reconquistou aquelas cidades israelitas.
 
-***
 
-[[2 Reis 12|← 2 Reis 12]] | [[2 Reis]] | [[2 Reis 14|2 Reis 14 →]]

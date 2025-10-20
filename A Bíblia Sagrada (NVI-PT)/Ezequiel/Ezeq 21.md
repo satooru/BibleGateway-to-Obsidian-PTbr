@@ -1,8 +1,6 @@
 # Ezequiel 21
 
-[[Ezeq 20|← Ezequiel 20]] | [[Ezequiel]] | [[Ezeq 22|Ezequiel 22 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Derramarei a minha ira sobre vocês, soprarei a minha ira impetuosa contra você
 ###### 32 
 Vocês serão combustível para o fogo, seu sangue será derramado em sua terra e vocês não serão mais lembrados; porque eu, o Senhor, falei".
 
-***
 
-[[Ezeq 20|← Ezequiel 20]] | [[Ezequiel]] | [[Ezeq 22|Ezequiel 22 →]]

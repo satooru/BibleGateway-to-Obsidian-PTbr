@@ -1,8 +1,6 @@
 # Provérbios 15
 
-[[Prov 14|← Provérbios 14]] | [[Provérbios]] | [[Prov 16|Provérbios 16 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Quem recusa a disciplina faz pouco caso de si mesmo, mas quem ouve a repreensão
 ###### 33 
 O temor do Senhor ensina a sabedoria, e a humildade antecede a honra.
 
-***
 
-[[Prov 14|← Provérbios 14]] | [[Provérbios]] | [[Prov 16|Provérbios 16 →]]

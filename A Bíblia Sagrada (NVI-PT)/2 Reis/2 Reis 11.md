@@ -1,8 +1,6 @@
 # 2 Reis 11
 
-[[2 Reis 10|← 2 Reis 10]] | [[2 Reis]] | [[2 Reis 12|2 Reis 12 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ e todo o povo se alegrou. E a cidade acalmou-se depois que Atalia foi morta à e
 ###### 21 
 Joás tinha sete anos de idade quando começou a reinar.
 
-***
 
-[[2 Reis 10|← 2 Reis 10]] | [[2 Reis]] | [[2 Reis 12|2 Reis 12 →]]

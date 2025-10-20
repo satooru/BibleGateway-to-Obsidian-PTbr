@@ -1,8 +1,6 @@
 # Jeremias 36
 
-[[Jer 35|← Jeremias 35]] | [[Jeremias]] | [[Jer 37|Jeremias 37 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Eu castigarei a ele, aos seus filhos e aos seus conselheiros por causa dos seus 
 ###### 32 
 Então Jeremias pegou outro rolo e o deu ao escriba Baruque, filho de Nerias, para que escrevesse nele, conforme Jeremias ditava, todas as palavras do livro que Jeoaquim, rei de Judá, tinha queimado, além de muitas outras palavras semelhantes que foram acrescentadas.
 
-***
 
-[[Jer 35|← Jeremias 35]] | [[Jeremias]] | [[Jer 37|Jeremias 37 →]]

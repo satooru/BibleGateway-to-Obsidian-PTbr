@@ -1,8 +1,6 @@
 # Salmos 53
 
-[[Slms 52|← Salmos 52]] | [[Salmos]] | [[Slms 54|Salmos 54 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Olhem! Estão tomados de pavor, quando não existe motivo algum para temer! Pois
 ###### 6 
 Ah, se de Sião viesse a salvação para Israel! Quando Deus restaurar o seu povo, Jacó exultará! Israel se regozijará!
 
-***
 
-[[Slms 52|← Salmos 52]] | [[Salmos]] | [[Slms 54|Salmos 54 →]]

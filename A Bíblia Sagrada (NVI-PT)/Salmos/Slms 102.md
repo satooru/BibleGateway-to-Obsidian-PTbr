@@ -1,8 +1,6 @@
 # Salmos 102
 
-[[Slms 101|← Salmos 101]] | [[Salmos]] | [[Slms 103|Salmos 103 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Mas tu permaneces o mesmo, e os teus dias jamais terão fim.
 ###### 28 
 Os filhos dos teus servos terão uma habitação; os seus descendentes serão estabelecidos na tua presença.
 
-***
 
-[[Slms 101|← Salmos 101]] | [[Salmos]] | [[Slms 103|Salmos 103 →]]

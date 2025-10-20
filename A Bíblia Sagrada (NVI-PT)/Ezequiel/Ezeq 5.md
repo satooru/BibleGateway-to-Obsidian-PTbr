@@ -1,8 +1,6 @@
 # Ezequiel 5
 
-[[Ezeq 4|← Ezequiel 4]] | [[Ezequiel]] | [[Ezeq 6|Ezequiel 6 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Quando eu atirar em você minhas flechas mortais e destruidoras, minhas flechas 
 ###### 17 
 Enviarei contra você a fome e animais selvagens, que acabarão com os seus filhos. A peste e o derramamento de sangue a alcançarão, e trarei a espada contra você. Eu, o Senhor, falei".
 
-***
 
-[[Ezeq 4|← Ezequiel 4]] | [[Ezequiel]] | [[Ezeq 6|Ezequiel 6 →]]

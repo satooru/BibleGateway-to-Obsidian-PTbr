@@ -1,8 +1,6 @@
 # Números 33
 
-[[Num 32|← Números 32]] | [[Números]] | [[Num 34|Números 34 →]]
 
-***
 
 
 ###### 1 
@@ -173,6 +171,4 @@ Distribuam a terra por sorteio, de acordo com os seus clãs. Aos clãs maiores v
 ###### 56 
 Então farei a vocês o mesmo que planejo fazer a eles".
 
-***
 
-[[Num 32|← Números 32]] | [[Números]] | [[Num 34|Números 34 →]]

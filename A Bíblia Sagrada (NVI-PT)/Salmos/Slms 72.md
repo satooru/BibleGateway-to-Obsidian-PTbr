@@ -1,8 +1,6 @@
 # Salmos 72
 
-[[Slms 71|← Salmos 71]] | [[Salmos]] | [[Slms 73|Salmos 73 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Bendito seja o seu glorioso nome para sempre; encha-se toda a terra da sua glór
 ###### 20 
 Encerram-se aqui as orações de Davi, filho de Jessé.
 
-***
 
-[[Slms 71|← Salmos 71]] | [[Salmos]] | [[Slms 73|Salmos 73 →]]

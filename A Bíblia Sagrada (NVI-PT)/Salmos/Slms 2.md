@@ -1,8 +1,6 @@
 # Salmos 2
 
-[[Slms 1|← Salmos 1]] | [[Salmos]] | [[Slms 3|Salmos 3 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Adorem o Senhor com temor; exultem com tremor.
 ###### 12 
 Beijem o filho, para que ele não se ire e vocês não sejam destruídos de repente, pois num instante acende-se a sua ira. Como são felizes todos os que nele se refugiam!
 
-***
 
-[[Slms 1|← Salmos 1]] | [[Salmos]] | [[Slms 3|Salmos 3 →]]

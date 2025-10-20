@@ -1,8 +1,6 @@
 # Salmos 118
 
-[[Slms 117|← Salmos 117]] | [[Salmos]] | [[Slms 119|Salmos 119 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Tu és o meu Deus; graças te darei! Ó meu Deus, eu te exaltarei!
 ###### 29 
 Dêem graças ao Senhor, porque ele é bom; o seu amor dura para sempre.
 
-***
 
-[[Slms 117|← Salmos 117]] | [[Salmos]] | [[Slms 119|Salmos 119 →]]

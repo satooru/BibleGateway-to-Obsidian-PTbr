@@ -1,8 +1,6 @@
 # Josué 11
 
-[[Josué 10|← Josué 10]] | [[Josué]] | [[Josué 12|Josué 12 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Nenhum enaquim foi deixado vivo no território israelita; somente em Gaza, em Ga
 ###### 23 
 Foi assim que Josué conquistou toda a terra, conforme o Senhor tinha dito a Moisés, e deu-a por herança a Israel, repartindo-a entre as suas tribos. E a terra teve descanso da guerra.
 
-***
 
-[[Josué 10|← Josué 10]] | [[Josué]] | [[Josué 12|Josué 12 →]]

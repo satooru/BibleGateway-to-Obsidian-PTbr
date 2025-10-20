@@ -1,8 +1,6 @@
 # Êxodo 15
 
-[[Exod 14|← Êxodo 14]] | [[Êxodo]] | [[Exod 16|Êxodo 16 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ dizendo-lhes: "Se vocês derem atenção ao Senhor, o seu Deus, e fizerem o que 
 ###### 27 
 Depois chegaram a Elim, onde havia doze fontes de água e setenta palmeiras; e acamparam junto àquelas águas.
 
-***
 
-[[Exod 14|← Êxodo 14]] | [[Êxodo]] | [[Exod 16|Êxodo 16 →]]

@@ -1,8 +1,6 @@
 # Apocalipse 13
 
-[[Apo 12|← Apocalipse 12]] | [[Apocalipse]] | [[Apo 14|Apocalipse 14 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ para que ninguém pudesse comprar nem vender, a não ser quem tivesse a marca, q
 ###### 18 
 Aqui há sabedoria. Aquele que tem entendimento calcule o número da besta, pois é número de homem. Seu número é seiscentos e sessenta e seis.
 
-***
 
-[[Apo 12|← Apocalipse 12]] | [[Apocalipse]] | [[Apo 14|Apocalipse 14 →]]

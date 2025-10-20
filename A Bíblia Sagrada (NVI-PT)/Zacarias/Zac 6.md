@@ -1,8 +1,6 @@
 # Zacarias 6
 
-[[Zac 5|← Zacarias 5]] | [[Zacarias]] | [[Zac 7|Zacarias 7 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ A coroa será para Heldai, Tobias, Jedaías e Hem, filho de Sofonias, como um me
 ###### 15 
 Gente de longe virá ajudar a construir o templo do Senhor. Então vocês saberão que o Senhor dos Exércitos me enviou a vocês. Isto só acontecerá se obedecerem fielmente à voz do Senhor, o seu Deus".
 
-***
 
-[[Zac 5|← Zacarias 5]] | [[Zacarias]] | [[Zac 7|Zacarias 7 →]]

@@ -1,8 +1,6 @@
 # Marcos 12
 
-[[Mar 11|← Marcos 11]] | [[Marcos]] | [[Mar 13|Marcos 13 →]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ Chamando a si os seus discípulos, Jesus declarou: "Afirmo-lhes que esta viúva 
 ###### 44 
 Todos deram do que lhes sobrava; mas ela, da sua pobreza, deu tudo o que possuía para viver".
 
-***
 
-[[Mar 11|← Marcos 11]] | [[Marcos]] | [[Mar 13|Marcos 13 →]]

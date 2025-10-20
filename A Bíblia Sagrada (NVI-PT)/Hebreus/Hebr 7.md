@@ -1,8 +1,6 @@
 # Hebreus 7
 
-[[Hebr 6|← Hebreus 6]] | [[Hebreus]] | [[Hebr 8|Hebreus 8 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Ao contrário dos outros sumos sacerdotes, ele não tem necessidade de oferecer 
 ###### 28 
 Pois a Lei constitui sumos sacerdotes a homens que têm fraquezas; mas o juramento, que veio depois da Lei, constitui o Filho perfeito para sempre.
 
-***
 
-[[Hebr 6|← Hebreus 6]] | [[Hebreus]] | [[Hebr 8|Hebreus 8 →]]

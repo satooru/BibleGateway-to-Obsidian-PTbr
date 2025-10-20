@@ -1,8 +1,6 @@
 # Atos 14
 
-[[Ats 13|← Atos 13]] | [[Atos]] | [[Ats 15|Atos 15 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Chegando ali, reuniram a igreja e relataram tudo o que Deus tinha feito por meio
 ###### 28 
 E ficaram ali muito tempo com os discípulos.
 
-***
 
-[[Ats 13|← Atos 13]] | [[Atos]] | [[Ats 15|Atos 15 →]]

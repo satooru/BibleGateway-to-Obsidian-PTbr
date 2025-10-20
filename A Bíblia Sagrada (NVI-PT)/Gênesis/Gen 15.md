@@ -1,8 +1,6 @@
 # Gênesis 15
 
-[[Gen 14|← Gênesis 14]] | [[Gênesis]] | [[Gen 16|Gênesis 16 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ dos hititas, dos ferezeus, dos refains,
 ###### 21 
 dos amorreus, dos cananeus, dos girgaseus e dos jebuseus".
 
-***
 
-[[Gen 14|← Gênesis 14]] | [[Gênesis]] | [[Gen 16|Gênesis 16 →]]

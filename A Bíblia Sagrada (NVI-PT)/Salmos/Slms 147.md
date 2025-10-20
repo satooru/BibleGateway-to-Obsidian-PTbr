@@ -1,8 +1,6 @@
 # Salmos 147
 
-[[Slms 146|← Salmos 146]] | [[Salmos]] | [[Slms 148|Salmos 148 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Ele revela a sua palavra a Jacó, os seus decretos e ordenanças a Israel.
 ###### 20 
 Ele não fez isso a nenhuma outra nação; todas as outras desconhecem as suas ordenanças. Aleluia!
 
-***
 
-[[Slms 146|← Salmos 146]] | [[Salmos]] | [[Slms 148|Salmos 148 →]]

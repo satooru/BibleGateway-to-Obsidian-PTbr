@@ -1,8 +1,6 @@
 # Salmos 61
 
-[[Slms 60|← Salmos 60]] | [[Salmos]] | [[Slms 62|Salmos 62 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Para sempre esteja ele em seu trono, diante de Deus; envia o teu amor e a tua fi
 ###### 8 
 Então sempre cantarei louvores ao teu nome, cumprindo os meus votos cada dia.
 
-***
 
-[[Slms 60|← Salmos 60]] | [[Salmos]] | [[Slms 62|Salmos 62 →]]

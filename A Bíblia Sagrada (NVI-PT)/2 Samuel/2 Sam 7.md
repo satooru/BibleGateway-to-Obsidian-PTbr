@@ -1,8 +1,6 @@
 # 2 Samuel 7
 
-[[2 Sam 6|← 2 Samuel 6]] | [[2 Samuel]] | [[2 Sam 8|2 Samuel 8 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ para que o teu nome seja engrandecido para sempre e os homens digam: 'O Senhor d
 ###### 29 
 Agora, por tua bondade, abençoa a família de teu servo, para que ela continue para sempre na tua presença. Tu, ó Soberano Senhor, o prometeste! E, abençoada por ti, bendita será para sempre a família de teu servo".
 
-***
 
-[[2 Sam 6|← 2 Samuel 6]] | [[2 Samuel]] | [[2 Sam 8|2 Samuel 8 →]]

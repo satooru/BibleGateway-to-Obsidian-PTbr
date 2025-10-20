@@ -1,8 +1,6 @@
 # Jeremias 34
 
-[[Jer 33|← Jeremias 33]] | [[Jeremias]] | [[Jer 35|Jeremias 35 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ sim, eu os entregarei nas mãos dos inimigos que desejam tirar-lhes a vida. Seus
 ###### 22 
 Darei a ordem", declara o Senhor, "e os trarei de volta a esta cidade. Eles lutarão contra ela, e vão conquistá-la e incendiá-la. Farei com que as cidades de Judá fiquem devastadas e desabitadas".
 
-***
 
-[[Jer 33|← Jeremias 33]] | [[Jeremias]] | [[Jer 35|Jeremias 35 →]]

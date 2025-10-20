@@ -1,8 +1,6 @@
 # Atos 21
 
-[[Ats 20|← Atos 20]] | [[Atos]] | [[Ats 22|Atos 22 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Paulo respondeu: "Sou judeu, cidadão de Tarso, cidade importante da Cilícia. P
 ###### 40 
 Tendo recebido permissão do comandante, Paulo levantou-se na escadaria e fez sinal à multidão. Quando todos fizeram silêncio, dirigiu-se a eles em aramaico:
 
-***
 
-[[Ats 20|← Atos 20]] | [[Atos]] | [[Ats 22|Atos 22 →]]

@@ -1,8 +1,6 @@
 # Zacarias 5
 
-[[Zac 4|← Zacarias 4]] | [[Zacarias]] | [[Zac 6|Zacarias 6 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Perguntei ao anjo: Para onde estão levando a vasilha?
 ###### 11 
 Ele respondeu: "Para a Babilônia, onde vão construir um santuário para ele. Quando ficar pronto, a vasilha será colocada lá, em seu pedestal".
 
-***
 
-[[Zac 4|← Zacarias 4]] | [[Zacarias]] | [[Zac 6|Zacarias 6 →]]

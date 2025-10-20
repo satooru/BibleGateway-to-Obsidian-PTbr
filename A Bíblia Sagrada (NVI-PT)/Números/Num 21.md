@@ -1,8 +1,6 @@
 # Números 21
 
-[[Num 20|← Números 20]] | [[Números]] | [[Num 22|Números 22 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Mas o Senhor disse a Moisés: "Não tenha medo dele, pois eu o entreguei a você
 ###### 35 
 Então eles o derrotaram, bem como os seus filhos e todo o seu exército, não lhes deixando sobrevivente algum. E tomaram posse da terra dele.
 
-***
 
-[[Num 20|← Números 20]] | [[Números]] | [[Num 22|Números 22 →]]

@@ -1,8 +1,6 @@
 # Mateus 7
 
-[[Mat 6|← Mateus 6]] | [[Mateus]] | [[Mat 8|Mateus 8 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Quando Jesus acabou de dizer essas coisas, as multidões estavam maravilhadas co
 ###### 29 
 porque ele as ensinava como quem tem autoridade, e não como os mestres da lei.
 
-***
 
-[[Mat 6|← Mateus 6]] | [[Mateus]] | [[Mat 8|Mateus 8 →]]

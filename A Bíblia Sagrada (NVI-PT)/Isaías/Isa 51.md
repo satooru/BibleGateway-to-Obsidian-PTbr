@@ -1,8 +1,6 @@
 # Isaías 51
 
-[[Isa 50|← Isaías 50]] | [[Isaías]] | [[Isa 52|Isaías 52 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Assim diz o seu Soberano, o Senhor, o seu Deus, que defende o seu povo: "Veja qu
 ###### 23 
 Eu o porei nas mãos dos seus atormentadores, que lhe disseram: 'Caia prostrada para que andemos sobre você'. E você fez as suas costas como chão, como uma rua para nela a gente andar".
 
-***
 
-[[Isa 50|← Isaías 50]] | [[Isaías]] | [[Isa 52|Isaías 52 →]]

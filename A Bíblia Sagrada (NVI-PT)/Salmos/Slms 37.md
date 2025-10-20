@@ -1,8 +1,6 @@
 # Salmos 37
 
-[[Slms 36|← Salmos 36]] | [[Salmos]] | [[Slms 38|Salmos 38 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Do Senhor vem a salvação dos justos; ele é a sua fortaleza na hora da adversi
 ###### 40 
 O Senhor os ajuda e os livra; ele os livra dos ímpios e os salva, porque nele se refugiam.
 
-***
 
-[[Slms 36|← Salmos 36]] | [[Salmos]] | [[Slms 38|Salmos 38 →]]

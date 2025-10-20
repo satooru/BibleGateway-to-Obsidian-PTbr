@@ -1,8 +1,6 @@
 # Salmos 94
 
-[[Slms 93|← Salmos 93]] | [[Salmos]] | [[Slms 95|Salmos 95 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Mas o Senhor é a minha torre segura; o meu Deus é a rocha em que encontro ref�
 ###### 23 
 Deus fará cair sobre eles os seus crimes, e os destruirá por causa dos seus pecados; o Senhor, o nosso Deus, os destruirá!
 
-***
 
-[[Slms 93|← Salmos 93]] | [[Salmos]] | [[Slms 95|Salmos 95 →]]

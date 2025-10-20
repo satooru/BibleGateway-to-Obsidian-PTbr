@@ -1,8 +1,6 @@
 # Salmos 52
 
-[[Slms 51|← Salmos 51]] | [[Salmos]] | [[Slms 53|Salmos 53 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Mas eu sou como uma oliveira que floresce na casa de Deus; confio no amor de Deu
 ###### 9 
 Para sempre te louvarei pelo que fizeste; na presença dos teus fiéis proclamarei o teu nome, porque tu és bom.
 
-***
 
-[[Slms 51|← Salmos 51]] | [[Salmos]] | [[Slms 53|Salmos 53 →]]

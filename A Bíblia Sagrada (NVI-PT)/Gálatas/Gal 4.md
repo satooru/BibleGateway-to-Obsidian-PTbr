@@ -1,8 +1,6 @@
 # Gálatas 4
 
-[[Gal 3|← Gálatas 3]] | [[Gálatas]] | [[Gal 5|Gálatas 5 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Mas o que diz a Escritura? "Mande embora a escrava e o seu filho, porque o filho
 ###### 31 
 Portanto, irmãos, não somos filhos da escrava, mas da livre.
 
-***
 
-[[Gal 3|← Gálatas 3]] | [[Gálatas]] | [[Gal 5|Gálatas 5 →]]

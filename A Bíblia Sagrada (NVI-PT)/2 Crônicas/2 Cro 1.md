@@ -1,8 +1,6 @@
 # 2 Crônicas 1
 
-[[2 Crônicas]] | [[2 Cro 2|2 Crônicas 2 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Os cavalos de Salomão eram importados do Egito e da Cilícia, onde os fornecedo
 ###### 17 
 Importavam do Egito um carro por sete quilos e duzentos gramas de prata, e um cavalo por um quilo e oitocentos gramas, e os exportavam para todos os reis dos hititas e dos arameus.
 
-***
 
-[[2 Crônicas]] | [[2 Cro 2|2 Crônicas 2 →]]

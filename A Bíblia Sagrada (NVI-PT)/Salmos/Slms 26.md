@@ -1,8 +1,6 @@
 # Salmos 26
 
-[[Slms 25|← Salmos 25]] | [[Salmos]] | [[Slms 27|Salmos 27 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Mas eu vivo com integridade; livra-me e tem misericórdia de mim.
 ###### 12 
 Os meus pés estão firmes na retidão; na grande assembléia bendirei o Senhor.
 
-***
 
-[[Slms 25|← Salmos 25]] | [[Salmos]] | [[Slms 27|Salmos 27 →]]

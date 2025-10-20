@@ -1,8 +1,6 @@
 # Salmos 14
 
-[[Slms 13|← Salmos 13]] | [[Salmos]] | [[Slms 15|Salmos 15 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Vocês, malfeitores, frustram os planos dos pobres, mas o refúgio deles é o Se
 ###### 7 
 Ah, se de Sião viesse a salvação para Israel! Quando o Senhor restaurar o seu povo, Jacó exultará! Israel se regozijará!
 
-***
 
-[[Slms 13|← Salmos 13]] | [[Salmos]] | [[Slms 15|Salmos 15 →]]

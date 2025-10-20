@@ -1,8 +1,6 @@
 # Josué 24
 
-[[Josué 23|← Josué 23]] | [[Josué]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Os ossos de José, que os israelitas haviam trazido do Egito, foram enterrados e
 ###### 33 
 Sucedeu também que Eleazar, filho de Arão, morreu e foi sepultado em Gibeá, que fora dada a seu filho Finéias, nos montes de Efraim.
 
-***
 
-[[Josué 23|← Josué 23]] | [[Josué]]

@@ -1,8 +1,6 @@
 # Isaías 36
 
-[[Isa 35|← Isaías 35]] | [[Isaías]] | [[Isa 37|Isaías 37 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Mas o povo ficou em silêncio e nada respondeu, porque o rei dera esta ordem: "N
 ###### 22 
 Então o administrador do palácio, Eliaquim, filho de Hilquias, o secretário Sebna e o arquivista Joá, filho de Asafe, com as vestes rasgadas, foram contar a Ezequias o que dissera o comandante.
 
-***
 
-[[Isa 35|← Isaías 35]] | [[Isaías]] | [[Isa 37|Isaías 37 →]]

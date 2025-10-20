@@ -1,8 +1,6 @@
 # Neemias 9
 
-[[Nee 8|← Neemias 8]] | [[Neemias]] | [[Nee 10|Neemias 10 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Por causa de nossos pecados, a sua grande produção pertence aos reis que puses
 ###### 38 
 "Em vista disso tudo, estamos fazendo um acordo, por escrito, e assinado por nossos líderes, nossos levitas e nossos sacerdotes".
 
-***
 
-[[Nee 8|← Neemias 8]] | [[Neemias]] | [[Nee 10|Neemias 10 →]]

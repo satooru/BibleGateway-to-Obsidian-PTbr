@@ -1,8 +1,6 @@
 # Esdras 9
 
-[[Esdr 8|← Esdras 8]] | [[Esdras]] | [[Esdr 10|Esdras 10 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ como podemos voltar a quebrar os teus mandamentos e a realizar casamentos mistos
 ###### 15 
 Ó Senhor, Deus de Israel, tu és justo! E até hoje nos deixaste sobreviver como um remanescente. Aqui estamos diante de ti com a nossa culpa, embora saibamos que por causa dela nenhum de nós pode permanecer na tua presença.
 
-***
 
-[[Esdr 8|← Esdras 8]] | [[Esdras]] | [[Esdr 10|Esdras 10 →]]

@@ -1,8 +1,6 @@
 # Juízes 13
 
-[[Juízes 12|← Juízes 12]] | [[Juízes]] | [[Juízes 14|Juízes 14 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ A mulher deu à luz um menino e pôs-lhe o nome de Sansão. Ele cresceu, e o Sen
 ###### 25 
 e o Espírito do Senhor começou a agir nele quando ele se achava em Maané-Dã, entre Zorá e Estaol.
 
-***
 
-[[Juízes 12|← Juízes 12]] | [[Juízes]] | [[Juízes 14|Juízes 14 →]]

@@ -1,8 +1,6 @@
 # Deuteronômio 17
 
-[[Deut 16|← Deuteronômio 16]] | [[Deuteronômio]] | [[Deut 18|Deuteronômio 18 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Trará sempre essa cópia consigo e terá que lê-la todos os dias da sua vida, 
 ###### 20 
 Isso fará que ele não se considere superior aos seus irmãos israelitas e que não se desvie da lei, nem para a direita, nem para a esquerda. Assim prolongará o seu reinado sobre Israel, bem como o dos seus descendentes.
 
-***
 
-[[Deut 16|← Deuteronômio 16]] | [[Deuteronômio]] | [[Deut 18|Deuteronômio 18 →]]

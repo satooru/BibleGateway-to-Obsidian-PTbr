@@ -1,8 +1,6 @@
 # Levítico 22
 
-[[Lev 21|← Levítico 21]] | [[Levítico]] | [[Lev 23|Levítico 23 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Não profanem o meu santo nome. Eu serei reconhecido como santo pelos israelitas
 ###### 33 
 eu os tirei do Egito para ser o Deus de vocês. Eu sou o Senhor".
 
-***
 
-[[Lev 21|← Levítico 21]] | [[Levítico]] | [[Lev 23|Levítico 23 →]]

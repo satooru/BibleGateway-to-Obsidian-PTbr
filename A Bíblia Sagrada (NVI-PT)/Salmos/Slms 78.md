@@ -1,8 +1,6 @@
 # Salmos 78
 
-[[Slms 77|← Salmos 77]] | [[Salmos]] | [[Slms 79|Salmos 79 →]]
 
-***
 
 
 ###### 1 
@@ -221,6 +219,4 @@ do pastoreio de ovelhas, para ser o pastor de Jacó, seu povo, de Israel, sua he
 ###### 72 
 E de coração íntegro Davi os pastoreou; com mãos experientes os conduziu.
 
-***
 
-[[Slms 77|← Salmos 77]] | [[Salmos]] | [[Slms 79|Salmos 79 →]]

@@ -1,8 +1,6 @@
 # Provérbios 7
 
-[[Prov 6|← Provérbios 6]] | [[Provérbios]] | [[Prov 8|Provérbios 8 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Muitas foram as suas vítimas; os que matou são uma grande multidão.
 ###### 27 
 A casa dela é um caminho que desce para a sepultura, para as moradas da morte.
 
-***
 
-[[Prov 6|← Provérbios 6]] | [[Provérbios]] | [[Prov 8|Provérbios 8 →]]

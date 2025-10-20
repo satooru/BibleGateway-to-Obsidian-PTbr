@@ -1,8 +1,6 @@
 # Êxodo 8
 
-[[Exod 7|← Êxodo 7]] | [[Êxodo]] | [[Exod 9|Êxodo 9 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ e o Senhor atendeu o seu pedido: as moscas deixaram o faraó, seus conselheiros 
 ###### 32 
 Mas também dessa vez o faraó obstinou-se em seu coração e não deixou que o povo saísse.
 
-***
 
-[[Exod 7|← Êxodo 7]] | [[Êxodo]] | [[Exod 9|Êxodo 9 →]]

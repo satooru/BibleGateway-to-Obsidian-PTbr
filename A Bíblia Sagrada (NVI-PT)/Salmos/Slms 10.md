@@ -1,8 +1,6 @@
 # Salmos 10
 
-[[Slms 9|← Salmos 9]] | [[Salmos]] | [[Slms 11|Salmos 11 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Tu, Senhor, ouves a súplica dos necessitados; tu os reanimas e atendes ao seu c
 ###### 18 
 Defendes o órfão e o oprimido, a fim de que o homem, que é pó, já não cause terror.
 
-***
 
-[[Slms 9|← Salmos 9]] | [[Salmos]] | [[Slms 11|Salmos 11 →]]

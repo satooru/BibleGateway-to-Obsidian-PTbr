@@ -1,8 +1,6 @@
 # 2 Reis 4
 
-[[2 Reis 3|← 2 Reis 3]] | [[2 Reis]] | [[2 Reis 5|2 Reis 5 →]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ O auxiliar de Eliseu perguntou: "Como poderei servir isso a cem homens?" Eliseu,
 ###### 44 
 Então ele serviu a todos e, conforme a palavra do Senhor, eles comeram e ainda sobrou.
 
-***
 
-[[2 Reis 3|← 2 Reis 3]] | [[2 Reis]] | [[2 Reis 5|2 Reis 5 →]]

@@ -1,8 +1,6 @@
 # Ezequiel 3
 
-[[Ezeq 2|← Ezequiel 2]] | [[Ezequiel]] | [[Ezeq 4|Ezequiel 4 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Farei sua língua apegar-se ao céu da boca para que você fique calado e não p
 ###### 27 
 Mas, quando eu falar com você, abrirei sua boca e você lhes dirá: Assim diz o Soberano, o Senhor. Quem quiser ouvir ouça, e quem não quiser não ouça; pois são uma nação rebelde.
 
-***
 
-[[Ezeq 2|← Ezequiel 2]] | [[Ezequiel]] | [[Ezeq 4|Ezequiel 4 →]]

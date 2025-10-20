@@ -1,8 +1,6 @@
 # Lamentações 2
 
-[[Lam 1|← Lamentações 1]] | [[Lamentações]] | [[Lam 3|Lamentações 3 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Jovens e velhos espalham-se em meio ao pó das ruas; meus jovens e minhas virgen
 ###### 22 
 Como se faz convocação para um dia de festa, convocaste contra mim terrores por todos os lados. No dia da ira do Senhor, ninguém escapou nem sobreviveu; aqueles dos quais eu cuidava e que eu fiz crescer, o meu inimigo destruiu."
 
-***
 
-[[Lam 1|← Lamentações 1]] | [[Lamentações]] | [[Lam 3|Lamentações 3 →]]

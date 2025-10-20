@@ -1,8 +1,6 @@
 # Atos 27
 
-[[Ats 26|← Atos 26]] | [[Atos]] | [[Ats 28|Atos 28 →]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ Mas o centurião queria poupar a vida de Paulo e os impediu de executar o plano.
 ###### 44 
 Os outros teriam que salvar-se em tábuas ou em pedaços do navio. Dessa forma, todos chegaram a salvo em terra.
 
-***
 
-[[Ats 26|← Atos 26]] | [[Atos]] | [[Ats 28|Atos 28 →]]

@@ -1,8 +1,6 @@
 # Salmos 22
 
-[[Slms 21|← Salmos 21]] | [[Salmos]] | [[Slms 23|Salmos 23 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ A posteridade o servirá; gerações futuras ouvirão falar do Senhor,
 ###### 31 
 e a um povo que ainda não nasceu proclamarão seus feitos de justiça, pois ele agiu poderosamente.
 
-***
 
-[[Slms 21|← Salmos 21]] | [[Salmos]] | [[Slms 23|Salmos 23 →]]

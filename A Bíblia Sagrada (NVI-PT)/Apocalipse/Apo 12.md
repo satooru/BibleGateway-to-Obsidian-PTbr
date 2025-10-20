@@ -1,8 +1,6 @@
 # Apocalipse 12
 
-[[Apo 11|← Apocalipse 11]] | [[Apocalipse]] | [[Apo 13|Apocalipse 13 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ O dragão irou-se contra a mulher e saiu para guerrear contra o restante da sua 
 ###### 18 
 Então o dragão se pôs em pé na areia do mar.
 
-***
 
-[[Apo 11|← Apocalipse 11]] | [[Apocalipse]] | [[Apo 13|Apocalipse 13 →]]

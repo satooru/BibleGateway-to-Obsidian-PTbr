@@ -1,8 +1,6 @@
 # Josué 4
 
-[[Josué 3|← Josué 3]] | [[Josué]] | [[Josué 5|Josué 5 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Pois o Senhor, o seu Deus, secou o Jordão perante vocês até que o tivessem at
 ###### 24 
 Ele assim fez para que todos os povos da terra saibam que a mão do Senhor é poderosa e para que vocês sempre temam o Senhor, o seu Deus".
 
-***
 
-[[Josué 3|← Josué 3]] | [[Josué]] | [[Josué 5|Josué 5 →]]

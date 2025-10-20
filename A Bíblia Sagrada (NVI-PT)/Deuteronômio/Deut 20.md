@@ -1,8 +1,6 @@
 # Deuteronômio 20
 
-[[Deut 19|← Deuteronômio 19]] | [[Deuteronômio]] | [[Deut 21|Deuteronômio 21 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Se não, eles os ensinarão a praticar todas as coisas repugnantes que fazem qua
 ###### 20 
 Entretanto, poderão derrubar as árvores que vocês sabem que não são frutíferas, para utilizá-las em obras que ajudem o cerco, até que caia a cidade que está em guerra contra vocês.
 
-***
 
-[[Deut 19|← Deuteronômio 19]] | [[Deuteronômio]] | [[Deut 21|Deuteronômio 21 →]]

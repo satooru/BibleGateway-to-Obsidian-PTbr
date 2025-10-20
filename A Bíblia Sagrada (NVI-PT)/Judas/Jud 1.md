@@ -1,8 +1,6 @@
 # Judas 1
 
-[[Judas]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ a outros, salvem, arrebatando-os do fogo; a outros ainda, mostrem misericórdia 
 ###### 25 
 ao único Deus, nosso Salvador, sejam glória, majestade, poder e autoridade, mediante Jesus Cristo, nosso Senhor, antes de todos os tempos, agora e para todo o sempre! Amém.
 
-***
 
-[[Judas]]

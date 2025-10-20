@@ -1,8 +1,6 @@
 # Salmos 87
 
-[[Slms 86|← Salmos 86]] | [[Salmos]] | [[Slms 88|Salmos 88 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ O Senhor escreverá no registro dos povos: "Este nasceu ali".Pausa
 ###### 7 
 Com danças e cânticos, dirão: "Em Sião estão as nossas origens!"
 
-***
 
-[[Slms 86|← Salmos 86]] | [[Salmos]] | [[Slms 88|Salmos 88 →]]

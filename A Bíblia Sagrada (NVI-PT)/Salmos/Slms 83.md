@@ -1,8 +1,6 @@
 # Salmos 83
 
-[[Slms 82|← Salmos 82]] | [[Salmos]] | [[Slms 84|Salmos 84 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Sejam eles humilhados e aterrorizados para sempre; pereçam em completa desgraç
 ###### 18 
 Saibam eles que tu, cujo nome é Senhor, somente tu, és o Altíssimo sobre toda a terra.
 
-***
 
-[[Slms 82|← Salmos 82]] | [[Salmos]] | [[Slms 84|Salmos 84 →]]

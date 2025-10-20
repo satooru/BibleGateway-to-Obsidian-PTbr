@@ -1,8 +1,6 @@
 # Deuteronômio 33
 
-[[Deut 32|← Deuteronômio 32]] | [[Deuteronômio]] | [[Deut 34|Deuteronômio 34 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Somente Israel viverá em segurança; a fonte de Jacó está segura numa terra d
 ###### 29 
 Como você é feliz, Israel! Quem é como você, povo salvo pelo Senhor? Ele é o seu abrigo, o seu ajudador e a sua espada gloriosa. Os seus inimigos se encolherão diante de você, mas você pisará os seus altos".
 
-***
 
-[[Deut 32|← Deuteronômio 32]] | [[Deuteronômio]] | [[Deut 34|Deuteronômio 34 →]]

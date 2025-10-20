@@ -1,8 +1,6 @@
 # Salmos 131
 
-[[Slms 130|← Salmos 130]] | [[Salmos]] | [[Slms 132|Salmos 132 →]]
 
-***
 
 
 ###### 1 
@@ -14,6 +12,4 @@ De fato, acalmei e tranqüilizei a minha alma. Sou como uma criança recém-amam
 ###### 3 
 Ponha a sua esperança no Senhor, ó Israel, desde agora e para sempre!
 
-***
 
-[[Slms 130|← Salmos 130]] | [[Salmos]] | [[Slms 132|Salmos 132 →]]

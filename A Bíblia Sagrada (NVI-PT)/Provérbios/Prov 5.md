@@ -1,8 +1,6 @@
 # Provérbios 5
 
-[[Prov 4|← Provérbios 4]] | [[Provérbios]] | [[Prov 6|Provérbios 6 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ As maldades do ímpio o prendem; ele se torna prisioneiro das cordas do seu peca
 ###### 23 
 Certamente morrerá por falta de disciplina; andará cambaleando por causa da sua insensatez.
 
-***
 
-[[Prov 4|← Provérbios 4]] | [[Provérbios]] | [[Prov 6|Provérbios 6 →]]

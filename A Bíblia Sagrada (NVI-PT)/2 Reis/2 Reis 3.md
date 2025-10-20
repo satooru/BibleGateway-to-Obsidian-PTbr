@@ -1,8 +1,6 @@
 # 2 Reis 3
 
-[[2 Reis 2|← 2 Reis 2]] | [[2 Reis]] | [[2 Reis 4|2 Reis 4 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Quando o rei de Moabe viu que estava perdendo a batalha, reuniu setecentos homen
 ###### 27 
 Então pegou seu filho mais velho, que devia sucedê-lo como rei, e o sacrificou sobre o muro da cidade. Isso trouxe grande ira contra Israel, de modo que eles se retiraram e voltaram para a sua própria terra.
 
-***
 
-[[2 Reis 2|← 2 Reis 2]] | [[2 Reis]] | [[2 Reis 4|2 Reis 4 →]]

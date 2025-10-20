@@ -1,8 +1,6 @@
 # Provérbios 4
 
-[[Prov 3|← Provérbios 3]] | [[Provérbios]] | [[Prov 5|Provérbios 5 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Veja bem por onde anda, e os seus passos serão seguros.
 ###### 27 
 Não se desvie nem para a direita nem para a esquerda; afaste os seus pés da maldade.
 
-***
 
-[[Prov 3|← Provérbios 3]] | [[Provérbios]] | [[Prov 5|Provérbios 5 →]]

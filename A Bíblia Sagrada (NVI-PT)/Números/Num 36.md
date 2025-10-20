@@ -1,8 +1,6 @@
 # Números 36
 
-[[Num 35|← Números 35]] | [[Números]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ dentro dos clãs dos descendentes de Manassés, filho de José, e a herança del
 ###### 13 
 São esses os mandamentos e as ordenanças que o Senhor deu aos israelitas por intermédio de Moisés nas campinas de Moabe, junto ao Jordão, frente a Jericó.
 
-***
 
-[[Num 35|← Números 35]] | [[Números]]

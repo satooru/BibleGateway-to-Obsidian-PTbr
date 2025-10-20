@@ -1,8 +1,6 @@
 # Zacarias 13
 
-[[Zac 12|← Zacarias 12]] | [[Zacarias]] | [[Zac 14|Zacarias 14 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Na terra toda, dois terços serão ceifados e morrerão; todavia a terça parte 
 ###### 9 
 "Colocarei essa terça parte no fogo, e a refinarei como prata, e a purificarei como ouro. Ela invocará o meu nome, e eu lhe responderei. É o meu povo, direi; e ela dirá: 'O Senhor é o meu Deus'."
 
-***
 
-[[Zac 12|← Zacarias 12]] | [[Zacarias]] | [[Zac 14|Zacarias 14 →]]

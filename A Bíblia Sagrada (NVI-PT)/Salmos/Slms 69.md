@@ -1,8 +1,6 @@
 # Salmos 69
 
-[[Slms 68|← Salmos 68]] | [[Salmos]] | [[Slms 70|Salmos 70 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ pois Deus salvará Sião e reconstruirá as cidades de Judá. Então o povo ali 
 ###### 36 
 a descendência dos seus servos a herdará, e nela habitarão os que amam o seu nome.
 
-***
 
-[[Slms 68|← Salmos 68]] | [[Salmos]] | [[Slms 70|Salmos 70 →]]

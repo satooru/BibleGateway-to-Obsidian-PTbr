@@ -1,8 +1,6 @@
 # Ezequiel 37
 
-[[Ezeq 36|← Ezequiel 36]] | [[Ezequiel]] | [[Ezeq 38|Ezequiel 38 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Minha morada estará com eles; eu serei o seu Deus, e eles serão o meu povo.
 ###### 28 
 Então, quando o meu santuário estiver entre eles para sempre, as nações saberão que eu, o Senhor, santifico Israel".
 
-***
 
-[[Ezeq 36|← Ezequiel 36]] | [[Ezequiel]] | [[Ezeq 38|Ezequiel 38 →]]

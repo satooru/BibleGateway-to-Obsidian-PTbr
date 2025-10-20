@@ -1,8 +1,6 @@
 # 2 Crônicas 8
 
-[[2 Cro 7|← 2 Crônicas 7]] | [[2 Crônicas]] | [[2 Cro 9|2 Crônicas 9 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Depois Salomão foi a Eziom-Geber e a Elate, no litoral de Edom.
 ###### 18 
 E Hirão enviou-lhe navios comandados por seus próprios marinheiros, homens que conheciam o mar. Eles navegaram com os marinheiros de Salomão até Ofir, e de lá trouxeram quinze mil e setecentos e cinqüenta quilos de ouro para o rei Salomão.
 
-***
 
-[[2 Cro 7|← 2 Crônicas 7]] | [[2 Crônicas]] | [[2 Cro 9|2 Crônicas 9 →]]

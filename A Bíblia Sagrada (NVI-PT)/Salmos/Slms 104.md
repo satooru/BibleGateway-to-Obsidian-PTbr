@@ -1,8 +1,6 @@
 # Salmos 104
 
-[[Slms 103|← Salmos 103]] | [[Salmos]] | [[Slms 105|Salmos 105 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Seja-lhe agradável a minha meditação, pois no Senhor tenho alegria.
 ###### 35 
 Sejam os pecadores eliminados da terra e deixem de existir os ímpios. Bendiga o Senhor a minha alma! Aleluia!
 
-***
 
-[[Slms 103|← Salmos 103]] | [[Salmos]] | [[Slms 105|Salmos 105 →]]

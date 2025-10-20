@@ -1,8 +1,6 @@
 # Gênesis 19
 
-[[Gen 18|← Gênesis 18]] | [[Gênesis]] | [[Gen 20|Gênesis 20 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ A mais velha teve um filho, e deu-lhe o nome de Moabe; este é o pai dos moabita
 ###### 38 
 A mais nova também teve um filho, e deu-lhe o nome de Ben-Ami; este é o pai dos amonitas de hoje.
 
-***
 
-[[Gen 18|← Gênesis 18]] | [[Gênesis]] | [[Gen 20|Gênesis 20 →]]

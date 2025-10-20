@@ -1,8 +1,6 @@
 # 1 Samuel 1
 
-[[1 Samuel]] | [[1 Sam 2|1 Samuel 2 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Era este menino que eu pedia, e o Senhor concedeu-me o pedido.
 ###### 28 
 Por isso, agora, eu o dedico ao Senhor. Por toda a sua vida será dedicado ao Senhor". E ali adorou o Senhor.
 
-***
 
-[[1 Samuel]] | [[1 Sam 2|1 Samuel 2 →]]

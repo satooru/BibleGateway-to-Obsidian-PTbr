@@ -1,8 +1,6 @@
 # Salmos 114
 
-[[Slms 113|← Salmos 113]] | [[Salmos]] | [[Slms 115|Salmos 115 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Estremeça na presença do Soberano, ó terra, na presença do Deus de Jacó!
 ###### 8 
 Ele fez da rocha um açude, do rochedo uma fonte.
 
-***
 
-[[Slms 113|← Salmos 113]] | [[Salmos]] | [[Slms 115|Salmos 115 →]]

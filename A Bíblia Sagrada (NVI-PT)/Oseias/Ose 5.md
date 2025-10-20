@@ -1,8 +1,6 @@
 # Oseias 5
 
-[[Ose 4|← Oseias 4]] | [[Oseias]] | [[Ose 6|Oseias 6 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Pois serei como um leão para Efraim, e como um leão grande para Judá. Eu os d
 ###### 15 
 Então voltarei ao meu lugar até que eles admitam sua culpa. Eles buscarão a minha face; em sua necessidade eles me buscarão ansiosamente".
 
-***
 
-[[Ose 4|← Oseias 4]] | [[Oseias]] | [[Ose 6|Oseias 6 →]]

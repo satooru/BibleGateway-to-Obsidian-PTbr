@@ -1,8 +1,6 @@
 # Apocalipse 14
 
-[[Apo 13|← Apocalipse 13]] | [[Apocalipse]] | [[Apo 15|Apocalipse 15 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ O anjo passou a foice pela terra, ajuntou as uvas e as lançou no grande lagar d
 ###### 20 
 Elas foram pisadas no lagar, fora da cidade, e correu sangue do lagar, chegando ao nível dos freios dos cavalos, numa distância de cerca de trezentos quilômetros.
 
-***
 
-[[Apo 13|← Apocalipse 13]] | [[Apocalipse]] | [[Apo 15|Apocalipse 15 →]]

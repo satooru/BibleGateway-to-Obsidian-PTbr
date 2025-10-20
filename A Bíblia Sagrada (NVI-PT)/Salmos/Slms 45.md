@@ -1,8 +1,6 @@
 # Salmos 45
 
-[[Slms 44|← Salmos 44]] | [[Salmos]] | [[Slms 46|Salmos 46 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Os teus filhos ocuparão o trono dos teus pais; por toda a terra os farás prín
 ###### 17 
 Perpetuarei a tua lembrança por todas as gerações; por isso as nações te louvarão para todo o sempre.
 
-***
 
-[[Slms 44|← Salmos 44]] | [[Salmos]] | [[Slms 46|Salmos 46 →]]

@@ -1,8 +1,6 @@
 # Ezequiel 38
 
-[[Ezeq 37|← Ezequiel 37]] | [[Ezequiel]] | [[Ezeq 39|Ezequiel 39 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Executarei juízo sobre ele com peste e derramamento de sangue; desabarei torren
 ###### 23 
 E assim mostrarei a minha grandeza e a minha santidade, e me farei conhecido de muitas nações. Então eles saberão que eu sou o Senhor.
 
-***
 
-[[Ezeq 37|← Ezequiel 37]] | [[Ezequiel]] | [[Ezeq 39|Ezequiel 39 →]]

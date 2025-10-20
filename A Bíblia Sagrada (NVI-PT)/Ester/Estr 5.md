@@ -1,8 +1,6 @@
 # Ester 5
 
-[[Estr 4|← Ester 4]] | [[Ester]] | [[Estr 6|Ester 6 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Mas tudo isso não me dará satisfação, enquanto eu vir aquele judeu Mardoqueu
 ###### 14 
 Então Zeres, sua mulher, e todos os seus amigos lhe sugeriram: "Mande fazer uma forca, de mais de vinte metros de altura, e logo pela manhã peça ao rei que Mardoqueu seja enforcado nela. Assim você poderá acompanhar o rei ao jantar e alegrar-se". A sugestão agradou Hamã, e ele mandou fazer a forca.
 
-***
 
-[[Estr 4|← Ester 4]] | [[Ester]] | [[Estr 6|Ester 6 →]]

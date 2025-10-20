@@ -1,8 +1,6 @@
 # Ezequiel 9
 
-[[Ezeq 8|← Ezequiel 8]] | [[Ezequiel]] | [[Ezeq 10|Ezequiel 10 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Então eu, de minha parte, não olharei para eles com piedade nem os pouparei, m
 ###### 11 
 Então o homem de linho com o estojo de escrevente à cintura voltou trazendo um relatório, e disse: "Fiz o que me ordenaste".
 
-***
 
-[[Ezeq 8|← Ezequiel 8]] | [[Ezequiel]] | [[Ezeq 10|Ezequiel 10 →]]

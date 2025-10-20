@@ -1,8 +1,6 @@
 # Ezequiel 32
 
-[[Ezeq 31|← Ezequiel 31]] | [[Ezequiel]] | [[Ezeq 33|Ezequiel 33 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Acaso não jazem com os outros guerreiros incircuncisos que caíram, que descera
 ###### 32 
 Embora eu o tenha feito espalhar pavor na terra dos viventes, o faraó e todo o seu povo jazerão entre os incircuncisos, com os que foram mortos à espada. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 31|← Ezequiel 31]] | [[Ezequiel]] | [[Ezeq 33|Ezequiel 33 →]]

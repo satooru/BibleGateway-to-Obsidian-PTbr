@@ -1,8 +1,6 @@
 # Deuteronômio 12
 
-[[Deut 11|← Deuteronômio 11]] | [[Deuteronômio]] | [[Deut 13|Deuteronômio 13 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Não adorem o Senhor, o seu Deus, da maneira como fazem essas nações, porque, 
 ###### 32 
 "Apliquem-se a fazer tudo o que eu lhes ordeno; não acrescentem nem tirem coisa alguma.
 
-***
 
-[[Deut 11|← Deuteronômio 11]] | [[Deuteronômio]] | [[Deut 13|Deuteronômio 13 →]]

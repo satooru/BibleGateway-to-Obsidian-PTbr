@@ -1,8 +1,6 @@
 # Isaías 10
 
-[[Isa 9|← Isaías 9]] | [[Isaías]] | [[Isa 11|Isaías 11 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Vejam! O Soberano, o Senhor dos Exércitos, cortará os galhos com grande força
 ###### 34 
 Com um machado ele ceifará a floresta; o Líbano cairá diante do Poderoso.
 
-***
 
-[[Isa 9|← Isaías 9]] | [[Isaías]] | [[Isa 11|Isaías 11 →]]

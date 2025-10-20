@@ -1,8 +1,6 @@
 # Eclesiastes 3
 
-[[Ecl 2|← Eclesiastes 2]] | [[Eclesiastes]] | [[Ecl 4|Eclesiastes 4 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Quem pode dizer se o fôlego do homem sobe às alturas e se o fôlego do animal 
 ###### 22 
 Por isso concluí que não há nada melhor para o homem do que desfrutar do seu trabalho, porque esta é a sua recompensa. Pois, quem poderá fazê-lo ver o que acontecerá depois de morto?
 
-***
 
-[[Ecl 2|← Eclesiastes 2]] | [[Eclesiastes]] | [[Ecl 4|Eclesiastes 4 →]]

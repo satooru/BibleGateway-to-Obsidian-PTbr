@@ -1,8 +1,6 @@
 # Salmos 143
 
-[[Slms 142|← Salmos 142]] | [[Salmos]] | [[Slms 144|Salmos 144 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Preserva-me a vida, Senhor, por causa do teu nome; por tua justiça, tira-me des
 ###### 12 
 E no teu amor leal, aniquila os meus inimigos; destrói todos os meus adversários, pois sou teu servo.
 
-***
 
-[[Slms 142|← Salmos 142]] | [[Salmos]] | [[Slms 144|Salmos 144 →]]

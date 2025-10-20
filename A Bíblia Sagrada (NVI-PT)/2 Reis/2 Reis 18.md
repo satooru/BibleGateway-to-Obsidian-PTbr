@@ -1,8 +1,6 @@
 # 2 Reis 18
 
-[[2 Reis 17|← 2 Reis 17]] | [[2 Reis]] | [[2 Reis 19|2 Reis 19 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Mas o povo permaneceu calado e nada disse em resposta, pois o rei tinha ordenado
 ###### 37 
 Então o administrador do palácio, Eliaquim, filho de Hilquias, o secretário Sebna e o arquivista real Joá, filho de Asafe, retornaram com as vestes rasgadas a Ezequias e lhe relataram o que o comandante de campo tinha dito.
 
-***
 
-[[2 Reis 17|← 2 Reis 17]] | [[2 Reis]] | [[2 Reis 19|2 Reis 19 →]]

@@ -1,8 +1,6 @@
 # Êxodo 35
 
-[[Exod 34|← Êxodo 34]] | [[Êxodo]] | [[Exod 36|Êxodo 36 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ E concedeu tanto a ele como a Aoliabe, filho de Aisamaque, da tribo de Dã, a ha
 ###### 35 
 A todos esses deu capacidade para realizar todo tipo de obra como artesãos, projetistas, bordadores de linho fino e de fios de tecidos azul, roxo e vermelho, e como tecelões. Eram capazes de projetar e executar qualquer trabalho artesanal.
 
-***
 
-[[Exod 34|← Êxodo 34]] | [[Êxodo]] | [[Exod 36|Êxodo 36 →]]

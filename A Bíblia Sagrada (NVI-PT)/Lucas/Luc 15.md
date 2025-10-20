@@ -1,8 +1,6 @@
 # Lucas 15
 
-[[Luc 14|← Lucas 14]] | [[Lucas]] | [[Luc 16|Lucas 16 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Mas quando volta para casa esse teu filho, que esbanjou os teus bens com as pros
 ###### 32 
 Mas nós tínhamos que celebrar a volta deste seu irmão e alegrar-nos, porque ele estava morto e voltou à vida, estava perdido e foi achado'".
 
-***
 
-[[Luc 14|← Lucas 14]] | [[Lucas]] | [[Luc 16|Lucas 16 →]]

@@ -1,8 +1,6 @@
 # 2 Crônicas 7
 
-[[2 Cro 6|← 2 Crônicas 6]] | [[2 Crônicas]] | [[2 Cro 8|2 Crônicas 8 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ E todos os que passarem por este templo, agora imponente, ficarão espantados e 
 ###### 22 
 E a resposta será: 'Porque abandonaram o Senhor, o Deus dos seus antepassados, que os tirou do Egito, e se apegaram a outros deuses, adorando-os e prestando-lhes culto; por isso ele trouxe sobre eles toda esta desgraça'".
 
-***
 
-[[2 Cro 6|← 2 Crônicas 6]] | [[2 Crônicas]] | [[2 Cro 8|2 Crônicas 8 →]]

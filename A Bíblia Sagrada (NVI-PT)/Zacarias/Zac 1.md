@@ -1,8 +1,6 @@
 # Zacarias 1
 
-[[Zacarias]] | [[Zac 2|Zacarias 2 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Depois o Senhor mostrou-me quatro artesãos.
 ###### 21 
 Eu perguntei: O que eles vêm fazer? Ele respondeu: "Ali estão os chifres que dispersaram Judá ao ponto de ninguém conseguir sequer levantar a cabeça, mas os artesãos vieram aterrorizar e quebrar esses chifres das nações que se levantaram contra o povo de Judá para dispersá-lo".
 
-***
 
-[[Zacarias]] | [[Zac 2|Zacarias 2 →]]

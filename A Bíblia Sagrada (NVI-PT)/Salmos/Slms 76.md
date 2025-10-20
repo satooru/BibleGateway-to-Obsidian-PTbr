@@ -1,8 +1,6 @@
 # Salmos 76
 
-[[Slms 75|← Salmos 75]] | [[Salmos]] | [[Slms 77|Salmos 77 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Façam votos ao Senhor, ao seu Deus, e não deixem de cumpri-los; que todas as n
 ###### 12 
 Ele tira o ânimo dos governantes e é temido pelos reis da terra.
 
-***
 
-[[Slms 75|← Salmos 75]] | [[Salmos]] | [[Slms 77|Salmos 77 →]]

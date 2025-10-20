@@ -1,8 +1,6 @@
 # Isaías 3
 
-[[Isa 2|← Isaías 2]] | [[Isaías]] | [[Isa 4|Isaías 4 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Seus homens cairão ao fio da espada; seus guerreiros morrerão no combate.
 ###### 26 
 As portas de Sião se lamentarão e prantearão por causa disso; e, sem nada, a cidade se assentará no chão.
 
-***
 
-[[Isa 2|← Isaías 2]] | [[Isaías]] | [[Isa 4|Isaías 4 →]]

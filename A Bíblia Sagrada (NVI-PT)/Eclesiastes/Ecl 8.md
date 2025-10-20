@@ -1,8 +1,6 @@
 # Eclesiastes 8
 
-[[Ecl 7|← Eclesiastes 7]] | [[Eclesiastes]] | [[Ecl 9|Eclesiastes 9 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Quando voltei a mente para conhecer a sabedoria e observar as atividades do home
 ###### 17 
 percebi tudo o que Deus tem feito. Ninguém é capaz de entender o que se faz debaixo do sol. Por mais que se esforce para descobrir o sentido das coisas, o homem não o encontrará. O sábio pode até afirmar que entende, mas, na realidade, não o consegue encontrar.
 
-***
 
-[[Ecl 7|← Eclesiastes 7]] | [[Eclesiastes]] | [[Ecl 9|Eclesiastes 9 →]]

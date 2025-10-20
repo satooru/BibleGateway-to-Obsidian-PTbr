@@ -1,8 +1,6 @@
 # Gênesis 18
 
-[[Gen 17|← Gênesis 17]] | [[Gênesis]] | [[Gen 19|Gênesis 19 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Então Abraão disse ainda: "Não te ires, Senhor, mas permite-me falar só mais
 ###### 33 
 Tendo acabado de falar com Abraão, o Senhor partiu, e Abraão voltou para casa.
 
-***
 
-[[Gen 17|← Gênesis 17]] | [[Gênesis]] | [[Gen 19|Gênesis 19 →]]

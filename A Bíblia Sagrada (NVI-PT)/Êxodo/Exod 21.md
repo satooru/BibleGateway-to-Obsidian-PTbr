@@ -1,8 +1,6 @@
 # Êxodo 21
 
-[[Exod 20|← Êxodo 20]] | [[Êxodo]] | [[Exod 22|Êxodo 22 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ o dono da cisterna terá que pagar o prejuízo, indenizando o dono do animal, e 
 ###### 36 
 Contudo, se o boi costumava chifrar, e o dono não o manteve preso, este terá que pagar boi por boi, e ficará com o que morreu.
 
-***
 
-[[Exod 20|← Êxodo 20]] | [[Êxodo]] | [[Exod 22|Êxodo 22 →]]

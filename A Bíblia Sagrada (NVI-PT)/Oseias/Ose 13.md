@@ -1,8 +1,6 @@
 # Oseias 13
 
-[[Ose 12|← Oseias 12]] | [[Oseias]] | [[Ose 14|Oseias 14 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ embora Efraim floresça entre os seus irmãos. Um vento oriental virá da parte 
 ###### 16 
 O povo de Samaria carregará sua culpa, porque se rebelou contra o seu Deus. Eles serão mortos à espada; seus pequeninos serão pisados e despedaçados, suas mulheres grávidas terão rasgados os seus ventres."
 
-***
 
-[[Ose 12|← Oseias 12]] | [[Oseias]] | [[Ose 14|Oseias 14 →]]

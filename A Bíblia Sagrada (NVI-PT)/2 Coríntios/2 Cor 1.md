@@ -1,8 +1,6 @@
 # 2 Coríntios 1
 
-[[2 Coríntios]] | [[2 Cor 2|2 Coríntios 2 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Invoco a Deus como testemunha de que foi a fim de poupá-los que não voltei a C
 ###### 24 
 Não que tenhamos domínio sobre a sua fé, mas cooperamos com vocês para que tenham alegria, pois é pela fé que vocês permanecem firmes.
 
-***
 
-[[2 Coríntios]] | [[2 Cor 2|2 Coríntios 2 →]]

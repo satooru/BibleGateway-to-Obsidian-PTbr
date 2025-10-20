@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 1
 
-[[Cântico dos Cânticos]] | [[Cant 2|Cântico dos Cânticos 2 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Como você é belo, meu amado! Ah, como é encantador! Verdejante é o nosso lei
 ###### 17 
 De cedro são as vigas da nossa casa, e de cipreste os caibros do nosso telhado.
 
-***
 
-[[Cântico dos Cânticos]] | [[Cant 2|Cântico dos Cânticos 2 →]]

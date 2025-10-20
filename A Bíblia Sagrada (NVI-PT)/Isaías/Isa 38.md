@@ -1,8 +1,6 @@
 # Isaías 38
 
-[[Isa 37|← Isaías 37]] | [[Isaías]] | [[Isa 39|Isaías 39 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Isaías dissera: "Apliquem um emplastro de figos no furúnculo, e ele se recuper
 ###### 22 
 Ezequias tinha perguntado: "Qual será o sinal de que subirei ao templo do Senhor?"
 
-***
 
-[[Isa 37|← Isaías 37]] | [[Isaías]] | [[Isa 39|Isaías 39 →]]

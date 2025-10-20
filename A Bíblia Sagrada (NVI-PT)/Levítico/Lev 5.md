@@ -1,8 +1,6 @@
 # Levítico 5
 
-[[Lev 4|← Levítico 4]] | [[Levítico]] | [[Lev 6|Levítico 6 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Do rebanho ele trará ao sacerdote um carneiro, sem defeito e devidamente avalia
 ###### 19 
 É oferta pela culpa, pois com certeza tornou-se culpado perante o Senhor".
 
-***
 
-[[Lev 4|← Levítico 4]] | [[Levítico]] | [[Lev 6|Levítico 6 →]]

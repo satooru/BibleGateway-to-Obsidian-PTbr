@@ -1,8 +1,6 @@
 # Isaías 42
 
-[[Isa 41|← Isaías 41]] | [[Isaías]] | [[Isa 43|Isaías 43 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Quem entregou Jacó para tornar-se despojo, e Israel aos saqueadores? Não foi o
 ###### 25 
 De modo que ele lançou sobre eles o seu furor, a violência da guerra. Ele os envolveu em chamas, contudo nada aprenderam; isso os consumiu, e ainda assim, não o levaram a sério.
 
-***
 
-[[Isa 41|← Isaías 41]] | [[Isaías]] | [[Isa 43|Isaías 43 →]]

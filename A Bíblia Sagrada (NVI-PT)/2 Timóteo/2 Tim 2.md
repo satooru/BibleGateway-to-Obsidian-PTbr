@@ -1,8 +1,6 @@
 # 2 Timóteo 2
 
-[[2 Tim 1|← 2 Timóteo 1]] | [[2 Timóteo]] | [[2 Tim 3|2 Timóteo 3 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Deve corrigir com mansidão os que se lhe opõem, na esperança de que Deus lhes
 ###### 26 
 para que assim voltem à sobriedade e escapem da armadilha do Diabo, que os aprisionou para fazerem a sua vontade.
 
-***
 
-[[2 Tim 1|← 2 Timóteo 1]] | [[2 Timóteo]] | [[2 Tim 3|2 Timóteo 3 →]]

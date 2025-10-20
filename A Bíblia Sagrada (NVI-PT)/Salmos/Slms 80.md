@@ -1,8 +1,6 @@
 # Salmos 80
 
-[[Slms 79|← Salmos 79]] | [[Salmos]] | [[Slms 81|Salmos 81 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Então não nos desviaremos de ti; vivifica-nos, e invocaremos o teu nome.
 ###### 19 
 Restaura-nos, ó Senhor, Deus dos Exércitos; faze resplandecer sobre nós o teu rosto, para que sejamos salvos.
 
-***
 
-[[Slms 79|← Salmos 79]] | [[Salmos]] | [[Slms 81|Salmos 81 →]]

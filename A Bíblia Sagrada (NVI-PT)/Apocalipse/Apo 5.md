@@ -1,8 +1,6 @@
 # Apocalipse 5
 
-[[Apo 4|← Apocalipse 4]] | [[Apocalipse]] | [[Apo 6|Apocalipse 6 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Depois ouvi todas as criaturas existentes no céu, na terra, debaixo da terra e 
 ###### 14 
 Os quatro seres viventes disseram: "Amém", e os anciãos prostraram-se e o adoraram.
 
-***
 
-[[Apo 4|← Apocalipse 4]] | [[Apocalipse]] | [[Apo 6|Apocalipse 6 →]]

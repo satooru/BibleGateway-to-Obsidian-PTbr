@@ -1,8 +1,6 @@
 # Lamentações 3
 
-[[Lam 2|← Lamentações 2]] | [[Lamentações]] | [[Lam 4|Lamentações 4 →]]
 
-***
 
 
 ###### 1 
@@ -203,6 +201,4 @@ Coloca um véu sobre os seus corações e esteja a tua maldição sobre eles.
 ###### 66 
 Persegue-os com fúria e elimina-os de debaixo dos teus céus, ó Senhor.
 
-***
 
-[[Lam 2|← Lamentações 2]] | [[Lamentações]] | [[Lam 4|Lamentações 4 →]]

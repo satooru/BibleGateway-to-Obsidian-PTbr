@@ -1,8 +1,6 @@
 # Jeremias 13
 
-[[Jer 12|← Jeremias 12]] | [[Jeremias]] | [[Jer 14|Jeremias 14 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Eu mesmo levantarei as suas vestes até o seu rosto para que as suas vergonhas s
 ###### 27 
 Tenho visto os seus atos repugnantes, os seus adultérios, os seus relinchos, a sua prostituição desavergonhada sobre as colinas e nos campos. Ai de você, Jerusalém! Até quando você continuará impura?"
 
-***
 
-[[Jer 12|← Jeremias 12]] | [[Jeremias]] | [[Jer 14|Jeremias 14 →]]

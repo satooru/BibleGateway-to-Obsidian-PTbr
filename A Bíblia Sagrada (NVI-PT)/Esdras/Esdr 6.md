@@ -1,8 +1,6 @@
 # Esdras 6
 
-[[Esdr 5|← Esdras 5]] | [[Esdras]] | [[Esdr 7|Esdras 7 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Assim, os israelitas que tinham voltado do exílio comeram do cordeiro, particip
 ###### 22 
 Durante sete dias eles celebraram com alegria a festa dos pães sem fermento, pois o Senhor os enchera de alegria ao mudar o coração do rei da Assíria, levando-o a dar-lhes força para realizarem a obra de reconstrução do templo de Deus, o Deus de Israel.
 
-***
 
-[[Esdr 5|← Esdras 5]] | [[Esdras]] | [[Esdr 7|Esdras 7 →]]

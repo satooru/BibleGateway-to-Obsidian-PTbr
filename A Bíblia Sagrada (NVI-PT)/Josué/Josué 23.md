@@ -1,8 +1,6 @@
 # Josué 23
 
-[[Josué 22|← Josué 22]] | [[Josué]] | [[Josué 24|Josué 24 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Mas, assim como cada uma das boas promessas do Senhor, o seu Deus, se cumpriu, t
 ###### 16 
 Se violarem a aliança que o Senhor, o seu Deus, lhes ordenou, e passarem a cultuar outros deuses e a inclinar-se diante deles, a ira do Senhor se acenderá contra vocês, e vocês logo desaparecerão da boa terra que ele lhes deu".
 
-***
 
-[[Josué 22|← Josué 22]] | [[Josué]] | [[Josué 24|Josué 24 →]]

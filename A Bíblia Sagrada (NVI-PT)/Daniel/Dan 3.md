@@ -1,8 +1,6 @@
 # Daniel 3
 
-[[Dan 2|← Daniel 2]] | [[Daniel]] | [[Dan 4|Daniel 4 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Por isso eu decreto que todo homem de qualquer povo, nação e língua que disse
 ###### 30 
 Então o rei promoveu Sadraque, Mesaque e Abede-Nego na província da Babilônia.
 
-***
 
-[[Dan 2|← Daniel 2]] | [[Daniel]] | [[Dan 4|Daniel 4 →]]

@@ -1,8 +1,6 @@
 # 1 Reis 3
 
-[[1 Reis 2|← 1 Reis 2]] | [[1 Reis]] | [[1 Reis 4|1 Reis 4 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Então o rei deu o seu veredicto: "Não matem a criança! Dêem-na à primeira m
 ###### 28 
 Quando todo o Israel ouviu o veredicto do rei, passou a respeitá-lo profundamente, pois viu que a sabedoria de Deus estava nele para fazer justiça.
 
-***
 
-[[1 Reis 2|← 1 Reis 2]] | [[1 Reis]] | [[1 Reis 4|1 Reis 4 →]]

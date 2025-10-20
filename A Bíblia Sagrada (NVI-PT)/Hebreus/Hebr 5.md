@@ -1,8 +1,6 @@
 # Hebreus 5
 
-[[Hebr 4|← Hebreus 4]] | [[Hebreus]] | [[Hebr 6|Hebreus 6 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Quem se alimenta de leite ainda é criança, e não tem experiência no ensino d
 ###### 14 
 Mas o alimento sólido é para os adultos, os quais, pelo exercício constante, tornaram-se aptos para discernir tanto o bem quanto o mal.
 
-***
 
-[[Hebr 4|← Hebreus 4]] | [[Hebreus]] | [[Hebr 6|Hebreus 6 →]]

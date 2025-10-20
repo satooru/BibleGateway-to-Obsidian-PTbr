@@ -1,8 +1,6 @@
 # Romanos 16
 
-[[Rom 15|← Romanos 15]] | [[Romanos]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ mas agora revelado e dado a conhecer pelas Escrituras proféticas por ordem do D
 ###### 27 
 sim, ao único Deus sábio seja dada glória para todo o sempre, por meio de Jesus Cristo. Amém.
 
-***
 
-[[Rom 15|← Romanos 15]] | [[Romanos]]

@@ -1,8 +1,6 @@
 # Gênesis 8
 
-[[Gen 7|← Gênesis 7]] | [[Gênesis]] | [[Gen 9|Gênesis 9 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ O Senhor sentiu o aroma agradável e disse a si mesmo: "Nunca mais amaldiçoarei
 ###### 22 
 "Enquanto durar a terra, plantio e colheita, frio e calor, verão e inverno, dia e noite jamais cessarão".
 
-***
 
-[[Gen 7|← Gênesis 7]] | [[Gênesis]] | [[Gen 9|Gênesis 9 →]]

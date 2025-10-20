@@ -1,8 +1,6 @@
 # Mateus 8
 
-[[Mat 7|← Mateus 7]] | [[Mateus]] | [[Mat 9|Mateus 9 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Os que cuidavam dos porcos fugiram, foram à cidade e contaram tudo, inclusive o
 ###### 34 
 Toda a cidade saiu ao encontro de Jesus, e, quando o viram, suplicaram-lhe que saísse do território deles.
 
-***
 
-[[Mat 7|← Mateus 7]] | [[Mateus]] | [[Mat 9|Mateus 9 →]]

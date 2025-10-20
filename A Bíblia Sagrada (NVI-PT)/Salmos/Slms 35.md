@@ -1,8 +1,6 @@
 # Salmos 35
 
-[[Slms 34|← Salmos 34]] | [[Salmos]] | [[Slms 36|Salmos 36 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Cantem de alegria e regozijo todos os que desejam ver provada a minha inocência
 ###### 28 
 Minha língua proclamará a tua justiça e o teu louvor o dia inteiro.
 
-***
 
-[[Slms 34|← Salmos 34]] | [[Salmos]] | [[Slms 36|Salmos 36 →]]

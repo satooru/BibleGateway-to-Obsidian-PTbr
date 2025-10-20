@@ -1,8 +1,6 @@
 # Salmos 29
 
-[[Slms 28|← Salmos 28]] | [[Salmos]] | [[Slms 30|Salmos 30 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ O Senhor assentou-se soberano sobre o Dilúvio; o Senhor reina soberano para sem
 ###### 11 
 O Senhor dá força ao seu povo; o Senhor dá a seu povo a bênção da paz.
 
-***
 
-[[Slms 28|← Salmos 28]] | [[Salmos]] | [[Slms 30|Salmos 30 →]]

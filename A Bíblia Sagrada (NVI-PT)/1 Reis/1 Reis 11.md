@@ -1,8 +1,6 @@
 # 1 Reis 11
 
-[[1 Reis 10|← 1 Reis 10]] | [[1 Reis]] | [[1 Reis 12|1 Reis 12 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Salomão reinou quarenta anos em Jerusalém sobre todo o Israel.
 ###### 43 
 Então descansou com os seus antepassados e foi sepultado na Cidade de Davi, seu pai. E o seu filho Roboão foi o seu sucessor.
 
-***
 
-[[1 Reis 10|← 1 Reis 10]] | [[1 Reis]] | [[1 Reis 12|1 Reis 12 →]]

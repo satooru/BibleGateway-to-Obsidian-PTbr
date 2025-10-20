@@ -1,8 +1,6 @@
 # 1 Timóteo 2
 
-[[1 Tim 1|← 1 Timóteo 1]] | [[1 Timóteo]] | [[1 Tim 3|1 Timóteo 3 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ E Adão não foi enganado, mas sim a mulher que, tendo sido enganada, tornou-se 
 ###### 15 
 Entretanto, a mulher será salva dando à luz filhos -- se permanecerem na fé, no amor e na santidade, com bom senso.
 
-***
 
-[[1 Tim 1|← 1 Timóteo 1]] | [[1 Timóteo]] | [[1 Tim 3|1 Timóteo 3 →]]

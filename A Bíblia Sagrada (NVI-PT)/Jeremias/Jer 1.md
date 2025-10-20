@@ -1,8 +1,6 @@
 # Jeremias 1
 
-[[Jeremias]] | [[Jer 2|Jeremias 2 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ E hoje eu faço de você uma cidade fortificada, uma coluna de ferro e um muro d
 ###### 19 
 Eles lutarão contra você, mas não o vencerão, pois eu estou com você e o protegerei", diz o Senhor.
 
-***
 
-[[Jeremias]] | [[Jer 2|Jeremias 2 →]]

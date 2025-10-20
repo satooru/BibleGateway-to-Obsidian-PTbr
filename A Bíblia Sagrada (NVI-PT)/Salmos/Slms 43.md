@@ -1,8 +1,6 @@
 # Salmos 43
 
-[[Slms 42|← Salmos 42]] | [[Salmos]] | [[Slms 44|Salmos 44 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ Então irei ao altar de Deus, a Deus, a fonte da minha plena alegria. Com a harp
 ###### 5 
 Por que você está assim tão triste, ó minha alma? Por que está assim tão perturbada dentro de mim? Ponha a sua esperança em Deus! Pois ainda o louvarei; ele é o meu Salvador e o meu Deus.
 
-***
 
-[[Slms 42|← Salmos 42]] | [[Salmos]] | [[Slms 44|Salmos 44 →]]

@@ -1,8 +1,6 @@
 # Mateus 24
 
-[[Mat 23|← Mateus 23]] | [[Mateus]] | [[Mat 25|Mateus 25 →]]
 
-***
 
 
 ###### 1 
@@ -158,6 +156,4 @@ O senhor daquele servo virá num dia em que ele não o espera e numa hora que n�
 ###### 51 
 Ele o punirá severamente e lhe dará lugar com os hipócritas, onde haverá choro e ranger de dentes.
 
-***
 
-[[Mat 23|← Mateus 23]] | [[Mateus]] | [[Mat 25|Mateus 25 →]]

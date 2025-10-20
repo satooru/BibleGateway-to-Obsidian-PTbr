@@ -1,8 +1,6 @@
 # 2 Reis 1
 
-[[2 Reis]] | [[2 Reis 2|2 Reis 2 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ E Acazias morreu, conforme a palavra do Senhor anunciada por Elias. Como não ti
 ###### 18 
 Os demais acontecimentos do reinado de Acazias e suas realizações estão escritos nos registros históricos dos reis de Israel.
 
-***
 
-[[2 Reis]] | [[2 Reis 2|2 Reis 2 →]]

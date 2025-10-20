@@ -1,8 +1,6 @@
 # Salmos 121
 
-[[Slms 120|← Salmos 120]] | [[Salmos]] | [[Slms 122|Salmos 122 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ O Senhor o protegerá de todo o mal, protegerá a sua vida.
 ###### 8 
 O Senhor protegerá a sua saída e a sua chegada, desde agora e para sempre.
 
-***
 
-[[Slms 120|← Salmos 120]] | [[Salmos]] | [[Slms 122|Salmos 122 →]]

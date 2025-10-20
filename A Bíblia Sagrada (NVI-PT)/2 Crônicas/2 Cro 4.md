@@ -1,8 +1,6 @@
 # 2 Crônicas 4
 
-[[2 Cro 3|← 2 Crônicas 3]] | [[2 Crônicas]] | [[2 Cro 5|2 Crônicas 5 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ as flores, as lâmpadas e as tenazes de ouro maciço;
 ###### 22 
 os cortadores de pavio, as bacias para aspersão, as tigelas, os incensários de ouro puro e as portas de ouro do templo: tanto as portas da sala interna, o Lugar Santíssimo, quanto as portas do átrio principal.
 
-***
 
-[[2 Cro 3|← 2 Crônicas 3]] | [[2 Crônicas]] | [[2 Cro 5|2 Crônicas 5 →]]

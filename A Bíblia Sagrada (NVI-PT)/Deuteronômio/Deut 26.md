@@ -1,8 +1,6 @@
 # Deuteronômio 26
 
-[[Deut 25|← Deuteronômio 25]] | [[Deuteronômio]] | [[Deut 27|Deuteronômio 27 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ E hoje o Senhor declarou que vocês são o seu povo, o seu tesouro pessoal, conf
 ###### 19 
 Ele declarou que lhes dará uma posição de glória, fama e honra muito acima de todas as nações que ele fez, e que vocês serão um povo santo para o Senhor, o seu Deus, conforme ele prometeu".
 
-***
 
-[[Deut 25|← Deuteronômio 25]] | [[Deuteronômio]] | [[Deut 27|Deuteronômio 27 →]]

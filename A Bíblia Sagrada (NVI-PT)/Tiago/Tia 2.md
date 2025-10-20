@@ -1,8 +1,6 @@
 # Tiago 2
 
-[[Tia 1|← Tiago 1]] | [[Tiago]] | [[Tia 3|Tiago 3 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Caso semelhante é o de Raabe, a prostituta: não foi ela justificada pelas obra
 ###### 26 
 Assim como o corpo sem espírito está morto, também a fé sem obras está morta.
 
-***
 
-[[Tia 1|← Tiago 1]] | [[Tiago]] | [[Tia 3|Tiago 3 →]]

@@ -1,8 +1,6 @@
 # Esdras 8
 
-[[Esdr 7|← Esdras 7]] | [[Esdras]] | [[Esdr 9|Esdras 9 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Então os exilados que tinham voltado do cativeiro sacrificaram holocaustos ao D
 ###### 36 
 Eles também entregaram as ordens do rei aos sátrapas e aos governadores do território a oeste do Eufrates, e ajudaram o povo na obra do templo de Deus.
 
-***
 
-[[Esdr 7|← Esdras 7]] | [[Esdras]] | [[Esdr 9|Esdras 9 →]]

@@ -1,8 +1,6 @@
 # Jeremias 33
 
-[[Jer 32|← Jeremias 32]] | [[Jeremias]] | [[Jer 34|Jeremias 34 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Assim diz o Senhor: "Se a minha aliança com o dia e com a noite não mais vigor
 ###### 26 
 então eu rejeitaria os descendentes de Jacó e do meu servo Davi, e não escolheria um dos seus descendentes para que governasse os descendentes de Abraão, de Isaque e de Jacó. Mas eu restaurarei a sorte deles e lhes manifestarei a minha compaixão".
 
-***
 
-[[Jer 32|← Jeremias 32]] | [[Jeremias]] | [[Jer 34|Jeremias 34 →]]

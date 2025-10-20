@@ -1,8 +1,6 @@
 # Salmos 112
 
-[[Slms 111|← Salmos 111]] | [[Salmos]] | [[Slms 113|Salmos 113 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Reparte generosamente com os pobres; a sua justiça dura para sempre; seu poder 
 ###### 10 
 O ímpio o vê e fica irado, range os dentes e definha. O desejo dos ímpios se frustrará.
 
-***
 
-[[Slms 111|← Salmos 111]] | [[Salmos]] | [[Slms 113|Salmos 113 →]]

@@ -1,8 +1,6 @@
 # Salmos 144
 
-[[Slms 143|← Salmos 143]] | [[Salmos]] | [[Slms 145|Salmos 145 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ o nosso gado dará suas crias; não haverá praga alguma nem aborto. Não haver�
 ###### 15 
 Como é feliz o povo assim abençoado! Como é feliz o povo cujo Deus é o Senhor!
 
-***
 
-[[Slms 143|← Salmos 143]] | [[Salmos]] | [[Slms 145|Salmos 145 →]]

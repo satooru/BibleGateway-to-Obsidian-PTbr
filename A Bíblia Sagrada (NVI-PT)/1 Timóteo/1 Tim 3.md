@@ -1,8 +1,6 @@
 # 1 Timóteo 3
 
-[[1 Tim 2|← 1 Timóteo 2]] | [[1 Timóteo]] | [[1 Tim 4|1 Timóteo 4 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ mas, se eu demorar, saiba como as pessoas devem comportar-se na casa de Deus, qu
 ###### 16 
 Não há dúvida de que é grande o mistério da piedade: Deus foi manifestado em corpo, justificado no Espírito, visto pelos anjos, pregado entre as nações, crido no mundo, recebido na glória.
 
-***
 
-[[1 Tim 2|← 1 Timóteo 2]] | [[1 Timóteo]] | [[1 Tim 4|1 Timóteo 4 →]]

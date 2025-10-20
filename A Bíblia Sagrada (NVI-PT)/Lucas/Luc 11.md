@@ -1,8 +1,6 @@
 # Lucas 11
 
-[[Luc 10|← Lucas 10]] | [[Lucas]] | [[Luc 12|Lucas 12 →]]
 
-***
 
 
 ###### 1 
@@ -167,6 +165,4 @@ Quando Jesus saiu dali, os fariseus e os mestres da lei começaram a opor-se for
 ###### 54 
 esperando apanhá-lo em algo que dissesse.
 
-***
 
-[[Luc 10|← Lucas 10]] | [[Lucas]] | [[Luc 12|Lucas 12 →]]

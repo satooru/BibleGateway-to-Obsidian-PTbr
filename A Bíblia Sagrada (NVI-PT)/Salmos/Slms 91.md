@@ -1,8 +1,6 @@
 # Salmos 91
 
-[[Slms 90|← Salmos 90]] | [[Salmos]] | [[Slms 92|Salmos 92 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Ele clamará a mim, e eu lhe darei resposta, e na adversidade estarei com ele; v
 ###### 16 
 Vida longa eu lhe darei, e lhe mostrarei a minha salvação."
 
-***
 
-[[Slms 90|← Salmos 90]] | [[Salmos]] | [[Slms 92|Salmos 92 →]]

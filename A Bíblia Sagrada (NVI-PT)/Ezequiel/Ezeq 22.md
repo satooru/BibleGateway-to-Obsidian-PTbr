@@ -1,8 +1,6 @@
 # Ezequiel 22
 
-[[Ezeq 21|← Ezequiel 21]] | [[Ezequiel]] | [[Ezeq 23|Ezequiel 23 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ O povo da terra pratica extorsão e comete roubos; oprime os pobres e os necessi
 ###### 31 
 Por isso derramarei a minha ira sobre eles e os consumirei com o meu grande furor; sofrerão as conseqüências de tudo o que fizeram. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 21|← Ezequiel 21]] | [[Ezequiel]] | [[Ezeq 23|Ezequiel 23 →]]

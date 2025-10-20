@@ -1,8 +1,6 @@
 # Isaías 49
 
-[[Isa 48|← Isaías 48]] | [[Isaías]] | [[Isa 50|Isaías 50 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Assim, porém, diz o Senhor:
 ###### 26 
 "Sim, prisioneiros serão tirados de guerreiros, e despojo será retomado dos violentos; brigarei com os que brigam com você, e seus filhos, eu os salvarei. Farei seus opressores comerem sua própria carne; ficarão bêbados com seu próprio sangue, como com vinho. Então todo mundo saberá que eu, o Senhor, sou o seu Salvador, seu Redentor, o Poderoso de Jacó".
 
-***
 
-[[Isa 48|← Isaías 48]] | [[Isaías]] | [[Isa 50|Isaías 50 →]]

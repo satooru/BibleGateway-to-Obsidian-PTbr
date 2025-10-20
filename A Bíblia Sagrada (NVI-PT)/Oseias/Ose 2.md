@@ -1,8 +1,6 @@
 # Oseias 2
 
-[[Ose 1|← Oseias 1]] | [[Oseias]] | [[Ose 3|Oseias 3 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ e a terra responderá ao cereal, ao vinho e ao azeite, e eles responderão a Jez
 ###### 23 
 Eu a plantarei para mim mesmo na terra; tratarei com amor aquela que chamei Não-amada. Direi àquele chamado Não-meu-povo: Você é meu povo; e ele dirá: 'Tu és o meu Deus'."
 
-***
 
-[[Ose 1|← Oseias 1]] | [[Oseias]] | [[Ose 3|Oseias 3 →]]

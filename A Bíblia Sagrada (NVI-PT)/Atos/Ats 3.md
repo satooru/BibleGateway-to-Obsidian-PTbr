@@ -1,8 +1,6 @@
 # Atos 3
 
-[[Ats 2|← Atos 2]] | [[Atos]] | [[Ats 4|Atos 4 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ E vocês são herdeiros dos profetas e da aliança que Deus fez com os seus ante
 ###### 26 
 Tendo Deus ressuscitado o seu Servo, enviou-o primeiramente a vocês, para abençoá-los, convertendo cada um de vocês das suas maldades".
 
-***
 
-[[Ats 2|← Atos 2]] | [[Atos]] | [[Ats 4|Atos 4 →]]

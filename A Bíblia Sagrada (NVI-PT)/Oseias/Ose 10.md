@@ -1,8 +1,6 @@
 # Oseias 10
 
-[[Ose 9|← Oseias 9]] | [[Oseias]] | [[Ose 11|Oseias 11 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ o fragor da batalha se levantará contra vocês, de maneira que todas as suas fo
 ###### 15 
 Assim acontecerá com você, ó Betel, porque a sua impiedade é grande. Quando amanhecer aquele dia, o rei de Israel será completamente destruído.
 
-***
 
-[[Ose 9|← Oseias 9]] | [[Oseias]] | [[Ose 11|Oseias 11 →]]

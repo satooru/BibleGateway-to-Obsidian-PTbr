@@ -1,8 +1,6 @@
 # Provérbios 19
 
-[[Prov 18|← Provérbios 18]] | [[Provérbios]] | [[Prov 20|Provérbios 20 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ A testemunha corrupta zomba da justiça, e a boca dos ímpios tem fome de iniqü
 ###### 29 
 Os castigos estão preparados para os zombadores, e os açoites para as costas dos tolos.
 
-***
 
-[[Prov 18|← Provérbios 18]] | [[Provérbios]] | [[Prov 20|Provérbios 20 →]]

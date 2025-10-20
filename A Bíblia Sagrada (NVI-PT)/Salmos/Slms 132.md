@@ -1,8 +1,6 @@
 # Salmos 132
 
-[[Slms 131|← Salmos 131]] | [[Salmos]] | [[Slms 133|Salmos 133 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Vestirei de salvação os seus sacerdotes e os seus fiéis a celebrarão com gra
 ###### 18 
 Vestirei de vergonha os seus inimigos, mas nele brilhará a sua coroa".
 
-***
 
-[[Slms 131|← Salmos 131]] | [[Salmos]] | [[Slms 133|Salmos 133 →]]

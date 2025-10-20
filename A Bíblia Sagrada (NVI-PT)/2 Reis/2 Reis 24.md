@@ -1,8 +1,6 @@
 # 2 Reis 24
 
-[[2 Reis 23|← 2 Reis 23]] | [[2 Reis]] | [[2 Reis 25|2 Reis 25 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Ele fez o que o Senhor reprova, tal como fizera Jeoaquim.
 ###### 20 
 Por causa da ira do Senhor tudo isso aconteceu a Jerusalém e a Judá; por fim ele os lançou para longe da sua presença.A Queda de Jerusalém Ora, Zedequias rebelou-se contra o rei da Babilônia.
 
-***
 
-[[2 Reis 23|← 2 Reis 23]] | [[2 Reis]] | [[2 Reis 25|2 Reis 25 →]]

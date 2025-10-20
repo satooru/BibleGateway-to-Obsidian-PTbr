@@ -1,8 +1,6 @@
 # Isaías 15
 
-[[Isa 14|← Isaías 14]] | [[Isaías]] | [[Isa 16|Isaías 16 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Com efeito, seu clamor espalha-se por todo o território de Moabe; sua lamentaç
 ###### 9 
 Ainda que as águas de Dimom estejam cheias de sangue, trarei mais mal sobre Dimom: um leão sobre os fugitivos de Moabe e sobre aqueles que permanecem na terra.
 
-***
 
-[[Isa 14|← Isaías 14]] | [[Isaías]] | [[Isa 16|Isaías 16 →]]

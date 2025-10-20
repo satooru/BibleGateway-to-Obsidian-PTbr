@@ -1,8 +1,6 @@
 # Mateus 6
 
-[[Mat 5|← Mateus 5]] | [[Mateus]] | [[Mat 7|Mateus 7 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Busquem, pois, em primeiro lugar o Reino de Deus e a sua justiça, e todas essas
 ###### 34 
 Portanto, não se preocupem com o amanhã, pois o amanhã trará as suas próprias preocupações. Basta a cada dia o seu próprio mal.
 
-***
 
-[[Mat 5|← Mateus 5]] | [[Mateus]] | [[Mat 7|Mateus 7 →]]

@@ -1,8 +1,6 @@
 # Salmos 12
 
-[[Slms 11|← Salmos 11]] | [[Salmos]] | [[Slms 13|Salmos 13 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Senhor, tu nos guardarás seguros, e dessa gente nos protegerás para sempre.
 ###### 8 
 Os ímpios andam altivos por toda parte, quando a corrupção é exaltada entre os homens.
 
-***
 
-[[Slms 11|← Salmos 11]] | [[Salmos]] | [[Slms 13|Salmos 13 →]]

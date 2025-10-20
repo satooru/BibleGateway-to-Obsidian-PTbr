@@ -1,8 +1,6 @@
 # Isaías 18
 
-[[Isa 17|← Isaías 17]] | [[Isaías]] | [[Isa 19|Isaías 19 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Serão todos entregues aos abutres das montanhas e aos animais selvagens; as ave
 ###### 7 
 Naquela ocasião dádivas serão trazidas ao Senhor dos Exércitos da parte de um povo alto e de pele macia, da parte de um povo temido pelos que estão perto e pelos que estão longe, nação agressiva e de fala estranha, cuja terra é dividida por rios. As dádivas serão trazidas ao monte Sião, ao local do nome do Senhor dos Exércitos.
 
-***
 
-[[Isa 17|← Isaías 17]] | [[Isaías]] | [[Isa 19|Isaías 19 →]]

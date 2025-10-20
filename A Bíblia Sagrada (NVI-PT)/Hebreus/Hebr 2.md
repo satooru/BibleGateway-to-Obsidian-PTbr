@@ -1,8 +1,6 @@
 # Hebreus 2
 
-[[Hebr 1|← Hebreus 1]] | [[Hebreus]] | [[Hebr 3|Hebreus 3 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Por essa razão era necessário que ele se tornasse semelhante a seus irmãos em
 ###### 18 
 Porque, tendo em vista o que ele mesmo sofreu quando tentado, ele é capaz de socorrer aqueles que também estão sendo tentados.
 
-***
 
-[[Hebr 1|← Hebreus 1]] | [[Hebreus]] | [[Hebr 3|Hebreus 3 →]]

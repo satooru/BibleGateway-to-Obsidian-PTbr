@@ -1,8 +1,6 @@
 # Jeremias 8
 
-[[Jer 7|← Jeremias 7]] | [[Jeremias]] | [[Jer 9|Jeremias 9 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Estou arrasado com a devastação sofrida pelo meu povo. Choro muito, e o pavor 
 ###### 22 
 Não há bálsamo em Gileade? Não há médico? Por que será, então, que não há sinal de cura para a ferida do meu povo?
 
-***
 
-[[Jer 7|← Jeremias 7]] | [[Jeremias]] | [[Jer 9|Jeremias 9 →]]

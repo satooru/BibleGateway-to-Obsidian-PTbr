@@ -1,8 +1,6 @@
 # Isaías 35
 
-[[Isa 34|← Isaías 34]] | [[Isaías]] | [[Isa 36|Isaías 36 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Ali não haverá leão algum, e nenhum animal feroz passará por ele; nenhum del
 ###### 10 
 e os que o Senhor resgatou voltarão. Entrarão em Sião com cantos de alegria; duradoura alegria coroará sua cabeça. Júbilo e alegria se apoderarão deles, e a tristeza e o suspiro fugirão.
 
-***
 
-[[Isa 34|← Isaías 34]] | [[Isaías]] | [[Isa 36|Isaías 36 →]]

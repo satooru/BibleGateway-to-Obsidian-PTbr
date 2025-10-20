@@ -1,8 +1,6 @@
 # Jeremias 42
 
-[[Jer 41|← Jeremias 41]] | [[Jeremias]] | [[Jer 43|Jeremias 43 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Eu lhes disse, hoje mesmo, o que o Senhor, o seu Deus, me mandou dizer a vocês,
 ###### 22 
 Agora, porém, estejam certos de que vocês morrerão pela guerra, pela fome e pela peste, no lugar em que vocês desejam residir".
 
-***
 
-[[Jer 41|← Jeremias 41]] | [[Jeremias]] | [[Jer 43|Jeremias 43 →]]

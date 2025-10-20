@@ -1,8 +1,6 @@
 # Salmos 81
 
-[[Slms 80|← Salmos 80]] | [[Salmos]] | [[Slms 82|Salmos 82 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Os que odeiam o Senhor se renderiam diante dele, e receberiam um castigo perpét
 ###### 16 
 Mas eu sustentaria Israel com o melhor trigo, e com o mel da rocha eu o satisfaria".
 
-***
 
-[[Slms 80|← Salmos 80]] | [[Salmos]] | [[Slms 82|Salmos 82 →]]

@@ -1,8 +1,6 @@
 # Lucas 6
 
-[[Luc 5|← Lucas 5]] | [[Lucas]] | [[Luc 7|Lucas 7 →]]
 
-***
 
 
 ###### 1 
@@ -152,6 +150,4 @@ Eu lhes mostrarei com quem se compara aquele que vem a mim, ouve as minhas palav
 ###### 49 
 Mas aquele que ouve as minhas palavras e não as pratica, é como um homem que construiu uma casa sobre o chão, sem alicerces. No momento em que a torrente deu contra aquela casa, ela caiu, e a sua destruição foi completa".
 
-***
 
-[[Luc 5|← Lucas 5]] | [[Lucas]] | [[Luc 7|Lucas 7 →]]

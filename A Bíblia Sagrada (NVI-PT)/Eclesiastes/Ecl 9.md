@@ -1,8 +1,6 @@
 # Eclesiastes 9
 
-[[Ecl 8|← Eclesiastes 8]] | [[Eclesiastes]] | [[Ecl 10|Eclesiastes 10 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ As palavras dos sábios devem ser ouvidas com mais atenção do que os gritos de
 ###### 18 
 A sabedoria é melhor do que as armas de guerra, mas um só pecador destrói muita coisa boa.
 
-***
 
-[[Ecl 8|← Eclesiastes 8]] | [[Eclesiastes]] | [[Ecl 10|Eclesiastes 10 →]]

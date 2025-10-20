@@ -1,8 +1,6 @@
 # Josué 19
 
-[[Josué 18|← Josué 18]] | [[Josué]] | [[Josué 20|Josué 20 →]]
 
-***
 
 
 ###### 1 
@@ -158,6 +156,4 @@ como o Senhor tinha ordenado. Deram-lhe a cidade que ele havia pedido, Timnate-S
 ###### 51 
 Foram esses os territórios que o sacerdote Eleazar, Josué, filho de Num, e os chefes dos clãs das tribos de Israel repartiram por sorteio em Siló, na presença do Senhor, à entrada da Tenda do Encontro. E assim terminaram de dividir a terra.
 
-***
 
-[[Josué 18|← Josué 18]] | [[Josué]] | [[Josué 20|Josué 20 →]]

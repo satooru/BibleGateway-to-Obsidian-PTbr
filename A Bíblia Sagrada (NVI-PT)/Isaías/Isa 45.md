@@ -1,8 +1,6 @@
 # Isaías 45
 
-[[Isa 44|← Isaías 44]] | [[Isaías]] | [[Isa 46|Isaías 46 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Dirão a meu respeito: 'Somente no Senhor estão a justiça e a força'". Todos 
 ###### 25 
 Mas no Senhor todos os descendentes de Israel serão considerados justos e exultarão.
 
-***
 
-[[Isa 44|← Isaías 44]] | [[Isaías]] | [[Isa 46|Isaías 46 →]]

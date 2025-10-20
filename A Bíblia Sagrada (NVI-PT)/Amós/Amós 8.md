@@ -1,8 +1,6 @@
 # Amós 8
 
-[[Amós 7|← Amós 7]] | [[Amós]] | [[Amós 9|Amós 9 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Os homens vaguearão de um mar a outro, do Norte ao Oriente, buscando a palavra 
 ###### 14 
 Aqueles que juram pela vergonha de Samaria, e os que dizem: 'Juro pelo nome do seu deus, ó Dã' ou 'Juro pelo nome do deus de Berseba', cairão, para nunca mais se levantar!"
 
-***
 
-[[Amós 7|← Amós 7]] | [[Amós]] | [[Amós 9|Amós 9 →]]

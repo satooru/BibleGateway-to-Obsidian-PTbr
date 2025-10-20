@@ -1,8 +1,6 @@
 # Malaquias 1
 
-[[Malaquias]] | [[Mal 2|Malaquias 2 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ E ainda dizem: 'Que canseira!' e riem dela com desprezo", diz o Senhor dos Exér
 ###### 14 
 "Maldito seja o enganador que, tendo no rebanho um macho sem defeito, promete oferecê-lo e depois sacrifica para mim um animal defeituoso", diz o Senhor dos Exércitos; "pois eu sou um grande rei, e o meu nome é temido entre as nações."
 
-***
 
-[[Malaquias]] | [[Mal 2|Malaquias 2 →]]

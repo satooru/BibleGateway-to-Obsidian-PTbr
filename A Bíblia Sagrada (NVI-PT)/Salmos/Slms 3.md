@@ -1,8 +1,6 @@
 # Salmos 3
 
-[[Slms 2|← Salmos 2]] | [[Salmos]] | [[Slms 4|Salmos 4 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Levanta-te, Senhor! Salva-me, Deus meu! Quebra o queixo de todos os meus inimigo
 ###### 8 
 Do Senhor vem o livramento. A tua bênção está sobre o teu povo.Pausa
 
-***
 
-[[Slms 2|← Salmos 2]] | [[Salmos]] | [[Slms 4|Salmos 4 →]]

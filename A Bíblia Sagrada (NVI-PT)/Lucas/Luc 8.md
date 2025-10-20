@@ -1,8 +1,6 @@
 # Lucas 8
 
-[[Luc 7|← Lucas 7]] | [[Lucas]] | [[Luc 9|Lucas 9 →]]
 
-***
 
 
 ###### 1 
@@ -173,6 +171,4 @@ O espírito dela voltou, e ela se levantou imediatamente. Então Jesus lhes orde
 ###### 56 
 Os pais dela ficaram maravilhados, mas ele lhes ordenou que não contassem a ninguém o que tinha acontecido.
 
-***
 
-[[Luc 7|← Lucas 7]] | [[Lucas]] | [[Luc 9|Lucas 9 →]]

@@ -1,8 +1,6 @@
 # 1 Samuel 7
 
-[[1 Sam 6|← 1 Samuel 6]] | [[1 Samuel]] | [[1 Sam 8|1 Samuel 8 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ A cada ano percorria Betel, Gilgal e Mispá, decidindo as questões de Israel em
 ###### 17 
 Mas sempre retornava a Ramá, onde ficava sua casa; ali ele liderava Israel como juiz e naquele lugar construiu um altar em honra ao Senhor.
 
-***
 
-[[1 Sam 6|← 1 Samuel 6]] | [[1 Samuel]] | [[1 Sam 8|1 Samuel 8 →]]

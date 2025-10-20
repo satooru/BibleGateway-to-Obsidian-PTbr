@@ -1,8 +1,6 @@
 # Marcos 13
 
-[[Mar 12|← Marcos 12]] | [[Marcos]] | [[Mar 14|Marcos 14 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Se ele vier de repente, que não os encontre dormindo!
 ###### 37 
 O que lhes digo, digo a todos: Vigiem!"
 
-***
 
-[[Mar 12|← Marcos 12]] | [[Marcos]] | [[Mar 14|Marcos 14 →]]

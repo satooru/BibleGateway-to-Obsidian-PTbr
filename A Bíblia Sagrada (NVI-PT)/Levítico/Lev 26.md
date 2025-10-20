@@ -1,8 +1,6 @@
 # Levítico 26
 
-[[Lev 25|← Levítico 25]] | [[Levítico]] | [[Lev 27|Levítico 27 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Mas por amor deles eu me lembrarei da aliança com os seus antepassados que tire
 ###### 46 
 São esses os decretos, as ordenanças e as leis que o Senhor estabeleceu no monte Sinai entre ele próprio e os israelitas, por intermédio de Moisés.
 
-***
 
-[[Lev 25|← Levítico 25]] | [[Levítico]] | [[Lev 27|Levítico 27 →]]

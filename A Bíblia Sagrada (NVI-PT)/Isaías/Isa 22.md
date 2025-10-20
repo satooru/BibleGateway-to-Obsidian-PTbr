@@ -1,8 +1,6 @@
 # Isaías 22
 
-[[Isa 21|← Isaías 21]] | [[Isaías]] | [[Isa 23|Isaías 23 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Toda a glória de sua família dependerá dele: sua prole e seus descendentes --
 ###### 25 
 "Naquele dia", anuncia o Senhor dos Exércitos, "a estaca fincada em terreno firme cederá; será arrebentada e desabará, e o peso sobre ela cairá". Pois o Senhor o declarou.
 
-***
 
-[[Isa 21|← Isaías 21]] | [[Isaías]] | [[Isa 23|Isaías 23 →]]

@@ -1,8 +1,6 @@
 # Josué 18
 
-[[Josué 17|← Josué 17]] | [[Josué]] | [[Josué 19|Josué 19 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Requém, Irpeel, Tarala,
 ###### 28 
 Zela, Elefe, Jebus, que é Jerusalém, Gibeá e Quiriate. Eram catorze cidades com os seus povoados. Essa foi a herança dos clãs de Benjamim.
 
-***
 
-[[Josué 17|← Josué 17]] | [[Josué]] | [[Josué 19|Josué 19 →]]

@@ -1,8 +1,6 @@
 # Ezequiel 6
 
-[[Ezeq 5|← Ezequiel 5]] | [[Ezequiel]] | [[Ezeq 7|Ezequiel 7 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ E saberão que eu sou o Senhor, quando o seu povo estiver estirado, morto entre 
 ###### 14 
 Estenderei o meu braço contra eles e tornarei a terra uma imensidão desolada, desde o deserto até Dibla -- onde quer que estiverem vivendo. Então saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 5|← Ezequiel 5]] | [[Ezequiel]] | [[Ezeq 7|Ezequiel 7 →]]

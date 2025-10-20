@@ -1,8 +1,6 @@
 # Lucas 1
 
-[[Lucas]] | [[Luc 2|Lucas 2 →]]
 
-***
 
 
 ###### 1 
@@ -245,6 +243,4 @@ para brilhar sobre aqueles que estão vivendo nas trevas e na sombra da morte, e
 ###### 80 
 E o menino crescia e se fortalecia em espírito; e viveu no deserto, até aparecer publicamente a Israel.
 
-***
 
-[[Lucas]] | [[Luc 2|Lucas 2 →]]

@@ -1,8 +1,6 @@
 # Deuteronômio 22
 
-[[Deut 21|← Deuteronômio 21]] | [[Deuteronômio]] | [[Deut 23|Deuteronômio 23 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ ele pagará ao pai da moça cinqüenta peças de prata e terá que casar-se com 
 ###### 30 
 "Nenhum homem poderá tomar por mulher a mulher do seu pai, pois isso desonraria a cama de seu pai.
 
-***
 
-[[Deut 21|← Deuteronômio 21]] | [[Deuteronômio]] | [[Deut 23|Deuteronômio 23 →]]

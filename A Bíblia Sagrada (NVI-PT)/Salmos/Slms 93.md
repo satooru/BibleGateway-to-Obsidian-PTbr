@@ -1,8 +1,6 @@
 # Salmos 93
 
-[[Slms 92|← Salmos 92]] | [[Salmos]] | [[Slms 94|Salmos 94 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ Mais poderoso do que o estrondo das águas impetuosas, mais poderoso do que as o
 ###### 5 
 Os teus mandamentos permanecem firmes e fiéis; a santidade, Senhor, é o ornamento perpétuo da tua casa.
 
-***
 
-[[Slms 92|← Salmos 92]] | [[Salmos]] | [[Slms 94|Salmos 94 →]]

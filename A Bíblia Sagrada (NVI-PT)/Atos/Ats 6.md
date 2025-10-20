@@ -1,8 +1,6 @@
 # Atos 6
 
-[[Ats 5|← Atos 5]] | [[Atos]] | [[Ats 7|Atos 7 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Pois o ouvimos dizer que esse Jesus, o Nazareno, destruirá este lugar e mudará
 ###### 15 
 Olhando para ele, todos os que estavam sentados no Sinédrio viram que o seu rosto parecia o rosto de um anjo.
 
-***
 
-[[Ats 5|← Atos 5]] | [[Atos]] | [[Ats 7|Atos 7 →]]

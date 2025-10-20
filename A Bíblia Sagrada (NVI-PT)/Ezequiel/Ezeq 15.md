@@ -1,8 +1,6 @@
 # Ezequiel 15
 
-[[Ezeq 14|← Ezequiel 14]] | [[Ezequiel]] | [[Ezeq 16|Ezequiel 16 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Voltarei contra eles o meu rosto. Do fogo saíram, mas o fogo os consumirá. E q
 ###### 8 
 Arrasarei a terra porque eles foram infiéis. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 14|← Ezequiel 14]] | [[Ezequiel]] | [[Ezeq 16|Ezequiel 16 →]]

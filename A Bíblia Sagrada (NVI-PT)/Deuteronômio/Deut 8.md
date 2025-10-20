@@ -1,8 +1,6 @@
 # Deuteronômio 8
 
-[[Deut 7|← Deuteronômio 7]] | [[Deuteronômio]] | [[Deut 9|Deuteronômio 9 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Mas, lembrem-se do Senhor, o seu Deus, pois é ele que lhes dá a capacidade de 
 ###### 20 
 Por não obedecerem ao Senhor, o seu Deus, vocês serão destruídos como o foram as outras nações que o Senhor destruiu perante vocês.
 
-***
 
-[[Deut 7|← Deuteronômio 7]] | [[Deuteronômio]] | [[Deut 9|Deuteronômio 9 →]]

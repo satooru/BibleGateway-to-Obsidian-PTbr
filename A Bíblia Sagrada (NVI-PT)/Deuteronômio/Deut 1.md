@@ -1,8 +1,6 @@
 # Deuteronômio 1
 
-[[Deuteronômio]] | [[Deut 2|Deuteronômio 2 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Vocês voltaram e choraram perante o Senhor, mas ele não ouviu o seu clamor nem
 ###### 46 
 Então vocês ficaram em Cades, onde permaneceram muito tempo.
 
-***
 
-[[Deuteronômio]] | [[Deut 2|Deuteronômio 2 →]]

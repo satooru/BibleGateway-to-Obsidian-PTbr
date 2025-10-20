@@ -1,8 +1,6 @@
 # Tiago 5
 
-[[Tia 4|← Tiago 4]] | [[Tiago]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Meus irmãos, se algum de vocês se desviar da verdade e alguém o trouxer de vo
 ###### 20 
 lembrem-se disso: Quem converte um pecador do erro do seu caminho, salvará a vida dessa pessoa e fará que muitíssimos pecados sejam perdoados.
 
-***
 
-[[Tia 4|← Tiago 4]] | [[Tiago]]

@@ -1,8 +1,6 @@
 # Atos 17
 
-[[Ats 16|← Atos 16]] | [[Atos]] | [[Ats 18|Atos 18 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Com isso, Paulo retirou-se do meio deles.
 ###### 34 
 Alguns homens juntaram-se a ele e creram. Entre eles estava Dionísio, membro do Areópago, e também uma mulher chamada Dâmaris, e outros com eles.
 
-***
 
-[[Ats 16|← Atos 16]] | [[Atos]] | [[Ats 18|Atos 18 →]]

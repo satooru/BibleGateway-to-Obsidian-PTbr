@@ -1,8 +1,6 @@
 # Romanos 12
 
-[[Rom 11|← Romanos 11]] | [[Romanos]] | [[Rom 13|Romanos 13 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Ao contrário: "Se o seu inimigo tiver fome, dê-lhe de comer; se tiver sede, d�
 ###### 21 
 Não se deixem vencer pelo mal, mas vençam o mal com o bem.
 
-***
 
-[[Rom 11|← Romanos 11]] | [[Romanos]] | [[Rom 13|Romanos 13 →]]

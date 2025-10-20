@@ -1,8 +1,6 @@
 # João 6
 
-[[Jo 5|← João 5]] | [[João]] | [[Jo 7|João 7 →]]
 
-***
 
 
 ###### 1 
@@ -218,6 +216,4 @@ Então Jesus respondeu: "Não fui eu que os escolhi, os Doze? Todavia, um de voc
 ###### 71 
 (Ele se referia a Judas, filho de Simão Iscariotes, que, embora fosse um dos Doze, mais tarde haveria de traí-lo.)
 
-***
 
-[[Jo 5|← João 5]] | [[João]] | [[Jo 7|João 7 →]]

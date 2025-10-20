@@ -1,8 +1,6 @@
 # Josué 16
 
-[[Josué 15|← Josué 15]] | [[Josué]] | [[Josué 17|Josué 17 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ que incluía todas as cidades com os seus povoados, separadas para os efraimitas
 ###### 10 
 Os cananeus de Gezer não foram expulsos, e até hoje vivem no meio do povo de Efraim, mas são sujeitos a trabalhos forçados.
 
-***
 
-[[Josué 15|← Josué 15]] | [[Josué]] | [[Josué 17|Josué 17 →]]

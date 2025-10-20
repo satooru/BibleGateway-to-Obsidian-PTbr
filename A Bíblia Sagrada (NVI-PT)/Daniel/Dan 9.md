@@ -1,8 +1,6 @@
 # Daniel 9
 
-[[Dan 8|← Daniel 8]] | [[Daniel]] | [[Dan 10|Daniel 10 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Depois das sessenta e duas semanas, o Ungido será morto, e já não haverá lug
 ###### 27 
 Com muitos ele fará uma aliança que durará uma semana. No meio da semana ele dará fim ao sacrifício e à oferta. E numa ala do templo será colocado o sacrilégio terrível, até que chegue sobre ele o fim que lhe está decretado".
 
-***
 
-[[Dan 8|← Daniel 8]] | [[Daniel]] | [[Dan 10|Daniel 10 →]]

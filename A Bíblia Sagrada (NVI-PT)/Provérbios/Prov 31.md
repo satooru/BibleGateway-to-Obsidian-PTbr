@@ -1,8 +1,6 @@
 # Provérbios 31
 
-[[Prov 30|← Provérbios 30]] | [[Provérbios]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ A beleza é enganosa, e a formosura é passageira; mas a mulher que teme o Senho
 ###### 31 
 Que ela receba a recompensa merecida, e as suas obras sejam elogiadas à porta da cidade.
 
-***
 
-[[Prov 30|← Provérbios 30]] | [[Provérbios]]

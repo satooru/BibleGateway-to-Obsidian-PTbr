@@ -1,8 +1,6 @@
 # 2 Tessalonicenses 3
 
-[[2 Tess 2|← 2 Tessalonicenses 2]] | [[2 Tessalonicenses]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Eu, Paulo, escrevo esta saudação de próprio punho, a qual é um sinal em toda
 ###### 18 
 A graça de nosso Senhor Jesus Cristo seja com todos vocês.
 
-***
 
-[[2 Tess 2|← 2 Tessalonicenses 2]] | [[2 Tessalonicenses]]

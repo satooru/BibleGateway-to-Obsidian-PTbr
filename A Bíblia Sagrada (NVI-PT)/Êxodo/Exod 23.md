@@ -1,8 +1,6 @@
 # Êxodo 23
 
-[[Exod 22|← Êxodo 22]] | [[Êxodo]] | [[Exod 24|Êxodo 24 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Não façam aliança com eles nem com os seus deuses.
 ###### 33 
 Não deixem que esses povos morem na terra de vocês, senão eles os levarão a pecar contra mim, porque prestar culto aos deuses deles será uma armadilha para vocês".
 
-***
 
-[[Exod 22|← Êxodo 22]] | [[Êxodo]] | [[Exod 24|Êxodo 24 →]]

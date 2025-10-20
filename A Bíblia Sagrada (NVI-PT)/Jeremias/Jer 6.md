@@ -1,8 +1,6 @@
 # Jeremias 6
 
-[[Jer 5|← Jeremias 5]] | [[Jeremias]] | [[Jer 7|Jeremias 7 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ O fole sopra com força para separar o chumbo com o fogo, mas o refino prossegue
 ###### 30 
 São chamados prata rejeitada, porque o Senhor os rejeitou."
 
-***
 
-[[Jer 5|← Jeremias 5]] | [[Jeremias]] | [[Jer 7|Jeremias 7 →]]

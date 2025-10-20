@@ -1,8 +1,6 @@
 # 1 Reis 7
 
-[[1 Reis 6|← 1 Reis 6]] | [[1 Reis]] | [[1 Reis 8|1 Reis 8 →]]
 
-***
 
 
 ###### 1 
@@ -158,6 +156,4 @@ as bacias, os cortadores de pavio, as bacias para aspersão, as tigelas e os inc
 ###### 51 
 Terminada toda a obra que Salomão realizou para o templo do Senhor, ele trouxe tudo o que seu pai havia consagrado e colocou junto com os tesouros do templo do Senhor: a prata, o ouro e os utensílios.
 
-***
 
-[[1 Reis 6|← 1 Reis 6]] | [[1 Reis]] | [[1 Reis 8|1 Reis 8 →]]

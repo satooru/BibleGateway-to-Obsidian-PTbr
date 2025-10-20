@@ -1,8 +1,6 @@
 # Gálatas 2
 
-[[Gal 1|← Gálatas 1]] | [[Gálatas]] | [[Gal 3|Gálatas 3 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Fui crucificado com Cristo. Assim, já não sou eu quem vive, mas Cristo vive em
 ###### 21 
 Não anulo a graça de Deus; pois, se a justiça vem pela Lei, Cristo morreu inutilmente!"
 
-***
 
-[[Gal 1|← Gálatas 1]] | [[Gálatas]] | [[Gal 3|Gálatas 3 →]]

@@ -1,8 +1,6 @@
 # Romanos 15
 
-[[Rom 14|← Romanos 14]] | [[Romanos]] | [[Rom 16|Romanos 16 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ de forma que, pela vontade de Deus, eu os visite com alegria e juntamente com vo
 ###### 33 
 O Deus da paz seja com todos vocês. Amém.
 
-***
 
-[[Rom 14|← Romanos 14]] | [[Romanos]] | [[Rom 16|Romanos 16 →]]

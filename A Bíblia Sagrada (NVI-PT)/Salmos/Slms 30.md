@@ -1,8 +1,6 @@
 # Salmos 30
 
-[[Slms 29|← Salmos 29]] | [[Salmos]] | [[Slms 31|Salmos 31 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Mudaste o meu pranto em dança, a minha veste de lamento em veste de alegria,
 ###### 12 
 para que o meu coração cante louvores a ti e não se cale. Senhor, meu Deus, eu te darei graças para sempre.
 
-***
 
-[[Slms 29|← Salmos 29]] | [[Salmos]] | [[Slms 31|Salmos 31 →]]

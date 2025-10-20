@@ -1,8 +1,6 @@
 # Marcos 6
 
-[[Mar 5|← Marcos 5]] | [[Marcos]] | [[Mar 7|Marcos 7 →]]
 
-***
 
 
 ###### 1 
@@ -173,6 +171,4 @@ Eles percorriam toda aquela região e levavam os doentes em macas, para onde ouv
 ###### 56 
 E aonde quer que ele fosse, povoados, cidades ou campos, levavam os doentes para as praças. Suplicavam-lhe que pudessem pelo menos tocar na borda do seu manto; e todos os que nele tocavam eram curados.
 
-***
 
-[[Mar 5|← Marcos 5]] | [[Marcos]] | [[Mar 7|Marcos 7 →]]

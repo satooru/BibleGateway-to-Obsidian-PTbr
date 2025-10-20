@@ -1,8 +1,6 @@
 # Êxodo 39
 
-[[Exod 38|← Êxodo 38]] | [[Êxodo]] | [[Exod 40|Êxodo 40 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Os israelitas fizeram todo o trabalho conforme o Senhor tinha ordenado a Moisés
 ###### 43 
 Moisés inspecionou a obra e viu que tinham feito tudo como o Senhor tinha ordenado. Então Moisés os abençoou.
 
-***
 
-[[Exod 38|← Êxodo 38]] | [[Êxodo]] | [[Exod 40|Êxodo 40 →]]

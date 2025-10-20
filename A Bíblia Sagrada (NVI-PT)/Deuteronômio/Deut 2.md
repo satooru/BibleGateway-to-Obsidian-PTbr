@@ -1,8 +1,6 @@
 # Deuteronômio 2
 
-[[Deut 1|← Deuteronômio 1]] | [[Deuteronômio]] | [[Deut 3|Deuteronômio 3 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Desde Aroer, junto ao ribeiro do Arnom, e a cidade que fica no mesmo vale, até 
 ###### 37 
 Somente da terra dos amonitas vocês não se aproximaram, ou seja, toda a extensão do vale do rio Jaboque, e as cidades da região montanhosa, conforme o Senhor, o nosso Deus, tinha ordenado.
 
-***
 
-[[Deut 1|← Deuteronômio 1]] | [[Deuteronômio]] | [[Deut 3|Deuteronômio 3 →]]

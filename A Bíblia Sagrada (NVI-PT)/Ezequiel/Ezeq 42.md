@@ -1,8 +1,6 @@
 # Ezequiel 42
 
-[[Ezeq 41|← Ezequiel 41]] | [[Ezequiel]] | [[Ezeq 43|Ezequiel 43 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Depois ele foi para o lado oeste e o mediu; tinha duzentos e cinqüenta metros, 
 ###### 20 
 Assim ele mediu a área nos quatro lados. Em torno dela havia um muro de duzentos e cinqüenta metros de comprimento e duzentos e cinqüenta metros de largura, para separar o santo do comum.
 
-***
 
-[[Ezeq 41|← Ezequiel 41]] | [[Ezequiel]] | [[Ezeq 43|Ezequiel 43 →]]

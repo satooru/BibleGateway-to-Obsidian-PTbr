@@ -1,8 +1,6 @@
 # Jeremias 25
 
-[[Jer 24|← Jeremias 24]] | [[Jeremias]] | [[Jer 26|Jeremias 26 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Os pastos tranqüilos estão devastados por causa do fogo da ira do Senhor.
 ###### 38 
 Como um leão, ele saiu de sua toca; a terra deles ficou devastada, por causa da espada do opressor e do fogo de sua ira.
 
-***
 
-[[Jer 24|← Jeremias 24]] | [[Jeremias]] | [[Jer 26|Jeremias 26 →]]

@@ -1,8 +1,6 @@
 # Jeremias 2
 
-[[Jer 1|← Jeremias 1]] | [[Jeremias]] | [[Jer 3|Jeremias 3 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Por que você não leva a sério a sua mudança de rumo? Você ficará decepcion
 ###### 37 
 Você também deixará aquele lugar com as mãos na cabeça, pois o Senhor rejeitou aqueles em quem você confia; você não receberá a ajuda deles.
 
-***
 
-[[Jer 1|← Jeremias 1]] | [[Jeremias]] | [[Jer 3|Jeremias 3 →]]

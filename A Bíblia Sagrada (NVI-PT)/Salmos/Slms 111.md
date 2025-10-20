@@ -1,8 +1,6 @@
 # Salmos 111
 
-[[Slms 110|← Salmos 110]] | [[Salmos]] | [[Slms 112|Salmos 112 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Ele trouxe redenção ao seu povo e firmou a sua aliança para sempre. Santo e t
 ###### 10 
 O temor do Senhor é o princípio da sabedoria; todos os que cumprem os seus preceitos revelam bom senso. Ele será louvado para sempre!
 
-***
 
-[[Slms 110|← Salmos 110]] | [[Salmos]] | [[Slms 112|Salmos 112 →]]

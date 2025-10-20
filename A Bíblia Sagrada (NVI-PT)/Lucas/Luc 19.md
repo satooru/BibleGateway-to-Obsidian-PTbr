@@ -1,8 +1,6 @@
 # Lucas 19
 
-[[Luc 18|← Lucas 18]] | [[Lucas]] | [[Luc 20|Lucas 20 →]]
 
-***
 
 
 ###### 1 
@@ -149,6 +147,4 @@ Todos os dias ele ensinava no templo. Mas os chefes dos sacerdotes, os mestres d
 ###### 48 
 Todavia, não conseguiam encontrar uma forma de fazê-lo, porque todo o povo estava fascinado pelas suas palavras.
 
-***
 
-[[Luc 18|← Lucas 18]] | [[Lucas]] | [[Luc 20|Lucas 20 →]]

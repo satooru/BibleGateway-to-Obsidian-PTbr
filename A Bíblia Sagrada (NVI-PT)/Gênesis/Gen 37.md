@@ -1,8 +1,6 @@
 # Gênesis 37
 
-[[Gen 36|← Gênesis 36]] | [[Gênesis]] | [[Gen 38|Gênesis 38 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Todos os seus filhos e filhas vieram consolá-lo, mas ele recusou ser consolado,
 ###### 36 
 Nesse meio tempo, no Egito, os midianitas venderam José a Potifar, oficial do faraó e capitão da guarda.
 
-***
 
-[[Gen 36|← Gênesis 36]] | [[Gênesis]] | [[Gen 38|Gênesis 38 →]]

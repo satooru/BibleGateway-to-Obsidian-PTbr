@@ -1,8 +1,6 @@
 # Provérbios 3
 
-[[Prov 2|← Provérbios 2]] | [[Provérbios]] | [[Prov 4|Provérbios 4 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Ele zomba dos zombadores, mas concede graça aos humildes.
 ###### 35 
 A honra é herança dos sábios, mas o Senhor expõe os tolos ao ridículo.
 
-***
 
-[[Prov 2|← Provérbios 2]] | [[Provérbios]] | [[Prov 4|Provérbios 4 →]]

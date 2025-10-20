@@ -1,8 +1,6 @@
 # Naum 1
 
-[[Naum]] | [[Naum 2|Naum 2 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ O Senhor decreta o seguinte a seu respeito, ó rei de Nínive: "Você não terá
 ###### 15 
 Vejam sobre os montes os pés do que anuncia boas notícias e proclama a paz! Celebre as suas festas, ó Judá, e cumpra os seus votos. Nunca mais o perverso a invadirá; ele será completamente destruído.
 
-***
 
-[[Naum]] | [[Naum 2|Naum 2 →]]

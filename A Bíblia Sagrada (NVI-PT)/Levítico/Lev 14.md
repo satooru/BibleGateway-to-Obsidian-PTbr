@@ -1,8 +1,6 @@
 # Levítico 14
 
-[[Lev 13|← Levítico 13]] | [[Levítico]] | [[Lev 15|Levítico 15 →]]
 
-***
 
 
 ###### 1 
@@ -176,6 +174,4 @@ e de inchaço, erupção ou mancha brilhante,
 ###### 57 
 para se determinar quando uma coisa é pura ou impura. Essa é a regulamentação acerca de qualquer tipo de lepra e de mofo.
 
-***
 
-[[Lev 13|← Levítico 13]] | [[Levítico]] | [[Lev 15|Levítico 15 →]]

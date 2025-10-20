@@ -1,8 +1,6 @@
 # Salmos 140
 
-[[Slms 139|← Salmos 139]] | [[Salmos]] | [[Slms 141|Salmos 141 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Sei que o Senhor defenderá a causa do necessitado e fará justiça aos pobres.
 ###### 13 
 Com certeza os justos darão graças ao teu nome, e os homens íntegros viverão na tua presença.
 
-***
 
-[[Slms 139|← Salmos 139]] | [[Salmos]] | [[Slms 141|Salmos 141 →]]

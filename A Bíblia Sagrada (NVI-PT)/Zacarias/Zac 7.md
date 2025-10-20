@@ -1,8 +1,6 @@
 # Zacarias 7
 
-[[Zac 6|← Zacarias 6]] | [[Zacarias]] | [[Zac 8|Zacarias 8 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Endureceram o coração e não ouviram a Lei e as palavras que o Senhor dos Exé
 ###### 14 
 "Eu os espalhei com um vendaval entre nações que eles nem conhecem. A terra que deixaram para trás ficou tão destruída que ninguém podia atravessá-la. Foi assim que transformaram a terra aprazível em ruínas."
 
-***
 
-[[Zac 6|← Zacarias 6]] | [[Zacarias]] | [[Zac 8|Zacarias 8 →]]

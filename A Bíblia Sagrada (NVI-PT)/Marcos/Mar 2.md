@@ -1,8 +1,6 @@
 # Marcos 2
 
-[[Mar 1|← Marcos 1]] | [[Marcos]] | [[Mar 3|Marcos 3 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ E então lhes disse: "O sábado foi feito por causa do homem, e não o homem por
 ###### 28 
 Assim, pois, o Filho do homem é Senhor até mesmo do sábado".
 
-***
 
-[[Mar 1|← Marcos 1]] | [[Marcos]] | [[Mar 3|Marcos 3 →]]

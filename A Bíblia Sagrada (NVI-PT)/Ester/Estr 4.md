@@ -1,8 +1,6 @@
 # Ester 4
 
-[[Estr 3|← Ester 3]] | [[Ester]] | [[Estr 5|Ester 5 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Então Ester mandou esta resposta a Mardoqueu:
 ###### 17 
 Mardoqueu retirou-se e cumpriu todas as instruções de Ester.
 
-***
 
-[[Estr 3|← Ester 3]] | [[Ester]] | [[Estr 5|Ester 5 →]]

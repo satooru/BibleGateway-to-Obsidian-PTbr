@@ -1,8 +1,6 @@
 # Jeremias 50
 
-[[Jer 49|← Jeremias 49]] | [[Jeremias]] | [[Jer 51|Jeremias 51 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Por isso ouçam o que o Senhor planejou contra a Babilônia, o que ele preparou 
 ###### 46 
 Ao som da tomada da Babilônia a terra tremerá; o grito deles ressoará entre as nações.
 
-***
 
-[[Jer 49|← Jeremias 49]] | [[Jeremias]] | [[Jer 51|Jeremias 51 →]]

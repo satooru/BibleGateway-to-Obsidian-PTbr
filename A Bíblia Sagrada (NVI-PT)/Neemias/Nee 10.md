@@ -1,8 +1,6 @@
 # Neemias 10
 
-[[Nee 9|← Neemias 9]] | [[Neemias]] | [[Nee 11|Neemias 11 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Um sacerdote descendente de Arão acompanhará os levitas quando receberem os d�
 ###### 39 
 O povo de Israel, inclusive os levitas, deverão trazer ofertas de cereal, de vinho novo e de azeite aos depósitos onde se guardam os utensílios para o santuário. É onde os sacerdotes ministram e onde os porteiros e os cantores ficam. "Não negligenciaremos o templo de nosso Deus."
 
-***
 
-[[Nee 9|← Neemias 9]] | [[Neemias]] | [[Nee 11|Neemias 11 →]]

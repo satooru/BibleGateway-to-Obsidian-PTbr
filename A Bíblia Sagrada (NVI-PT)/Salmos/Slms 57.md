@@ -1,8 +1,6 @@
 # Salmos 57
 
-[[Slms 56|← Salmos 56]] | [[Salmos]] | [[Slms 58|Salmos 58 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Pois o teu amor é tão grande que alcança os céus; a tua fidelidade vai até 
 ###### 11 
 Sê exaltado, ó Deus, acima dos céus! Sobre toda a terra esteja a tua glória!
 
-***
 
-[[Slms 56|← Salmos 56]] | [[Salmos]] | [[Slms 58|Salmos 58 →]]

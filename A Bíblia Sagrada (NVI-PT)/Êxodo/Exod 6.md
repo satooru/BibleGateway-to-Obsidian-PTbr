@@ -1,8 +1,6 @@
 # Êxodo 6
 
-[[Exod 5|← Êxodo 5]] | [[Êxodo]] | [[Exod 7|Êxodo 7 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ disse-lhe: "Eu sou o Senhor. Diga ao faraó, rei do Egito, tudo o que eu lhe dis
 ###### 30 
 Moisés, porém, perguntou ao Senhor: "Como o faraó me dará ouvidos, se não tenho facilidade para falar?"
 
-***
 
-[[Exod 5|← Êxodo 5]] | [[Êxodo]] | [[Exod 7|Êxodo 7 →]]

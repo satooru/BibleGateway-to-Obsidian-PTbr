@@ -1,8 +1,6 @@
 # Zacarias 11
 
-[[Zac 10|← Zacarias 10]] | [[Zacarias]] | [[Zac 12|Zacarias 12 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Porque levantarei nesta terra um pastor que não se preocupará com as ovelhas p
 ###### 17 
 "Ai do pastor imprestável, que abandona o rebanho! Que a espada fira o seu braço e fure o seu olho direito! Que o seu braço seque completamente, e fique totalmente cego o seu olho direito!"
 
-***
 
-[[Zac 10|← Zacarias 10]] | [[Zacarias]] | [[Zac 12|Zacarias 12 →]]

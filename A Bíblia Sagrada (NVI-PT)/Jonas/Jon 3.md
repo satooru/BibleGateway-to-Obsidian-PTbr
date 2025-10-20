@@ -1,8 +1,6 @@
 # Jonas 3
 
-[[Jon 2|← Jonas 2]] | [[Jonas]] | [[Jon 4|Jonas 4 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Talvez Deus se arrependa e abandone a sua ira, e não sejamos destruídos".
 ###### 10 
 Tendo em vista o que eles fizeram e como abandonaram os seus maus caminhos, Deus se arrependeu e não os destruiu como tinha ameaçado.
 
-***
 
-[[Jon 2|← Jonas 2]] | [[Jonas]] | [[Jon 4|Jonas 4 →]]

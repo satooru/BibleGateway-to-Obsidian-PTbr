@@ -1,8 +1,6 @@
 # Tito 1
 
-[[Tito]] | [[Tito 2|Tito 2 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Para os puros, todas as coisas são puras; mas para os impuros e descrentes, nad
 ###### 16 
 Eles afirmam que conhecem a Deus, mas por seus atos o negam; são detestáveis, desobedientes e desqualificados para qualquer boa obra.
 
-***
 
-[[Tito]] | [[Tito 2|Tito 2 →]]

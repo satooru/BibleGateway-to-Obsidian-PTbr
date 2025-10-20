@@ -1,8 +1,6 @@
 # Êxodo 32
 
-[[Exod 31|← Êxodo 31]] | [[Êxodo]] | [[Exod 33|Êxodo 33 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Agora vá, guie o povo ao lugar de que lhe falei, e meu anjo irá à sua frente.
 ###### 35 
 E o Senhor feriu o povo com uma praga porque quiseram que Arão fizesse o bezerro.
 
-***
 
-[[Exod 31|← Êxodo 31]] | [[Êxodo]] | [[Exod 33|Êxodo 33 →]]

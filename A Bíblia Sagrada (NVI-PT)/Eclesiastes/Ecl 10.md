@@ -1,8 +1,6 @@
 # Eclesiastes 10
 
-[[Ecl 9|← Eclesiastes 9]] | [[Eclesiastes]] | [[Ecl 11|Eclesiastes 11 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ O banquete é feito para divertir, e o vinho torna a vida alegre, mas isso tudo 
 ###### 20 
 Nem em pensamento insulte o rei! Nem mesmo em seu quarto amaldiçoe o rico! Porque uma ave do céu poderá levar as suas palavras, e seres alados poderão divulgar o que você disser.
 
-***
 
-[[Ecl 9|← Eclesiastes 9]] | [[Eclesiastes]] | [[Ecl 11|Eclesiastes 11 →]]

@@ -1,8 +1,6 @@
 # Atos 11
 
-[[Ats 10|← Atos 10]] | [[Atos]] | [[Ats 12|Atos 12 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Os discípulos, cada um segundo as suas possibilidades, decidiram providenciar a
 ###### 30 
 E o fizeram, enviando suas ofertas aos presbíteros pelas mãos de Barnabé e Saulo.
 
-***
 
-[[Ats 10|← Atos 10]] | [[Atos]] | [[Ats 12|Atos 12 →]]

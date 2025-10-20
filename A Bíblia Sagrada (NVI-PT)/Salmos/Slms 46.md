@@ -1,8 +1,6 @@
 # Salmos 46
 
-[[Slms 45|← Salmos 45]] | [[Salmos]] | [[Slms 47|Salmos 47 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Ele dá fim às guerras até os confins da terra; quebra o arco e despedaça a l
 ###### 11 
 O Senhor dos Exércitos está conosco; o Deus de Jacó é a nossa torre segura.Pausa
 
-***
 
-[[Slms 45|← Salmos 45]] | [[Salmos]] | [[Slms 47|Salmos 47 →]]

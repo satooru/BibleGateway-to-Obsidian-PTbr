@@ -1,8 +1,6 @@
 # Salmos 148
 
-[[Slms 147|← Salmos 147]] | [[Salmos]] | [[Slms 149|Salmos 149 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Louvem todos o nome do Senhor, pois somente o seu nome é exaltado; a sua majest
 ###### 14 
 Ele concedeu poder ao seu povo, e recebeu louvor de todos os seus fiéis, dos israelitas, povo a quem ele tanto ama. Aleluia!
 
-***
 
-[[Slms 147|← Salmos 147]] | [[Salmos]] | [[Slms 149|Salmos 149 →]]

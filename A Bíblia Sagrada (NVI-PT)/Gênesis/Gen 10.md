@@ -1,8 +1,6 @@
 # Gênesis 10
 
-[[Gen 9|← Gênesis 9]] | [[Gênesis]] | [[Gen 11|Gênesis 11 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ São esses os descendentes de Sem, conforme seus clãs e línguas, em seus terri
 ###### 32 
 São esses os clãs dos filhos de Noé, distribuídos em suas nações, conforme a história da sua descendência. A partir deles, os povos se dispersaram pela terra, depois do Dilúvio.
 
-***
 
-[[Gen 9|← Gênesis 9]] | [[Gênesis]] | [[Gen 11|Gênesis 11 →]]

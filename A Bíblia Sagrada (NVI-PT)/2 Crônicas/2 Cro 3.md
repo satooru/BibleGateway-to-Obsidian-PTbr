@@ -1,8 +1,6 @@
 # 2 Crônicas 3
 
-[[2 Cro 2|← 2 Crônicas 2]] | [[2 Crônicas]] | [[2 Cro 4|2 Crônicas 4 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Fez correntes entrelaçadas e colocou-as no alto das colunas. Fez também cem ro
 ###### 17 
 Depois levantou as colunas na frente do templo, uma ao sul, outra ao norte; à que ficava ao sul deu o nome de Jaquim, e à que ficava ao norte, Boaz.
 
-***
 
-[[2 Cro 2|← 2 Crônicas 2]] | [[2 Crônicas]] | [[2 Cro 4|2 Crônicas 4 →]]

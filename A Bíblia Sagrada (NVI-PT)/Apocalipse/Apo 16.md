@@ -1,8 +1,6 @@
 # Apocalipse 16
 
-[[Apo 15|← Apocalipse 15]] | [[Apocalipse]] | [[Apo 17|Apocalipse 17 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Todas as ilhas fugiram, e as montanhas desapareceram.
 ###### 21 
 Caíram sobre os homens, vindas do céu, enormes pedras de granizo, de cerca de trinta e cinco quilos cada; eles blasfemaram contra Deus por causa do granizo, pois a praga fora terrível.
 
-***
 
-[[Apo 15|← Apocalipse 15]] | [[Apocalipse]] | [[Apo 17|Apocalipse 17 →]]

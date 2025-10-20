@@ -1,8 +1,6 @@
 # Josué 10
 
-[[Josué 9|← Josué 9]] | [[Josué]] | [[Josué 11|Josué 11 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Também subjugou todos esses reis e conquistou suas terras numa única campanha,
 ###### 43 
 Então Josué retornou com todo o Israel ao acampamento em Gilgal.
 
-***
 
-[[Josué 9|← Josué 9]] | [[Josué]] | [[Josué 11|Josué 11 →]]

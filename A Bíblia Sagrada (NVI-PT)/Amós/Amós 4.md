@@ -1,8 +1,6 @@
 # Amós 4
 
-[[Amós 3|← Amós 3]] | [[Amós]] | [[Amós 5|Amós 5 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Gente de duas ou três cidades ia cambaleando de uma cidade a outra em busca de 
 ###### 13 
 Aquele que forma os montes, cria o vento e revela os seus pensamentos ao homem, aquele que transforma a alvorada em trevas, e pisa as montanhas da terra; Senhor, Deus dos Exércitos, é o seu nome.
 
-***
 
-[[Amós 3|← Amós 3]] | [[Amós]] | [[Amós 5|Amós 5 →]]

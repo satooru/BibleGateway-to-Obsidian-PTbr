@@ -1,8 +1,6 @@
 # Naum 2
 
-[[Naum 1|← Naum 1]] | [[Naum]] | [[Naum 3|Naum 3 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Onde está o leão que caçava o bastante para os seus filhotes, estrangulava an
 ###### 13 
 "Estou contra você", declara o Senhor dos Exércitos; "queimarei no fogo os seus carros de guerra, e a espada matará os seus leões. Eliminarei da terra a sua caça, e a voz dos seus mensageiros jamais será ouvida."
 
-***
 
-[[Naum 1|← Naum 1]] | [[Naum]] | [[Naum 3|Naum 3 →]]

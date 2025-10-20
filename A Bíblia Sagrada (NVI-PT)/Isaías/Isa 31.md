@@ -1,8 +1,6 @@
 # Isaías 31
 
-[[Isa 30|← Isaías 30]] | [[Isaías]] | [[Isa 32|Isaías 32 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Pois naquele dia cada um de vocês rejeitará os ídolos de prata e de ouro que 
 ###### 9 
 Sua fortaleza cairá por causa do pavor; ao verem a bandeira da batalha, seus líderes entrarão em pânico", anuncia o Senhor, cujo fogo está em Sião, cuja fornalha está em Jerusalém.
 
-***
 
-[[Isa 30|← Isaías 30]] | [[Isaías]] | [[Isa 32|Isaías 32 →]]

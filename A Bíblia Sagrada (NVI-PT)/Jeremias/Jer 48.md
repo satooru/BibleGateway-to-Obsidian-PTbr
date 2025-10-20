@@ -1,8 +1,6 @@
 # Jeremias 48
 
-[[Jer 47|← Jeremias 47]] | [[Jeremias]] | [[Jer 49|Jeremias 49 →]]
 
-***
 
 
 ###### 1 
@@ -146,6 +144,4 @@ Ai de você, ó Moabe! O povo de Camos está destruído; seus filhos são levado
 ###### 47 
 "Contudo, restaurarei a sorte de Moabe em dias vindouros", declara o Senhor. Aqui termina a sentença sobre Moabe.
 
-***
 
-[[Jer 47|← Jeremias 47]] | [[Jeremias]] | [[Jer 49|Jeremias 49 →]]

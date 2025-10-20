@@ -1,8 +1,6 @@
 # Êxodo 38
 
-[[Exod 37|← Êxodo 37]] | [[Êxodo]] | [[Exod 39|Êxodo 39 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Ele o utilizou para fazer as bases da entrada da Tenda do Encontro, o altar de b
 ###### 31 
 as bases do pátio ao redor e da sua entrada, e todas as estacas do tabernáculo e do pátio em derredor.
 
-***
 
-[[Exod 37|← Êxodo 37]] | [[Êxodo]] | [[Exod 39|Êxodo 39 →]]

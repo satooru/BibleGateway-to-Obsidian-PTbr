@@ -1,8 +1,6 @@
 # Isaías 65
 
-[[Isa 64|← Isaías 64]] | [[Isaías]] | [[Isa 66|Isaías 66 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Antes de clamarem, eu responderei; ainda não estarão falando, e eu os ouvirei.
 ###### 25 
 O lobo e o cordeiro comerão juntos, e o leão comerá feno, como o boi, mas o pó será a comida da serpente. Ninguém fará nem mal nem destruição em todo o meu santo monte", diz o Senhor.
 
-***
 
-[[Isa 64|← Isaías 64]] | [[Isaías]] | [[Isa 66|Isaías 66 →]]

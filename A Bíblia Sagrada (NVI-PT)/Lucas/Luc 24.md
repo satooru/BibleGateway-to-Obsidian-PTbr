@@ -1,8 +1,6 @@
 # Lucas 24
 
-[[Luc 23|← Lucas 23]] | [[Lucas]]
 
-***
 
 
 ###### 1 
@@ -164,6 +162,4 @@ Então eles o adoraram e voltaram para Jerusalém com grande alegria.
 ###### 53 
 E permaneciam constantemente no templo, louvando a Deus.
 
-***
 
-[[Luc 23|← Lucas 23]] | [[Lucas]]

@@ -1,8 +1,6 @@
 # Lucas 7
 
-[[Luc 6|← Lucas 6]] | [[Lucas]] | [[Luc 8|Lucas 8 →]]
 
-***
 
 
 ###### 1 
@@ -155,6 +153,4 @@ Os outros convidados começaram a perguntar: "Quem é este que até perdoa pecad
 ###### 50 
 Jesus disse à mulher: "Sua fé a salvou; vá em paz".
 
-***
 
-[[Luc 6|← Lucas 6]] | [[Lucas]] | [[Luc 8|Lucas 8 →]]

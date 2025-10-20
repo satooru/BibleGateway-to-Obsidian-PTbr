@@ -1,8 +1,6 @@
 # Neemias 5
 
-[[Nee 4|← Neemias 4]] | [[Neemias]] | [[Nee 6|Neemias 6 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Todos os dias eram preparados, à minha custa, um boi, seis das melhores ovelhas
 ###### 19 
 Lembra-te de mim, ó meu Deus, levando em conta tudo o que fiz por este povo.
 
-***
 
-[[Nee 4|← Neemias 4]] | [[Neemias]] | [[Nee 6|Neemias 6 →]]

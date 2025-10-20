@@ -1,8 +1,6 @@
 # Deuteronômio 34
 
-[[Deut 33|← Deuteronômio 33]] | [[Deuteronômio]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ e que fez todos aqueles sinais e maravilhas que o Senhor o tinha enviado para fa
 ###### 12 
 Pois ninguém jamais mostrou tamanho poder como Moisés nem executou os feitos temíveis que Moisés realizou aos olhos de todo o Israel.
 
-***
 
-[[Deut 33|← Deuteronômio 33]] | [[Deuteronômio]]

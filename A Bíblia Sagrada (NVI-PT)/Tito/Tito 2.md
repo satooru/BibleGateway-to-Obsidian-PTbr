@@ -1,8 +1,6 @@
 # Tito 2
 
-[[Tito 1|← Tito 1]] | [[Tito]] | [[Tito 3|Tito 3 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Ele se entregou por nós a fim de nos remir de toda a maldade e purificar para s
 ###### 15 
 É isso que você deve ensinar, exortando-os e repreendendo-os com toda a autoridade. Ninguém o despreze.
 
-***
 
-[[Tito 1|← Tito 1]] | [[Tito]] | [[Tito 3|Tito 3 →]]

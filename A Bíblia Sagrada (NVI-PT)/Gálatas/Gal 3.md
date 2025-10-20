@@ -1,8 +1,6 @@
 # Gálatas 3
 
-[[Gal 2|← Gálatas 2]] | [[Gálatas]] | [[Gal 4|Gálatas 4 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Não há judeu nem grego, escravo nem livre, homem nem mulher; pois todos são u
 ###### 29 
 E, se vocês são de Cristo, são descendência de Abraão e herdeiros segundo a promessa.
 
-***
 
-[[Gal 2|← Gálatas 2]] | [[Gálatas]] | [[Gal 4|Gálatas 4 →]]

@@ -1,8 +1,6 @@
 # Salmos 17
 
-[[Slms 16|← Salmos 16]] | [[Salmos]] | [[Slms 18|Salmos 18 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Com a tua mão, Senhor, livra-me de homens assim, de homens deste mundo, cuja re
 ###### 15 
 Quanto a mim, feita a justiça, verei a tua face; quando despertar, ficarei satisfeito ao ver a tua semelhança.
 
-***
 
-[[Slms 16|← Salmos 16]] | [[Salmos]] | [[Slms 18|Salmos 18 →]]

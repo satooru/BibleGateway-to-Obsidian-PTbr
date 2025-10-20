@@ -1,8 +1,6 @@
 # Josué 9
 
-[[Josué 8|← Josué 8]] | [[Josué]] | [[Josué 10|Josué 10 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Josué então os protegeu e não permitiu que os matassem.
 ###### 27 
 Mas naquele dia fez dos gibeonitas lenhadores e carregadores de água para a comunidade e para o altar do Senhor, no local que o Senhor escolhesse. É o que eles são até hoje.
 
-***
 
-[[Josué 8|← Josué 8]] | [[Josué]] | [[Josué 10|Josué 10 →]]

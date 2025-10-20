@@ -1,8 +1,6 @@
 # Êxodo 34
 
-[[Exod 33|← Êxodo 33]] | [[Êxodo]] | [[Exod 35|Êxodo 35 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Mas toda vez que entrava para estar na presença do Senhor e falar com ele, tira
 ###### 35 
 eles viam que o seu rosto resplandecia. Então, de novo Moisés cobria o rosto com o véu até entrar de novo para falar com o Senhor.
 
-***
 
-[[Exod 33|← Êxodo 33]] | [[Êxodo]] | [[Exod 35|Êxodo 35 →]]

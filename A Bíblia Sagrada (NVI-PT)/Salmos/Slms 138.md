@@ -1,8 +1,6 @@
 # Salmos 138
 
-[[Slms 137|← Salmos 137]] | [[Salmos]] | [[Slms 139|Salmos 139 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Ainda que eu passe por angústias, tu me preservas a vida da ira dos meus inimig
 ###### 8 
 O Senhor cumprirá o seu propósito para comigo! Teu amor, Senhor, permanece para sempre; não abandones as obras das tuas mãos!
 
-***
 
-[[Slms 137|← Salmos 137]] | [[Salmos]] | [[Slms 139|Salmos 139 →]]

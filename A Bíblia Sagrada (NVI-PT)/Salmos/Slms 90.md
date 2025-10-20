@@ -1,8 +1,6 @@
 # Salmos 90
 
-[[Slms 89|← Salmos 89]] | [[Salmos]] | [[Slms 91|Salmos 91 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Sejam manifestos os teus feitos aos teus servos, e aos filhos deles o teu esplen
 ###### 17 
 Esteja sobre nós a bondade do nosso Deus Soberano. Consolida, para nós, a obra de nossas mãos; consolida a obra de nossas mãos!
 
-***
 
-[[Slms 89|← Salmos 89]] | [[Salmos]] | [[Slms 91|Salmos 91 →]]

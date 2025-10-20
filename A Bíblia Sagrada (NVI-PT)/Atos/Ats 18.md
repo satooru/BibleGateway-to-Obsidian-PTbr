@@ -1,8 +1,6 @@
 # Atos 18
 
-[[Ats 17|← Atos 17]] | [[Atos]] | [[Ats 19|Atos 19 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Querendo ele ir para a Acaia, os irmãos o encorajaram e escreveram aos discípu
 ###### 28 
 pois refutava vigorosamente os judeus em debate público, provando pelas Escrituras que Jesus é o Cristo.
 
-***
 
-[[Ats 17|← Atos 17]] | [[Atos]] | [[Ats 19|Atos 19 →]]

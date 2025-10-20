@@ -1,8 +1,6 @@
 # Jeremias 44
 
-[[Jer 43|← Jeremias 43]] | [[Jeremias]] | [[Jer 45|Jeremias 45 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Serão poucos os que escaparão da espada e voltarão do Egito para a terra de J
 ###### 30 
 Assim diz o Senhor: 'Entregarei o faraó Hofra, rei do Egito, nas mãos dos seus inimigos que desejam tirar-lhe a vida, assim como entreguei Zedequias, rei de Judá, nas mãos de Nabucodonosor, rei da Babilônia, o inimigo que desejava tirar a vida dele'".
 
-***
 
-[[Jer 43|← Jeremias 43]] | [[Jeremias]] | [[Jer 45|Jeremias 45 →]]

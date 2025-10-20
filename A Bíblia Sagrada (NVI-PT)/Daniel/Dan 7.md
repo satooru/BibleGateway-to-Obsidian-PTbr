@@ -1,8 +1,6 @@
 # Daniel 7
 
-[[Dan 6|← Daniel 6]] | [[Daniel]] | [[Dan 8|Daniel 8 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Então a soberania, o poder e a grandeza dos reinos que há debaixo de todo o c�
 ###### 28 
 "Esse é o fim da visão. Eu, Daniel, fiquei aterrorizado por causa dos meus pensamentos e meu rosto empalideceu, mas guardei essas coisas comigo".
 
-***
 
-[[Dan 6|← Daniel 6]] | [[Daniel]] | [[Dan 8|Daniel 8 →]]

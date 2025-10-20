@@ -1,8 +1,6 @@
 # Efésios 5
 
-[[Efes 4|← Efésios 4]] | [[Efésios]] | [[Efes 6|Efésios 6 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Este é um mistério profundo; refiro-me, porém, a Cristo e à igreja.
 ###### 33 
 Portanto, cada um de vocês também ame a sua mulher como a si mesmo, e a mulher trate o marido com todo o respeito.
 
-***
 
-[[Efes 4|← Efésios 4]] | [[Efésios]] | [[Efes 6|Efésios 6 →]]

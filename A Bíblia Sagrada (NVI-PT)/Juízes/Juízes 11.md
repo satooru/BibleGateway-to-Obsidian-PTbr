@@ -1,8 +1,6 @@
 # Juízes 11
 
-[[Juízes 10|← Juízes 10]] | [[Juízes]] | [[Juízes 12|Juízes 12 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Passados os dois meses, ela voltou a seu pai, e ele fez com ela o que tinha prom
 ###### 40 
 de saírem as moças durante quatro dias, todos os anos, para celebrar a memória da filha de Jefté, o gileadita.
 
-***
 
-[[Juízes 10|← Juízes 10]] | [[Juízes]] | [[Juízes 12|Juízes 12 →]]

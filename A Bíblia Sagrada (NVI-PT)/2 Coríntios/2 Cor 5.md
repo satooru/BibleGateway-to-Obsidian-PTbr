@@ -1,8 +1,6 @@
 # 2 Coríntios 5
 
-[[2 Cor 4|← 2 Coríntios 4]] | [[2 Coríntios]] | [[2 Cor 6|2 Coríntios 6 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Portanto, somos embaixadores de Cristo, como se Deus estivesse fazendo o seu ape
 ###### 21 
 Deus tornou pecado por nós aquele que não tinha pecado, para que nele nos tornássemos justiça de Deus.
 
-***
 
-[[2 Cor 4|← 2 Coríntios 4]] | [[2 Coríntios]] | [[2 Cor 6|2 Coríntios 6 →]]

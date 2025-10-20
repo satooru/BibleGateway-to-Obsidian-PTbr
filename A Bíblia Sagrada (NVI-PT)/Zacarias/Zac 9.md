@@ -1,8 +1,6 @@
 # Zacarias 9
 
-[[Zac 8|← Zacarias 8]] | [[Zacarias]] | [[Zac 10|Zacarias 10 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Naquele dia o Senhor, o seu Deus, os salvará como rebanho do seu povo, e como j
 ###### 17 
 Ah! Como serão belos! Como serão formosos! O trigo dará vigor aos rapazes, e o vinho novo às moças.
 
-***
 
-[[Zac 8|← Zacarias 8]] | [[Zacarias]] | [[Zac 10|Zacarias 10 →]]

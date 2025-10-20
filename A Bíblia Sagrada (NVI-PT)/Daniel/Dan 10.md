@@ -1,8 +1,6 @@
 # Daniel 10
 
-[[Dan 9|← Daniel 9]] | [[Daniel]] | [[Dan 11|Daniel 11 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Então ele me disse: "Você sabe por que vim? Tenho que voltar para lutar contra
 ###### 21 
 mas antes lhe revelarei o que está escrito no Livro da Verdade. E nessa luta ninguém me ajuda contra eles, senão Miguel, o príncipe de vocês,
 
-***
 
-[[Dan 9|← Daniel 9]] | [[Daniel]] | [[Dan 11|Daniel 11 →]]

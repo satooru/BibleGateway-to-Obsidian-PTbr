@@ -1,8 +1,6 @@
 # Zacarias 10
 
-[[Zac 9|← Zacarias 9]] | [[Zacarias]] | [[Zac 11|Zacarias 11 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Vencerei o mar da aflição, ferirei o mar revoltoso, e as profundezas do Nilo s
 ###### 12 
 Eu os fortalecerei no Senhor, e em meu nome marcharão", diz o Senhor.
 
-***
 
-[[Zac 9|← Zacarias 9]] | [[Zacarias]] | [[Zac 11|Zacarias 11 →]]

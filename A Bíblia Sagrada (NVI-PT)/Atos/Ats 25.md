@@ -1,8 +1,6 @@
 # Atos 25
 
-[[Ats 24|← Atos 24]] | [[Atos]] | [[Ats 26|Atos 26 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ No entanto, não tenho nada definido a respeito dele para escrever a Sua Majesta
 ###### 27 
 Pois não me parece razoável enviar um preso sem especificar as acusações contra ele".
 
-***
 
-[[Ats 24|← Atos 24]] | [[Atos]] | [[Ats 26|Atos 26 →]]

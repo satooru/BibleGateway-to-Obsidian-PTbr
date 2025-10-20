@@ -1,8 +1,6 @@
 # Marcos 7
 
-[[Mar 6|← Marcos 6]] | [[Marcos]] | [[Mar 8|Marcos 8 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Jesus ordenou-lhes que não o contassem a ninguém. Contudo, quanto mais ele os 
 ###### 37 
 O povo ficava simplesmente maravilhado e dizia: "Ele faz tudo muito bem. Faz até o surdo ouvir e o mudo falar".
 
-***
 
-[[Mar 6|← Marcos 6]] | [[Marcos]] | [[Mar 8|Marcos 8 →]]

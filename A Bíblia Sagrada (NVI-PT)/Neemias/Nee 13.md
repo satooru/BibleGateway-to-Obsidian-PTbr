@@ -1,8 +1,6 @@
 # Neemias 13
 
-[[Nee 12|← Neemias 12]] | [[Neemias]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Dessa forma purifiquei os sacerdotes e os levitas de tudo o que era estrangeiro,
 ###### 31 
 Também estabeleci regras para as provisões de lenha, determinando as datas certas para serem trazidas, e para os primeiros frutos. Em tua bondade, lembra-te de mim, ó meu Deus.
 
-***
 
-[[Nee 12|← Neemias 12]] | [[Neemias]]

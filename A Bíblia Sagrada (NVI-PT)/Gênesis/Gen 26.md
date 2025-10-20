@@ -1,8 +1,6 @@
 # Gênesis 26
 
-[[Gen 25|← Gênesis 25]] | [[Gênesis]] | [[Gen 27|Gênesis 27 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Tinha Esaú quarenta anos de idade quando escolheu por mulher a Judite, filha de
 ###### 35 
 Elas amarguraram a vida de Isaque e de Rebeca.
 
-***
 
-[[Gen 25|← Gênesis 25]] | [[Gênesis]] | [[Gen 27|Gênesis 27 →]]

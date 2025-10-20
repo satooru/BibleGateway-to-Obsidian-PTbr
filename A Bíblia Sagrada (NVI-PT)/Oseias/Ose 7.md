@@ -1,8 +1,6 @@
 # Oseias 7
 
-[[Ose 6|← Oseias 6]] | [[Oseias]] | [[Ose 8|Oseias 8 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Eu os ensinei e os fortaleci, mas eles tramam o mal contra mim.
 ###### 16 
 Eles não se voltam para o Altíssimo; são como um arco defeituoso. Seus líderes serão mortos à espada por causa de suas palavras insolentes. E por isso serão ridicularizados no Egito.
 
-***
 
-[[Ose 6|← Oseias 6]] | [[Oseias]] | [[Ose 8|Oseias 8 →]]

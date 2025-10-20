@@ -1,8 +1,6 @@
 # Deuteronômio 28
 
-[[Deut 27|← Deuteronômio 27]] | [[Deuteronômio]] | [[Deut 29|Deuteronômio 29 →]]
 
-***
 
 
 ###### 1 
@@ -209,6 +207,4 @@ De manhã dirão: 'Quem me dera fosse noite!' E de noite: 'Ah, quem me dera foss
 ###### 68 
 O Senhor os enviará de volta ao Egito, ou em navios ou pelo caminho que eu lhes disse que nunca mais poderiam percorrer. Lá vocês serão postos à venda como escravos e escravas, mas ninguém os comprará".
 
-***
 
-[[Deut 27|← Deuteronômio 27]] | [[Deuteronômio]] | [[Deut 29|Deuteronômio 29 →]]

@@ -1,8 +1,6 @@
 # 2 Timóteo 3
 
-[[2 Tim 2|← 2 Timóteo 2]] | [[2 Timóteo]] | [[2 Tim 4|2 Timóteo 4 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão
 ###### 17 
 para que o homem de Deus seja apto e plenamente preparado para toda boa obra.
 
-***
 
-[[2 Tim 2|← 2 Timóteo 2]] | [[2 Timóteo]] | [[2 Tim 4|2 Timóteo 4 →]]

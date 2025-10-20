@@ -1,8 +1,6 @@
 # 1 Timóteo 1
 
-[[1 Timóteo]] | [[1 Tim 2|1 Timóteo 2 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ mantendo a fé e a boa consciência que alguns rejeitaram e, por isso, naufragar
 ###### 20 
 Entre eles estão Himeneu e Alexandre, os quais entreguei a Satanás, para que aprendam a não blasfemar.
 
-***
 
-[[1 Timóteo]] | [[1 Tim 2|1 Timóteo 2 →]]

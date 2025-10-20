@@ -1,8 +1,6 @@
 # 1 Coríntios 2
 
-[[1 Cor 1|← 1 Coríntios 1]] | [[1 Coríntios]] | [[1 Cor 3|1 Coríntios 3 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Mas quem é espiritual discerne todas as coisas, e ele mesmo por ninguém é dis
 ###### 16 
 "quem conheceu a mente do Senhor para que possa instruí-lo?" Nós, porém, temos a mente de Cristo.
 
-***
 
-[[1 Cor 1|← 1 Coríntios 1]] | [[1 Coríntios]] | [[1 Cor 3|1 Coríntios 3 →]]

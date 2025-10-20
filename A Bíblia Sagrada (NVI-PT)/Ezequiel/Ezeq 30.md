@@ -1,8 +1,6 @@
 # Ezequiel 30
 
-[[Ezeq 29|← Ezequiel 29]] | [[Ezequiel]] | [[Ezeq 31|Ezequiel 31 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Fortalecerei os braços do rei da Babilônia, mas os braços do faraó penderão
 ###### 26 
 Eu dispersarei os egípcios no meio das nações e os espalharei entre os povos. Então eles saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 29|← Ezequiel 29]] | [[Ezequiel]] | [[Ezeq 31|Ezequiel 31 →]]

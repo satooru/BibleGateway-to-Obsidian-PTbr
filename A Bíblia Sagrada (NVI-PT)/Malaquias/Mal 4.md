@@ -1,8 +1,6 @@
 # Malaquias 4
 
-[[Mal 3|← Malaquias 3]] | [[Malaquias]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Depois esmagarão os ímpios, que serão como pó sob as solas dos seus pés, no
 ###### 6 
 Ele fará com que os corações dos pais se voltem para seus filhos, e os corações dos filhos para seus pais; do contrário, eu virei e castigarei a terra com maldição."
 
-***
 
-[[Mal 3|← Malaquias 3]] | [[Malaquias]]

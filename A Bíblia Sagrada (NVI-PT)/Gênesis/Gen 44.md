@@ -1,8 +1,6 @@
 # Gênesis 44
 
-[[Gen 43|← Gênesis 43]] | [[Gênesis]] | [[Gen 45|Gênesis 45 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ perceber que o jovem não está conosco, morrerá. Teus servos farão seu velho 
 ###### 34 
 Como poderei eu voltar a meu pai sem levar o jovem comigo? Não! Não posso ver o mal que sobreviria a meu pai".
 
-***
 
-[[Gen 43|← Gênesis 43]] | [[Gênesis]] | [[Gen 45|Gênesis 45 →]]

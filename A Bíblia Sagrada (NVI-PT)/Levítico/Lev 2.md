@@ -1,8 +1,6 @@
 # Levítico 2
 
-[[Lev 1|← Levítico 1]] | [[Levítico]] | [[Lev 3|Levítico 3 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Sobre ela derrame óleo e coloque incenso; é oferta de cereal.
 ###### 16 
 O sacerdote queimará a porção memorial do cereal esmagado e do óleo, juntamente com todo o incenso, como uma oferta ao Senhor preparada no fogo.
 
-***
 
-[[Lev 1|← Levítico 1]] | [[Levítico]] | [[Lev 3|Levítico 3 →]]

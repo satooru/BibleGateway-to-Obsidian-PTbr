@@ -1,8 +1,6 @@
 # 2 Reis 17
 
-[[2 Reis 16|← 2 Reis 16]] | [[2 Reis]] | [[2 Reis 18|2 Reis 18 →]]
 
-***
 
 
 ###### 1 
@@ -128,6 +126,4 @@ Contudo, eles não lhe deram atenção, mas continuaram em suas antigas prática
 ###### 41 
 Mesmo quando esses povos adoravam o Senhor, também prestavam culto aos seus ídolos. Até hoje seus filhos e seus netos continuam a fazer o que os seus antepassados faziam.
 
-***
 
-[[2 Reis 16|← 2 Reis 16]] | [[2 Reis]] | [[2 Reis 18|2 Reis 18 →]]

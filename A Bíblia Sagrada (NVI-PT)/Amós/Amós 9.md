@@ -1,8 +1,6 @@
 # Amós 9
 
-[[Amós 8|← Amós 8]] | [[Amós]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Trarei de volta Israel, o meu povo exilado, eles reconstruirão as cidades em ru
 ###### 15 
 Plantarei Israel em sua própria terra, para nunca mais ser desarraigado da terra que lhe dei", diz o Senhor, o seu Deus.
 
-***
 
-[[Amós 8|← Amós 8]] | [[Amós]]

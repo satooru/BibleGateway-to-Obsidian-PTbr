@@ -1,8 +1,6 @@
 # Atos 2
 
-[[Ats 1|← Atos 1]] | [[Atos]] | [[Ats 3|Atos 3 →]]
 
-***
 
 
 ###### 1 
@@ -146,6 +144,4 @@ Todos os dias, continuavam a reunir-se no pátio do templo. Partiam o pão em su
 ###### 47 
 louvando a Deus e tendo a simpatia de todo o povo. E o Senhor lhes acrescentava diariamente os que iam sendo salvos.
 
-***
 
-[[Ats 1|← Atos 1]] | [[Atos]] | [[Ats 3|Atos 3 →]]

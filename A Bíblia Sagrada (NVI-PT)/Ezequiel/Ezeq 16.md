@@ -1,8 +1,6 @@
 # Ezequiel 16
 
-[[Ezeq 15|← Ezequiel 15]] | [[Ezequiel]] | [[Ezeq 17|Ezequiel 17 →]]
 
-***
 
 
 ###### 1 
@@ -194,6 +192,4 @@ Por isso estabelecerei a minha aliança com você, e você saberá que eu sou o 
 ###### 63 
 Então, quando eu fizer propiciação em seu favor por tudo o que você tem feito, você se lembrará e se envergonhará e jamais voltará a abrir a boca por causa da sua humilhação. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 15|← Ezequiel 15]] | [[Ezequiel]] | [[Ezeq 17|Ezequiel 17 →]]

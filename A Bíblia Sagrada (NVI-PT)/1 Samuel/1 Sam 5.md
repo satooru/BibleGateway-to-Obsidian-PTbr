@@ -1,8 +1,6 @@
 # 1 Samuel 5
 
-[[1 Sam 4|← 1 Samuel 4]] | [[1 Samuel]] | [[1 Sam 6|1 Samuel 6 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Então reuniram todos os governantes dos filisteus e disseram: "Levem embora a a
 ###### 12 
 Aqueles que não morreram foram afligidos com tumores, e o clamor da cidade subiu até o céu.
 
-***
 
-[[1 Sam 4|← 1 Samuel 4]] | [[1 Samuel]] | [[1 Sam 6|1 Samuel 6 →]]

@@ -1,8 +1,6 @@
 # Provérbios 14
 
-[[Prov 13|← Provérbios 13]] | [[Provérbios]] | [[Prov 15|Provérbios 15 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ A justiça engrandece a nação, mas o pecado é uma vergonha para qualquer povo
 ###### 35 
 O servo sábio agrada o rei, mas o que procede vergonhosamente incorre em sua ira.
 
-***
 
-[[Prov 13|← Provérbios 13]] | [[Provérbios]] | [[Prov 15|Provérbios 15 →]]

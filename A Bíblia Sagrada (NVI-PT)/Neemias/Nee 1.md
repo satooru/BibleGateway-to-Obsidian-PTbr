@@ -1,8 +1,6 @@
 # Neemias 1
 
-[[Neemias]] | [[Nee 2|Neemias 2 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Estes são os teus servos, o teu povo. Tu os resgataste com o teu grande poder e
 ###### 11 
 Senhor, que os teus ouvidos estejam atentos à oração deste teu servo e à oração dos teus servos que têm prazer em temer o teu nome. Faze com que hoje este teu servo seja bem-sucedido, concedendo-lhe a benevolência deste homem. Nessa época, eu era o copeiro do rei.
 
-***
 
-[[Neemias]] | [[Nee 2|Neemias 2 →]]

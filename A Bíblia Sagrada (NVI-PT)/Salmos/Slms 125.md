@@ -1,8 +1,6 @@
 # Salmos 125
 
-[[Slms 124|← Salmos 124]] | [[Salmos]] | [[Slms 126|Salmos 126 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ Senhor, trata com bondade os que fazem o bem, os que têm coração íntegro.
 ###### 5 
 Mas aos que se desviam por caminhos tortuosos, o Senhor infligirá o castigo dado aos malfeitores. Haja paz em Israel!
 
-***
 
-[[Slms 124|← Salmos 124]] | [[Salmos]] | [[Slms 126|Salmos 126 →]]

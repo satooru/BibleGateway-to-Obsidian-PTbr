@@ -1,8 +1,6 @@
 # Mateus 3
 
-[[Mat 2|← Mateus 2]] | [[Mateus]] | [[Mat 4|Mateus 4 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Assim que Jesus foi batizado, saiu da água. Naquele momento o céu se abriu, e 
 ###### 17 
 Então uma voz dos céus disse: "Este é o meu Filho amado, em quem me agrado".
 
-***
 
-[[Mat 2|← Mateus 2]] | [[Mateus]] | [[Mat 4|Mateus 4 →]]

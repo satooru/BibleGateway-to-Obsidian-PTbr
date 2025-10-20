@@ -1,8 +1,6 @@
 # Filipenses 1
 
-[[Filipenses]] | [[Fil 2|Filipenses 2 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ pois a vocês foi dado o privilégio de não apenas crer em Cristo, mas também 
 ###### 30 
 já que estão passando pelo mesmo combate que me viram enfrentar e agora ouvem que ainda enfrento.
 
-***
 
-[[Filipenses]] | [[Fil 2|Filipenses 2 →]]

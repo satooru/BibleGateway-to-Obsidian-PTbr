@@ -1,8 +1,6 @@
 # Deuteronômio 31
 
-[[Deut 30|← Deuteronômio 30]] | [[Deuteronômio]] | [[Deut 32|Deuteronômio 32 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Pois sei que depois da minha morte vocês com certeza se corromperão e se afast
 ###### 30 
 E Moisés recitou as palavras desta canção, do começo ao fim, na presença de toda a assembléia de Israel:
 
-***
 
-[[Deut 30|← Deuteronômio 30]] | [[Deuteronômio]] | [[Deut 32|Deuteronômio 32 →]]

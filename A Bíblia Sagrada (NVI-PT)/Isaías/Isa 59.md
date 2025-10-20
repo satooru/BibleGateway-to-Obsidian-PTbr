@@ -1,8 +1,6 @@
 # Isaías 59
 
-[[Isa 58|← Isaías 58]] | [[Isaías]] | [[Isa 60|Isaías 60 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Desde o poente os homens temerão o nome do Senhor, e desde o nascente, a sua gl
 ###### 21 
 "Quanto a mim, esta é a minha aliança com eles", diz o Senhor. "O meu Espírito que está em você e as minhas palavras que pus em sua boca não se afastarão dela, nem da boca dos seus filhos e dos descendentes deles, desde agora e para sempre", diz o Senhor.
 
-***
 
-[[Isa 58|← Isaías 58]] | [[Isaías]] | [[Isa 60|Isaías 60 →]]

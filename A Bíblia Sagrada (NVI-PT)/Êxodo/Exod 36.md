@@ -1,8 +1,6 @@
 # Êxodo 36
 
-[[Exod 35|← Êxodo 35]] | [[Êxodo]] | [[Exod 37|Êxodo 37 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Para a entrada da tenda fizeram uma cortina de linho fino trançado e de fios de
 ###### 38 
 e fizeram-lhe cinco colunas com ganchos. Revestiram de ouro as partes superior e lateral das colunas e fizeram de bronze as suas cinco bases.
 
-***
 
-[[Exod 35|← Êxodo 35]] | [[Êxodo]] | [[Exod 37|Êxodo 37 →]]

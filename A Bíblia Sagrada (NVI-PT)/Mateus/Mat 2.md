@@ -1,8 +1,6 @@
 # Mateus 2
 
-[[Mat 1|← Mateus 1]] | [[Mateus]] | [[Mat 3|Mateus 3 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Mas, ao ouvir que Arquelau estava reinando na Judéia em lugar de seu pai Herode
 ###### 23 
 e foi viver numa cidade chamada Nazaré. Assim cumpriu-se o que fora dito pelos profetas: "Ele será chamado Nazareno".
 
-***
 
-[[Mat 1|← Mateus 1]] | [[Mateus]] | [[Mat 3|Mateus 3 →]]

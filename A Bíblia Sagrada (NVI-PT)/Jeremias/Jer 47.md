@@ -1,8 +1,6 @@
 # Jeremias 47
 
-[[Jer 46|← Jeremias 46]] | [[Jeremias]] | [[Jer 48|Jeremias 48 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Os habitantes de Gaza raparam a cabeça; Ascalom está calada. Ó remanescente d
 ###### 7 
 Mas como poderá ela descansar quando o Senhor lhe deu ordens, quando determinou que ataque Ascalom e o litoral?"
 
-***
 
-[[Jer 46|← Jeremias 46]] | [[Jeremias]] | [[Jer 48|Jeremias 48 →]]

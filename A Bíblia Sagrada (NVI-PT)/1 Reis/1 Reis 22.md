@@ -1,8 +1,6 @@
 # 1 Reis 22
 
-[[1 Reis 21|← 1 Reis 21]] | [[1 Reis]]
 
-***
 
 
 ###### 1 
@@ -164,6 +162,4 @@ Fez o que o Senhor reprova, pois andou nos caminhos de seu pai e de sua mãe e n
 ###### 53 
 Prestou culto a Baal e o adorou, provocando assim a ira do Senhor, o Deus de Israel, como o seu pai tinha feito.
 
-***
 
-[[1 Reis 21|← 1 Reis 21]] | [[1 Reis]]

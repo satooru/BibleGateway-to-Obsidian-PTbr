@@ -1,8 +1,6 @@
 # Isaías 61
 
-[[Isa 60|← Isaías 60]] | [[Isaías]] | [[Isa 62|Isaías 62 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Seus descendentes serão conhecidos entre as nações, e a sua prole entre os po
 ###### 11 
 Porque, assim como a terra faz brotar a planta e o jardim faz germinar a semente, assim o Soberano, o Senhor, fará nascer a justiça e o louvor diante de todas as nações.
 
-***
 
-[[Isa 60|← Isaías 60]] | [[Isaías]] | [[Isa 62|Isaías 62 →]]

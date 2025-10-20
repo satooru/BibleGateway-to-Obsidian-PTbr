@@ -1,8 +1,6 @@
 # 2 Coríntios 8
 
-[[2 Cor 7|← 2 Coríntios 7]] | [[2 Coríntios]] | [[2 Cor 9|2 Coríntios 9 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Quanto a Tito, ele é meu companheiro e cooperador entre vocês; quanto a nossos
 ###### 24 
 Portanto, diante das demais igrejas, demonstrem a esses irmãos a prova do amor que vocês têm e a razão do orgulho que temos de vocês.
 
-***
 
-[[2 Cor 7|← 2 Coríntios 7]] | [[2 Coríntios]] | [[2 Cor 9|2 Coríntios 9 →]]

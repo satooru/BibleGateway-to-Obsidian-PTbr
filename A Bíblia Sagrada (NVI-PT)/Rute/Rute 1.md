@@ -1,8 +1,6 @@
 # Rute 1
 
-[[Rute]] | [[Rute 2|Rute 2 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ De mãos cheias eu parti, mas de mãos vazias o Senhor me trouxe de volta. Por q
 ###### 22 
 Foi assim que Noemi voltou das terras de Moabe, com sua nora Rute, a moabita. Elas chegaram a Belém no início da colheita da cevada.
 
-***
 
-[[Rute]] | [[Rute 2|Rute 2 →]]

@@ -1,8 +1,6 @@
 # Deuteronômio 32
 
-[[Deut 31|← Deuteronômio 31]] | [[Deuteronômio]] | [[Deut 33|Deuteronômio 33 →]]
 
-***
 
 
 ###### 1 
@@ -161,6 +159,4 @@ Assim será porque vocês dois foram infiéis para comigo na presença dos israe
 ###### 52 
 Portanto, você verá a terra somente à distância, mas não entrará na terra que estou dando ao povo de Israel".
 
-***
 
-[[Deut 31|← Deuteronômio 31]] | [[Deuteronômio]] | [[Deut 33|Deuteronômio 33 →]]

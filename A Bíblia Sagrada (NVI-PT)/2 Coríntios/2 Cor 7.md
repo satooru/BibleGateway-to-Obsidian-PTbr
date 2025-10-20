@@ -1,8 +1,6 @@
 # 2 Coríntios 7
 
-[[2 Cor 6|← 2 Coríntios 6]] | [[2 Coríntios]] | [[2 Cor 8|2 Coríntios 8 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ E a afeição dele por vocês fica maior ainda, quando lembra que todos vocês f
 ###### 16 
 Alegro-me por poder ter plena confiança em vocês.
 
-***
 
-[[2 Cor 6|← 2 Coríntios 6]] | [[2 Coríntios]] | [[2 Cor 8|2 Coríntios 8 →]]

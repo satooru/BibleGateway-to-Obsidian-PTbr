@@ -1,8 +1,6 @@
 # Isaías 48
 
-[[Isa 47|← Isaías 47]] | [[Isaías]] | [[Isa 49|Isaías 49 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Não tiveram sede quando ele os conduziu através dos desertos; ele fez água fl
 ###### 22 
 "Não há paz alguma para os ímpios", diz o Senhor.
 
-***
 
-[[Isa 47|← Isaías 47]] | [[Isaías]] | [[Isa 49|Isaías 49 →]]

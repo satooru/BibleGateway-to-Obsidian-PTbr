@@ -1,8 +1,6 @@
 # Números 17
 
-[[Num 16|← Números 16]] | [[Números]] | [[Num 18|Números 18 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Os israelitas disseram a Moisés: "Nós morreremos! Estamos perdidos, estamos to
 ###### 13 
 Todo aquele que se aproximar do santuário do Senhor morrerá. Será que todos nós vamos morrer?"
 
-***
 
-[[Num 16|← Números 16]] | [[Números]] | [[Num 18|Números 18 →]]

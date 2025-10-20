@@ -1,8 +1,6 @@
 # Jeremias 23
 
-[[Jer 22|← Jeremias 22]] | [[Jeremias]] | [[Jer 24|Jeremias 24 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Por isso me esquecerei de vocês e os lançarei fora da minha presença, juntame
 ###### 40 
 Trarei sobre vocês humilhação perpétua, vergonha permanente, que jamais será esquecida".
 
-***
 
-[[Jer 22|← Jeremias 22]] | [[Jeremias]] | [[Jer 24|Jeremias 24 →]]

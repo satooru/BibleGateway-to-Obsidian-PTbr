@@ -1,8 +1,6 @@
 # 1 Reis 6
 
-[[1 Reis 5|← 1 Reis 5]] | [[1 Reis]] | [[1 Reis 7|1 Reis 7 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ O alicerce do templo do Senhor foi lançado no mês de zive, do quarto ano.
 ###### 38 
 No mês de bul, o oitavo mês, do décimo primeiro ano, o templo foi terminado em todos os seus detalhes, de acordo com as suas especificações. Salomão levou sete anos para construí-lo.
 
-***
 
-[[1 Reis 5|← 1 Reis 5]] | [[1 Reis]] | [[1 Reis 7|1 Reis 7 →]]

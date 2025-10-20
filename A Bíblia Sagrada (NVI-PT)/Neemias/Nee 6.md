@@ -1,8 +1,6 @@
 # Neemias 6
 
-[[Nee 5|← Neemias 5]] | [[Neemias]] | [[Nee 7|Neemias 7 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Porque muitos de Judá estavam comprometidos com ele por juramento, visto que er
 ###### 19 
 Até ousavam elogiá-lo na minha presença e iam contar-lhe o que eu dizia. E Tobias continuou a enviar-me cartas para me intimidar.
 
-***
 
-[[Nee 5|← Neemias 5]] | [[Neemias]] | [[Nee 7|Neemias 7 →]]

@@ -1,8 +1,6 @@
 # 1 Reis 20
 
-[[1 Reis 19|← 1 Reis 19]] | [[1 Reis]] | [[1 Reis 21|1 Reis 21 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Ele disse ao rei: "Assim diz o Senhor: 'Você libertou um homem que eu havia dec
 ###### 43 
 Aborrecido e irritado, o rei de Israel voltou para o seu palácio em Samaria.
 
-***
 
-[[1 Reis 19|← 1 Reis 19]] | [[1 Reis]] | [[1 Reis 21|1 Reis 21 →]]

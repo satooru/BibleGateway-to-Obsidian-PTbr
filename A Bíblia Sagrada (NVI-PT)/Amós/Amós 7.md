@@ -1,8 +1,6 @@
 # Amós 7
 
-[[Amós 6|← Amós 6]] | [[Amós]] | [[Amós 8|Amós 8 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Agora ouça, então, a palavra do Senhor. Você diz: "'Não profetize contra Isr
 ###### 17 
 "Mas, o Senhor lhe diz: "'Sua mulher se tornará uma prostituta na cidade, e os seus filhos e as suas filhas morrerão à espada. Suas terras serão loteadas, e você mesmo morrerá numa terra pagã. E Israel certamente irá para o exílio, para longe da sua terra natal'".
 
-***
 
-[[Amós 6|← Amós 6]] | [[Amós]] | [[Amós 8|Amós 8 →]]

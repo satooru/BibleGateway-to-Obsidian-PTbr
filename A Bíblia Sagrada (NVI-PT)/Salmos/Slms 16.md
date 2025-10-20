@@ -1,8 +1,6 @@
 # Salmos 16
 
-[[Slms 15|← Salmos 15]] | [[Salmos]] | [[Slms 17|Salmos 17 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ porque tu não me abandonarás no sepulcro, nem permitirás que o teu santo sofr
 ###### 11 
 Tu me farás conhecer a vereda da vida, a alegria plena da tua presença, eterno prazer à tua direita.
 
-***
 
-[[Slms 15|← Salmos 15]] | [[Salmos]] | [[Slms 17|Salmos 17 →]]

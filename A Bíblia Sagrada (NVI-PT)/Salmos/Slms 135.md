@@ -1,8 +1,6 @@
 # Salmos 135
 
-[[Slms 134|← Salmos 134]] | [[Salmos]] | [[Slms 136|Salmos 136 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Bendigam o Senhor, ó levitas! Bendigam o Senhor os que temem o Senhor!
 ###### 21 
 Bendito seja o Senhor desde Sião, aquele que habita em Jerusalém. Aleluia!
 
-***
 
-[[Slms 134|← Salmos 134]] | [[Salmos]] | [[Slms 136|Salmos 136 →]]

@@ -1,8 +1,6 @@
 # Isaías 37
 
-[[Isa 36|← Isaías 36]] | [[Isaías]] | [[Isa 38|Isaías 38 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Assim Senaqueribe, rei da Assíria, fugiu do acampamento, voltou para Nínive e 
 ###### 38 
 Certo dia, quando estava adorando no templo de seu deus Nisroque, seus filhos Adrameleque e Sarezer o feriram à espada, e fugiram para a terra de Ararate. E seu filho Esar-Hadom foi o seu sucessor.
 
-***
 
-[[Isa 36|← Isaías 36]] | [[Isaías]] | [[Isa 38|Isaías 38 →]]

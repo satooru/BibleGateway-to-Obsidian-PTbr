@@ -1,8 +1,6 @@
 # Ester 1
 
-[[Ester]] | [[Estr 2|Ester 2 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ O rei e seus nobres aceitaram de bom grado o conselho, de modo que o rei pôs em
 ###### 22 
 Para isso, enviou cartas a todas as partes do reino, a cada província e a cada povo, em sua própria escrita e em sua própria língua, proclamando que todo homem deveria mandar em sua própria casa.
 
-***
 
-[[Ester]] | [[Estr 2|Ester 2 →]]

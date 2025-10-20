@@ -1,8 +1,6 @@
 # Josué 8
 
-[[Josué 7|← Josué 7]] | [[Josué]] | [[Josué 9|Josué 9 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Em seguida Josué leu todas as palavras da lei, a bênção e a maldição, segu
 ###### 35 
 Não houve uma só palavra de tudo o que Moisés tinha ordenado que Josué não lesse para toda a assembléia de Israel, inclusive mulheres, crianças, e os estrangeiros que viviam no meio deles.
 
-***
 
-[[Josué 7|← Josué 7]] | [[Josué]] | [[Josué 9|Josué 9 →]]

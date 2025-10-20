@@ -1,8 +1,6 @@
 # Gênesis 28
 
-[[Gen 27|← Gênesis 27]] | [[Gênesis]] | [[Gen 29|Gênesis 29 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ e levar-me de volta em segurança à casa de meu pai, então o Senhor será o me
 ###### 22 
 E esta pedra que hoje coloquei como coluna servirá de santuário de Deus; e de tudo o que me deres certamente te darei o dízimo".
 
-***
 
-[[Gen 27|← Gênesis 27]] | [[Gênesis]] | [[Gen 29|Gênesis 29 →]]

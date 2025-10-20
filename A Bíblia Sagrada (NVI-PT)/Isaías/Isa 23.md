@@ -1,8 +1,6 @@
 # Isaías 23
 
-[[Isa 22|← Isaías 22]] | [[Isaías]] | [[Isa 24|Isaías 24 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ No fim dos setenta anos o Senhor se lembrará de Tiro. Esta voltará ao seu ofí
 ###### 18 
 Mas o seu lucro e a sua renda serão separados para o Senhor; não serão guardados nem depositados. Seus lucros irão para os que vivem na presença do Senhor, para que tenham bastante comida e roupas finas.
 
-***
 
-[[Isa 22|← Isaías 22]] | [[Isaías]] | [[Isa 24|Isaías 24 →]]

@@ -1,8 +1,6 @@
 # 2 Samuel 1
 
-[[2 Samuel]] | [[2 Sam 2|2 Samuel 2 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Como estou triste por você, Jônatas, meu irmão! Como eu lhe queria bem! Sua a
 ###### 27 
 "Caíram os guerreiros! As armas de guerra foram destruídas!"
 
-***
 
-[[2 Samuel]] | [[2 Sam 2|2 Samuel 2 →]]

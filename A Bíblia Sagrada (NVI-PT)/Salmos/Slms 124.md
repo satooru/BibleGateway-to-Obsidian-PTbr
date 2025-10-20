@@ -1,8 +1,6 @@
 # Salmos 124
 
-[[Slms 123|← Salmos 123]] | [[Salmos]] | [[Slms 125|Salmos 125 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Como um pássaro escapamos da armadilha do caçador; a armadilha foi quebrada, e
 ###### 8 
 O nosso socorro está no nome do Senhor, que fez os céus e a terra.
 
-***
 
-[[Slms 123|← Salmos 123]] | [[Salmos]] | [[Slms 125|Salmos 125 →]]

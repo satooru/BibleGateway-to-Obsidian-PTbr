@@ -1,8 +1,6 @@
 # 2 Crônicas 9
 
-[[2 Cro 8|← 2 Crônicas 8]] | [[2 Crônicas]] | [[2 Cro 10|2 Crônicas 10 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Salomão reinou quarenta anos em Jerusalém, sobre todo o Israel.
 ###### 31 
 Então descansou com os seus antepassados e foi sepultado na Cidade de Davi, seu pai. E o seu filho Roboão foi o seu sucessor.
 
-***
 
-[[2 Cro 8|← 2 Crônicas 8]] | [[2 Crônicas]] | [[2 Cro 10|2 Crônicas 10 →]]

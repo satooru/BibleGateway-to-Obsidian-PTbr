@@ -1,8 +1,6 @@
 # Números 26
 
-[[Num 25|← Números 25]] | [[Números]] | [[Num 27|Números 27 →]]
 
-***
 
 
 ###### 1 
@@ -200,6 +198,4 @@ Nenhum deles estava entre os que foram contados por Moisés e pelo sacerdote Ar�
 ###### 65 
 Pois o Senhor tinha dito àqueles israelitas que eles iriam morrer no deserto, e nenhum deles sobreviveu, exceto Calebe, filho de Jefoné, e Josué, filho de Num.
 
-***
 
-[[Num 25|← Números 25]] | [[Números]] | [[Num 27|Números 27 →]]

@@ -1,8 +1,6 @@
 # Daniel 2
 
-[[Dan 1|← Daniel 1]] | [[Daniel]] | [[Dan 3|Daniel 3 →]]
 
-***
 
 
 ###### 1 
@@ -152,6 +150,4 @@ Assim o rei colocou Daniel num alto cargo e o cobriu de presentes. Ele o designo
 ###### 49 
 Além disso, a pedido de Daniel, o rei nomeou Sadraque, Mesaque e Abede-Nego administradores da província da Babilônia, enquanto o próprio Daniel permanecia na corte do rei.
 
-***
 
-[[Dan 1|← Daniel 1]] | [[Daniel]] | [[Dan 3|Daniel 3 →]]

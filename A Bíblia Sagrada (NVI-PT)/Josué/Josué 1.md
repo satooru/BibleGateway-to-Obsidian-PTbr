@@ -1,8 +1,6 @@
 # Josué 1
 
-[[Josué]] | [[Josué 2|Josué 2 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Assim como obedecemos totalmente a Moisés, também obedeceremos a você. Soment
 ###### 18 
 Todo aquele que se rebelar contra as suas instruções e não obedecer às suas ordens, seja o que for que você lhe ordenar, será morto. Somente seja forte e corajoso!"
 
-***
 
-[[Josué]] | [[Josué 2|Josué 2 →]]

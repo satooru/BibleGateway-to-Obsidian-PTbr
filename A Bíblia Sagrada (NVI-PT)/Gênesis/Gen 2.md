@@ -1,8 +1,6 @@
 # Gênesis 2
 
-[[Gen 1|← Gênesis 1]] | [[Gênesis]] | [[Gen 3|Gênesis 3 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Por essa razão, o homem deixará pai e mãe e se unirá à sua mulher, e eles s
 ###### 25 
 O homem e sua mulher viviam nus, e não sentiam vergonha.
 
-***
 
-[[Gen 1|← Gênesis 1]] | [[Gênesis]] | [[Gen 3|Gênesis 3 →]]

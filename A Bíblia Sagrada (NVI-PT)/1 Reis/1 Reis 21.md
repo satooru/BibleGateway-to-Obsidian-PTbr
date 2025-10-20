@@ -1,8 +1,6 @@
 # 1 Reis 21
 
-[[1 Reis 20|← 1 Reis 20]] | [[1 Reis]] | [[1 Reis 22|1 Reis 22 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Então a palavra do Senhor veio ao tesbita Elias:
 ###### 29 
 "Você notou como Acabe se humilhou diante de mim? Visto que se humilhou, não trarei essa desgraça durante o seu reinado, mas durante o reinado de seu filho".
 
-***
 
-[[1 Reis 20|← 1 Reis 20]] | [[1 Reis]] | [[1 Reis 22|1 Reis 22 →]]

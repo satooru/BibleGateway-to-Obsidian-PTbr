@@ -1,8 +1,6 @@
 # Salmos 139
 
-[[Slms 138|← Salmos 138]] | [[Salmos]] | [[Slms 140|Salmos 140 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Sonda-me, ó Deus, e conhece o meu coração; prova-me, e conhece as minhas inqu
 ###### 24 
 Vê se em minha conduta algo te ofende, e dirige-me pelo caminho eterno.
 
-***
 
-[[Slms 138|← Salmos 138]] | [[Salmos]] | [[Slms 140|Salmos 140 →]]

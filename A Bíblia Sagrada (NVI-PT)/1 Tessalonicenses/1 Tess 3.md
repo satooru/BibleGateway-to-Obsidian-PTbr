@@ -1,8 +1,6 @@
 # 1 Tessalonicenses 3
 
-[[1 Tess 2|← 1 Tessalonicenses 2]] | [[1 Tessalonicenses]] | [[1 Tess 4|1 Tessalonicenses 4 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Que o Senhor faça crescer e transbordar o amor que vocês têm uns para com os 
 ###### 13 
 Que ele fortaleça o coração de vocês para serem irrepreensíveis em santidade diante de nosso Deus e Pai, na vinda de nosso Senhor Jesus com todos os seus santos.
 
-***
 
-[[1 Tess 2|← 1 Tessalonicenses 2]] | [[1 Tessalonicenses]] | [[1 Tess 4|1 Tessalonicenses 4 →]]

@@ -1,8 +1,6 @@
 # Gênesis 7
 
-[[Gen 6|← Gênesis 6]] | [[Gênesis]] | [[Gen 8|Gênesis 8 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Todos os seres vivos foram exterminados da face da terra; tanto os homens, como 
 ###### 24 
 E as águas prevaleceram sobre a terra cento e cinqüenta dias.
 
-***
 
-[[Gen 6|← Gênesis 6]] | [[Gênesis]] | [[Gen 8|Gênesis 8 →]]

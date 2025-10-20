@@ -1,8 +1,6 @@
 # 1 Samuel 3
 
-[[1 Sam 2|← 1 Samuel 2]] | [[1 Samuel]] | [[1 Sam 4|1 Samuel 4 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Todo o Israel, desde Dã até Berseba, reconhecia que Samuel estava confirmado c
 ###### 21 
 O Senhor continuou aparecendo em Siló, onde havia se revelado a Samuel por meio de sua palavra.
 
-***
 
-[[1 Sam 2|← 1 Samuel 2]] | [[1 Samuel]] | [[1 Sam 4|1 Samuel 4 →]]

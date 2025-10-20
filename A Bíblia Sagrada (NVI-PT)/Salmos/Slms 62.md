@@ -1,8 +1,6 @@
 # Salmos 62
 
-[[Slms 61|← Salmos 61]] | [[Salmos]] | [[Slms 63|Salmos 63 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Uma vez Deus falou, duas vezes eu ouvi, que o poder pertence a Deus.
 ###### 12 
 Contigo também, Senhor, está a fidelidade. É certo que retribuirás a cada um conforme o seu procedimento.
 
-***
 
-[[Slms 61|← Salmos 61]] | [[Salmos]] | [[Slms 63|Salmos 63 →]]

@@ -1,8 +1,6 @@
 # Isaías 44
 
-[[Isa 43|← Isaías 43]] | [[Isaías]] | [[Isa 45|Isaías 45 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ que diz às profundezas aquáticas: Sequem-se, e eu secarei seus regatos,
 ###### 28 
 que diz acerca de Ciro: Ele é meu pastor, e realizará tudo o que me agrada; ele dirá acerca de Jerusalém: 'Seja reconstruída', e do templo: 'Sejam lançados os seus alicerces'.
 
-***
 
-[[Isa 43|← Isaías 43]] | [[Isaías]] | [[Isa 45|Isaías 45 →]]

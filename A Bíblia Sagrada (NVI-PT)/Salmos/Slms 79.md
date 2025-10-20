@@ -1,8 +1,6 @@
 # Salmos 79
 
-[[Slms 78|← Salmos 78]] | [[Salmos]] | [[Slms 80|Salmos 80 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Retribui sete vezes mais aos nossos vizinhos as afrontas com que te insultaram, 
 ###### 13 
 Então nós, o teu povo, as ovelhas das tuas pastagens, para sempre te louvaremos; de geração em geração cantaremos os teus louvores.
 
-***
 
-[[Slms 78|← Salmos 78]] | [[Salmos]] | [[Slms 80|Salmos 80 →]]

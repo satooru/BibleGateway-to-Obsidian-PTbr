@@ -1,8 +1,6 @@
 # Jeremias 46
 
-[[Jer 45|← Jeremias 45]] | [[Jeremias]] | [[Jer 47|Jeremias 47 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Eu os entregarei nas mãos daqueles que desejam tirar-lhes a vida; nas mãos de 
 ###### 28 
 Não tema, meu servo Jacó! Eu estou com você", declara o Senhor. "Destruirei completamente todas as nações entre as quais eu o dispersei; mas a você não destruirei completamente. Eu o disciplinarei como você merece; não serei severo demais".
 
-***
 
-[[Jer 45|← Jeremias 45]] | [[Jeremias]] | [[Jer 47|Jeremias 47 →]]

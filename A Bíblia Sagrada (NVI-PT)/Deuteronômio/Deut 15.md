@@ -1,8 +1,6 @@
 # Deuteronômio 15
 
-[[Deut 14|← Deuteronômio 14]] | [[Deuteronômio]] | [[Deut 16|Deuteronômio 16 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Coma-o na cidade onde estiver morando. Tanto o cerimonialmente impuro quanto o p
 ###### 23 
 Mas não poderá comer o sangue; derrame-o no chão como se fosse água.
 
-***
 
-[[Deut 14|← Deuteronômio 14]] | [[Deuteronômio]] | [[Deut 16|Deuteronômio 16 →]]

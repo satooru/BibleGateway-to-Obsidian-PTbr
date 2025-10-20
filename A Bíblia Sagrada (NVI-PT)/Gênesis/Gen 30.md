@@ -1,8 +1,6 @@
 # Gênesis 30
 
-[[Gen 29|← Gênesis 29]] | [[Gênesis]] | [[Gen 31|Gênesis 31 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ mas, se os animais eram fracos, não os colocava ali. Desse modo, os animais fra
 ###### 43 
 Assim o homem ficou extremamente rico, tornando-se dono de grandes rebanhos e de servos e servas, camelos e jumentos.
 
-***
 
-[[Gen 29|← Gênesis 29]] | [[Gênesis]] | [[Gen 31|Gênesis 31 →]]

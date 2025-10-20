@@ -1,8 +1,6 @@
 # Mateus 20
 
-[[Mat 19|← Mateus 19]] | [[Mateus]] | [[Mat 21|Mateus 21 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Responderam eles: "Senhor, queremos que se abram os nossos olhos".
 ###### 34 
 Jesus teve compaixão deles e tocou nos olhos deles. Imediatamente eles recuperaram a visão e o seguiram.
 
-***
 
-[[Mat 19|← Mateus 19]] | [[Mateus]] | [[Mat 21|Mateus 21 →]]

@@ -1,8 +1,6 @@
 # Êxodo 26
 
-[[Exod 25|← Êxodo 25]] | [[Êxodo]] | [[Exod 27|Êxodo 27 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Coloque a mesa do lado de fora do véu, no lado norte do tabernáculo; e o cande
 ###### 37 
 Faça ganchos de ouro para essa cortina e cinco colunas de madeira de acácia revestidas de ouro. Mande fundir para eles cinco bases de bronze.
 
-***
 
-[[Exod 25|← Êxodo 25]] | [[Êxodo]] | [[Exod 27|Êxodo 27 →]]

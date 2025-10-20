@@ -1,8 +1,6 @@
 # Salmos 8
 
-[[Slms 7|← Salmos 7]] | [[Salmos]] | [[Slms 9|Salmos 9 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ as aves do céu, os peixes do mar e tudo o que percorre as veredas dos mares.
 ###### 9 
 Senhor, Senhor nosso, como é majestoso o teu nome em toda a terra!
 
-***
 
-[[Slms 7|← Salmos 7]] | [[Salmos]] | [[Slms 9|Salmos 9 →]]

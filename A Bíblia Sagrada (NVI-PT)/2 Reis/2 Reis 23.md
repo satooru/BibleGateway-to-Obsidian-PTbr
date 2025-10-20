@@ -1,8 +1,6 @@
 # 2 Reis 23
 
-[[2 Reis 22|← 2 Reis 22]] | [[2 Reis]] | [[2 Reis 24|2 Reis 24 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Jeoaquim tinha vinte e cinco anos de idade quando começou a reinar, e reinou on
 ###### 37 
 Ele fez o que o Senhor reprova, tal como os seus antepassados.
 
-***
 
-[[2 Reis 22|← 2 Reis 22]] | [[2 Reis]] | [[2 Reis 24|2 Reis 24 →]]

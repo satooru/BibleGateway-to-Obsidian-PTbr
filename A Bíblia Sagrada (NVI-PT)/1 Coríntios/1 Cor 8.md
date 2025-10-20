@@ -1,8 +1,6 @@
 # 1 Coríntios 8
 
-[[1 Cor 7|← 1 Coríntios 7]] | [[1 Coríntios]] | [[1 Cor 9|1 Coríntios 9 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Quando você peca contra seus irmãos dessa maneira, ferindo a consciência frac
 ###### 13 
 Portanto, se aquilo que eu como leva o meu irmão a pecar, nunca mais comerei carne, para não fazer meu irmão tropeçar.
 
-***
 
-[[1 Cor 7|← 1 Coríntios 7]] | [[1 Coríntios]] | [[1 Cor 9|1 Coríntios 9 →]]

@@ -1,8 +1,6 @@
 # Lucas 21
 
-[[Luc 20|← Lucas 20]] | [[Lucas]] | [[Luc 22|Lucas 22 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Jesus passava o dia ensinando no templo; e, ao entardecer, saía para passar a n
 ###### 38 
 Todo o povo ia de manhã cedo ouvi-lo no templo.
 
-***
 
-[[Luc 20|← Lucas 20]] | [[Lucas]] | [[Luc 22|Lucas 22 →]]

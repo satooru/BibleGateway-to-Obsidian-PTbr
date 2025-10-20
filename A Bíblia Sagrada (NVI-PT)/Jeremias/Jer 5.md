@@ -1,8 +1,6 @@
 # Jeremias 5
 
-[[Jer 4|← Jeremias 4]] | [[Jeremias]] | [[Jer 6|Jeremias 6 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Não devo eu castigá-los?", pergunta o Senhor. "Não devo eu vingar-me de uma n
 ###### 31 
 Os profetas profetizam mentiras, os sacerdotes governam por sua própria autoridade, e o meu povo gosta dessas coisas. Mas o que vocês farão quando tudo isso chegar ao fim?
 
-***
 
-[[Jer 4|← Jeremias 4]] | [[Jeremias]] | [[Jer 6|Jeremias 6 →]]

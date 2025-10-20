@@ -1,8 +1,6 @@
 # Sofonias 1
 
-[[Sofonias]] | [[Sof 2|Sofonias 2 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Trarei aflição aos homens; andarão como se fossem cegos, porque pecaram contr
 ###### 18 
 Nem a sua prata nem o seu ouro poderão livrá-los no dia da ira do Senhor. No fogo do seu zelo o mundo inteiro será consumido, pois ele dará fim repentino a todos os que vivem na terra."
 
-***
 
-[[Sofonias]] | [[Sof 2|Sofonias 2 →]]

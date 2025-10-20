@@ -1,8 +1,6 @@
 # Atos 20
 
-[[Ats 19|← Atos 19]] | [[Atos]] | [[Ats 21|Atos 21 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Todos choraram muito e, abraçando-o, o beijavam.
 ###### 38 
 O que mais os entristeceu foi a declaração de que nunca mais veriam a sua face. Então o acompanharam até o navio.
 
-***
 
-[[Ats 19|← Atos 19]] | [[Atos]] | [[Ats 21|Atos 21 →]]

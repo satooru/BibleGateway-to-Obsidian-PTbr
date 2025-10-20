@@ -1,8 +1,6 @@
 # Números 16
 
-[[Num 15|← Números 15]] | [[Números]] | [[Num 17|Números 17 →]]
 
-***
 
 
 ###### 1 
@@ -155,6 +153,4 @@ Foram catorze mil e setecentos os que morreram daquela praga, além dos que havi
 ###### 50 
 Então Arão voltou a Moisés, à entrada da Tenda do Encontro, pois a praga já havia cessado.
 
-***
 
-[[Num 15|← Números 15]] | [[Números]] | [[Num 17|Números 17 →]]

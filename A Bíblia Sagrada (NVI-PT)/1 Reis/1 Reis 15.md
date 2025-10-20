@@ -1,8 +1,6 @@
 # 1 Reis 15
 
-[[1 Reis 14|← 1 Reis 14]] | [[1 Reis]] | [[1 Reis 16|1 Reis 16 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ No terceiro ano do reinado de Asa, rei de Judá, Baasa, filho de Aías, tornou-s
 ###### 34 
 Fez o que o Senhor reprova, andando nos caminhos de Jeroboão e nos pecados que ele tinha levado Israel a cometer.
 
-***
 
-[[1 Reis 14|← 1 Reis 14]] | [[1 Reis]] | [[1 Reis 16|1 Reis 16 →]]

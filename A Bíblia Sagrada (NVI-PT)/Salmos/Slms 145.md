@@ -1,8 +1,6 @@
 # Salmos 145
 
-[[Slms 144|← Salmos 144]] | [[Salmos]] | [[Slms 146|Salmos 146 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ O Senhor cuida de todos os que o amam, mas a todos os ímpios destruirá.
 ###### 21 
 Com meus lábios louvarei o Senhor. Que todo ser vivo bendiga o seu santo nome para todo o sempre!
 
-***
 
-[[Slms 144|← Salmos 144]] | [[Salmos]] | [[Slms 146|Salmos 146 →]]

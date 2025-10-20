@@ -1,8 +1,6 @@
 # Apocalipse 4
 
-[[Apo 3|← Apocalipse 3]] | [[Apocalipse]] | [[Apo 5|Apocalipse 5 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ os vinte e quatro anciãos se prostram diante daquele que está assentado no tro
 ###### 11 
 "Tu, Senhor e Deus nosso, és digno de receber a glória, a honra e o poder, porque criaste todas as coisas, e por tua vontade elas existem e foram criadas".
 
-***
 
-[[Apo 3|← Apocalipse 3]] | [[Apocalipse]] | [[Apo 5|Apocalipse 5 →]]

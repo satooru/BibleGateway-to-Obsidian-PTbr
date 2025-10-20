@@ -1,8 +1,6 @@
 # Atos 12
 
-[[Ats 11|← Atos 11]] | [[Atos]] | [[Ats 13|Atos 13 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Entretanto, a palavra de Deus continuava a crescer e a espalhar-se.
 ###### 25 
 Tendo terminado sua missão, Barnabé e Saulo voltaram de Jerusalém, levando consigo João, também chamado Marcos.
 
-***
 
-[[Ats 11|← Atos 11]] | [[Atos]] | [[Ats 13|Atos 13 →]]

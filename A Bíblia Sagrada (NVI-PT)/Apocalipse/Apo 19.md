@@ -1,8 +1,6 @@
 # Apocalipse 19
 
-[[Apo 18|← Apocalipse 18]] | [[Apocalipse]] | [[Apo 20|Apocalipse 20 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Mas a besta foi presa, e com ela o falso profeta que havia realizado os sinais m
 ###### 21 
 Os demais foram mortos com a espada que saía da boca daquele que está montado no cavalo. E todas as aves se fartaram com a carne deles.
 
-***
 
-[[Apo 18|← Apocalipse 18]] | [[Apocalipse]] | [[Apo 20|Apocalipse 20 →]]

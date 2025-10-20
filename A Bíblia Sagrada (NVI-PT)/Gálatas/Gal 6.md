@@ -1,8 +1,6 @@
 # Gálatas 6
 
-[[Gal 5|← Gálatas 5]] | [[Gálatas]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Sem mais, que ninguém me perturbe, pois trago em meu corpo as marcas de Jesus.
 ###### 18 
 Irmãos, que a graça de nosso Senhor Jesus Cristo seja com o espírito de vocês. Amém.
 
-***
 
-[[Gal 5|← Gálatas 5]] | [[Gálatas]]

@@ -1,8 +1,6 @@
 # Atos 10
 
-[[Ats 9|← Atos 9]] | [[Atos]] | [[Ats 11|Atos 11 →]]
 
-***
 
 
 ###### 1 
@@ -149,6 +147,4 @@ pois os ouviam falando em línguas e exaltando a Deus. A seguir Pedro disse:
 ###### 48 
 Então ordenou que fossem batizados em nome de Jesus Cristo. Depois pediram a Pedro que ficasse com eles alguns dias.
 
-***
 
-[[Ats 9|← Atos 9]] | [[Atos]] | [[Ats 11|Atos 11 →]]

@@ -1,8 +1,6 @@
 # 1 Reis 2
 
-[[1 Reis 1|← 1 Reis 1]] | [[1 Reis]] | [[1 Reis 3|1 Reis 3 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Mas o rei Salomão será abençoado, e o trono de Davi será estabelecido perant
 ###### 46 
 Então o rei deu ordem a Benaia, filho de Joiada, e este atacou Simei e o matou. Assim o reino ficou bem estabelecido nas mãos de Salomão.
 
-***
 
-[[1 Reis 1|← 1 Reis 1]] | [[1 Reis]] | [[1 Reis 3|1 Reis 3 →]]

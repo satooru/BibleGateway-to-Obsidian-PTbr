@@ -1,8 +1,6 @@
 # Salmos 103
 
-[[Slms 102|← Salmos 102]] | [[Salmos]] | [[Slms 104|Salmos 104 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Bendigam o Senhor todos os seus exércitos, vocês, seus servos, que cumprem a s
 ###### 22 
 Bendigam o Senhor todas as suas obras em todos os lugares do seu domínio. Bendiga o Senhor a minha alma!
 
-***
 
-[[Slms 102|← Salmos 102]] | [[Salmos]] | [[Slms 104|Salmos 104 →]]

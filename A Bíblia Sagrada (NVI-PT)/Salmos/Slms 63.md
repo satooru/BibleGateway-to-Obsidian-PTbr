@@ -1,8 +1,6 @@
 # Salmos 63
 
-[[Slms 62|← Salmos 62]] | [[Salmos]] | [[Slms 64|Salmos 64 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Serão entregues à espada e devorados por chacais.
 ###### 11 
 Mas o rei se alegrará em Deus; todos os que juram pelo nome de Deus o louvarão, mas as bocas dos mentirosos serão tapadas.
 
-***
 
-[[Slms 62|← Salmos 62]] | [[Salmos]] | [[Slms 64|Salmos 64 →]]

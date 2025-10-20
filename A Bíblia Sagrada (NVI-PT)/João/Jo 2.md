@@ -1,8 +1,6 @@
 # João 2
 
-[[Jo 1|← João 1]] | [[João]] | [[Jo 3|João 3 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Mas Jesus não se confiava a eles, pois conhecia a todos.
 ###### 25 
 Não precisava que ninguém lhe desse testemunho a respeito do homem, pois ele bem sabia o que havia no homem.
 
-***
 
-[[Jo 1|← João 1]] | [[João]] | [[Jo 3|João 3 →]]

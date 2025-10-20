@@ -1,8 +1,6 @@
 # Atos 8
 
-[[Ats 7|← Atos 7]] | [[Atos]] | [[Ats 9|Atos 9 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Quando saíram da água, o Espírito do Senhor arrebatou Filipe repentinamente. 
 ###### 40 
 Filipe, porém, apareceu em Azoto e, indo para Cesaréia, pregava o evangelho em todas as cidades pelas quais passava.
 
-***
 
-[[Ats 7|← Atos 7]] | [[Atos]] | [[Ats 9|Atos 9 →]]

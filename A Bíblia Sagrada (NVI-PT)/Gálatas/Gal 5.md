@@ -1,8 +1,6 @@
 # Gálatas 5
 
-[[Gal 4|← Gálatas 4]] | [[Gálatas]] | [[Gal 6|Gálatas 6 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Se vivemos pelo Espírito, andemos também pelo Espírito.
 ###### 26 
 Não sejamos presunçosos, provocando uns aos outros e tendo inveja uns dos outros.
 
-***
 
-[[Gal 4|← Gálatas 4]] | [[Gálatas]] | [[Gal 6|Gálatas 6 →]]

@@ -1,8 +1,6 @@
 # Salmos 33
 
-[[Slms 32|← Salmos 32]] | [[Salmos]] | [[Slms 34|Salmos 34 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Nele se alegra o nosso coração, pois confiamos no seu santo nome.
 ###### 22 
 Esteja sobre nós o teu amor, Senhor, como está em ti a nossa esperança.
 
-***
 
-[[Slms 32|← Salmos 32]] | [[Salmos]] | [[Slms 34|Salmos 34 →]]

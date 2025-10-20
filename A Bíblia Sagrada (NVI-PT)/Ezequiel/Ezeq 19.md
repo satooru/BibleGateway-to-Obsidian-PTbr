@@ -1,8 +1,6 @@
 # Ezequiel 19
 
-[[Ezeq 18|← Ezequiel 18]] | [[Ezequiel]] | [[Ezeq 20|Ezequiel 20 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Agora está plantada no deserto, numa terra seca e sedenta.
 ###### 14 
 O fogo espalhou-se de um dos seus ramos principais e consumiu toda a ramagem. Nela não resta nenhum ramo forte que seja próprio para o cetro de um governante. Esse é um lamento e como lamento deverá ser empregado".
 
-***
 
-[[Ezeq 18|← Ezequiel 18]] | [[Ezequiel]] | [[Ezeq 20|Ezequiel 20 →]]

@@ -1,8 +1,6 @@
 # Deuteronômio 30
 
-[[Deut 29|← Deuteronômio 29]] | [[Deuteronômio]] | [[Deut 31|Deuteronômio 31 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ eu hoje lhes declaro que, sem dúvida, vocês serão destruídos. Vocês não vi
 ###### 20 
 e para que vocês amem o Senhor, o seu Deus, ouçam a sua voz e se apeguem firmemente a ele. Pois o Senhor é a sua vida, e ele lhes dará muitos anos na terra que jurou dar aos seus antepassados, Abraão, Isaque e Jacó".
 
-***
 
-[[Deut 29|← Deuteronômio 29]] | [[Deuteronômio]] | [[Deut 31|Deuteronômio 31 →]]

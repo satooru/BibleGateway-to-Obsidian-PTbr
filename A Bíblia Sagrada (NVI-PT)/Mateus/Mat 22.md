@@ -1,8 +1,6 @@
 # Mateus 22
 
-[[Mat 21|← Mateus 21]] | [[Mateus]] | [[Mat 23|Mateus 23 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Se, pois, Davi o chama 'Senhor', como pode ser ele seu filho?"
 ###### 46 
 Ninguém conseguia responder-lhe uma palavra; e daquele dia em diante, ninguém jamais se atreveu a lhe fazer perguntas.
 
-***
 
-[[Mat 21|← Mateus 21]] | [[Mateus]] | [[Mat 23|Mateus 23 →]]

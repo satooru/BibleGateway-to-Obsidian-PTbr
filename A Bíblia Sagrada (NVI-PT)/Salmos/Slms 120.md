@@ -1,8 +1,6 @@
 # Salmos 120
 
-[[Slms 119|← Salmos 119]] | [[Salmos]] | [[Slms 121|Salmos 121 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Tenho vivido tempo demais entre os que odeiam a paz.
 ###### 7 
 Sou um homem de paz; mas, ainda que eu fale de paz, eles só falam de guerra.
 
-***
 
-[[Slms 119|← Salmos 119]] | [[Salmos]] | [[Slms 121|Salmos 121 →]]

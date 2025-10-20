@@ -1,8 +1,6 @@
 # Provérbios 18
 
-[[Prov 17|← Provérbios 17]] | [[Provérbios]] | [[Prov 19|Provérbios 19 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ O pobre implora misericórdia, mas o rico responde com aspereza.
 ###### 24 
 Quem tem muitos amigos pode chegar à ruína, mas existe amigo mais apegado que um irmão.
 
-***
 
-[[Prov 17|← Provérbios 17]] | [[Provérbios]] | [[Prov 19|Provérbios 19 →]]

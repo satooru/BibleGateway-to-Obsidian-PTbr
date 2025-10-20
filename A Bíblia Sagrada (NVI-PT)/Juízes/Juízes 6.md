@@ -1,8 +1,6 @@
 # Juízes 6
 
-[[Juízes 5|← Juízes 5]] | [[Juízes]] | [[Juízes 7|Juízes 7 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Disse ainda Gideão a Deus: "Não se acenda a tua ira contra mim. Deixa-me fazer
 ###### 40 
 E Deus assim fez naquela noite. Somente a lã estava seca; o chão estava todo coberto de orvalho.
 
-***
 
-[[Juízes 5|← Juízes 5]] | [[Juízes]] | [[Juízes 7|Juízes 7 →]]

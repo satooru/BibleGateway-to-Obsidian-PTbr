@@ -1,8 +1,6 @@
 # Levítico 17
 
-[[Lev 16|← Levítico 16]] | [[Levítico]] | [[Lev 18|Levítico 18 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ porque a vida de toda carne é o seu sangue. Por isso eu disse aos israelitas: V
 ###### 16 
 Mas, se não lavar suas roupas nem se banhar, sofrerá as conseqüências da sua iniqüidade".
 
-***
 
-[[Lev 16|← Levítico 16]] | [[Levítico]] | [[Lev 18|Levítico 18 →]]

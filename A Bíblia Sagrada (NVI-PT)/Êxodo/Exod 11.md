@@ -1,8 +1,6 @@
 # Êxodo 11
 
-[[Exod 10|← Êxodo 10]] | [[Êxodo]] | [[Exod 12|Êxodo 12 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ O Senhor tinha dito a Moisés: "O faraó não lhes dará ouvidos, a fim de que o
 ###### 10 
 Moisés e Arão realizaram todos esses prodígios diante do faraó, mas o Senhor lhe endureceu o coração, e ele não quis deixar os israelitas saírem do país.
 
-***
 
-[[Exod 10|← Êxodo 10]] | [[Êxodo]] | [[Exod 12|Êxodo 12 →]]

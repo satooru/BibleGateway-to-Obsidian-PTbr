@@ -1,8 +1,6 @@
 # Números 20
 
-[[Num 19|← Números 19]] | [[Números]] | [[Num 21|Números 21 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Moisés tirou as vestes de Arão e as colocou em seu filho Eleazar. E Arão morr
 ###### 29 
 e, quando toda a comunidade soube que Arão tinha morrido, toda a nação de Israel pranteou por ele durante trinta dias.
 
-***
 
-[[Num 19|← Números 19]] | [[Números]] | [[Num 21|Números 21 →]]

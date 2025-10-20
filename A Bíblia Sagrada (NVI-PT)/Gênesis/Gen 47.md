@@ -1,8 +1,6 @@
 # Gênesis 47
 
-[[Gen 46|← Gênesis 46]] | [[Gênesis]] | [[Gen 48|Gênesis 48 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Quando eu descansar com meus pais, leve-me daqui do Egito e sepulte-me junto a e
 ###### 31 
 Mas Jacó insistiu: "Jure-me". E José lhe jurou, e Israel curvou-se apoiado em seu bordão.
 
-***
 
-[[Gen 46|← Gênesis 46]] | [[Gênesis]] | [[Gen 48|Gênesis 48 →]]

@@ -1,8 +1,6 @@
 # 1 Samuel 2
 
-[[1 Sam 1|← 1 Samuel 1]] | [[1 Samuel]] | [[1 Sam 3|1 Samuel 3 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Levantarei para mim um sacerdote fiel, que agirá de acordo com o meu coração 
 ###### 36 
 Então todo o que restar da sua família virá e se prostrará perante ele, para obter uma moeda de prata e um pedaço de pão. E lhe implorará que o ponha em alguma função sacerdotal, para ter o que comer'".
 
-***
 
-[[1 Sam 1|← 1 Samuel 1]] | [[1 Samuel]] | [[1 Sam 3|1 Samuel 3 →]]

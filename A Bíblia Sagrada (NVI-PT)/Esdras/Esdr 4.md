@@ -1,8 +1,6 @@
 # Esdras 4
 
-[[Esdr 3|← Esdras 3]] | [[Esdras]] | [[Esdr 5|Esdras 5 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Lida a cópia da carta do rei Artaxerxes para Reum, para o secretário Sinsai e 
 ###### 24 
 Assim a obra do templo de Deus em Jerusalém foi interrompida, e ficou parada até o segundo ano do reinado de Dario, rei da Pérsia.
 
-***
 
-[[Esdr 3|← Esdras 3]] | [[Esdras]] | [[Esdr 5|Esdras 5 →]]

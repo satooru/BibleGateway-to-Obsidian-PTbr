@@ -1,8 +1,6 @@
 # Isaías 56
 
-[[Isa 55|← Isaías 55]] | [[Isaías]] | [[Isa 57|Isaías 57 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ São cães devoradores, insaciáveis. São pastores sem entendimento; todos segu
 ###### 12 
 "Venham", cada um grita, "tragam-me vinho! Bebamos nossa dose de bebida fermentada, que amanhã será como hoje, e até muito melhor!"
 
-***
 
-[[Isa 55|← Isaías 55]] | [[Isaías]] | [[Isa 57|Isaías 57 →]]

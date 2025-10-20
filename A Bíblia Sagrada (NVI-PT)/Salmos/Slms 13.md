@@ -1,8 +1,6 @@
 # Salmos 13
 
-[[Slms 12|← Salmos 12]] | [[Salmos]] | [[Slms 14|Salmos 14 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Eu, porém, confio em teu amor; o meu coração exulta em tua salvação.
 ###### 6 
 Quero cantar ao Senhor pelo bem que me tem feito.
 
-***
 
-[[Slms 12|← Salmos 12]] | [[Salmos]] | [[Slms 14|Salmos 14 →]]

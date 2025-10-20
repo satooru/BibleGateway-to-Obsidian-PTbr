@@ -1,8 +1,6 @@
 # Salmos 34
 
-[[Slms 33|← Salmos 33]] | [[Salmos]] | [[Slms 35|Salmos 35 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ A desgraça matará os ímpios; os que odeiam o justo serão condenados.
 ###### 22 
 O Senhor redime a vida dos seus servos; ninguém que nele se refugia será condenado.
 
-***
 
-[[Slms 33|← Salmos 33]] | [[Salmos]] | [[Slms 35|Salmos 35 →]]

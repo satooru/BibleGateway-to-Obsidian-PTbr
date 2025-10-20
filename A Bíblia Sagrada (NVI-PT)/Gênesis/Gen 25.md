@@ -1,8 +1,6 @@
 # Gênesis 25
 
-[[Gen 24|← Gênesis 24]] | [[Gênesis]] | [[Gen 26|Gênesis 26 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Jacó, porém, insistiu: "Jure primeiro". Ele fez um juramento, vendendo o seu d
 ###### 34 
 Então Jacó serviu a Esaú pão com ensopado de lentilhas. Ele comeu e bebeu, levantou-se e se foi. Assim Esaú desprezou o seu direito de filho mais velho.
 
-***
 
-[[Gen 24|← Gênesis 24]] | [[Gênesis]] | [[Gen 26|Gênesis 26 →]]

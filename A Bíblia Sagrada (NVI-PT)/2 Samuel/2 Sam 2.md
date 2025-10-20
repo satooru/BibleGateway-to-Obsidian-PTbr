@@ -1,8 +1,6 @@
 # 2 Samuel 2
 
-[[2 Sam 1|← 2 Samuel 1]] | [[2 Samuel]] | [[2 Sam 3|2 Samuel 3 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Mas os soldados de Davi tinham matado trezentos e sessenta benjamitas que estava
 ###### 32 
 Levaram Asael e o sepultaram no túmulo de seu pai, em Belém. Depois disso, Joabe e seus soldados marcharam durante toda a noite e chegaram a Hebrom ao amanhecer.
 
-***
 
-[[2 Sam 1|← 2 Samuel 1]] | [[2 Samuel]] | [[2 Sam 3|2 Samuel 3 →]]

@@ -1,8 +1,6 @@
 # Zacarias 8
 
-[[Zac 7|← Zacarias 7]] | [[Zacarias]] | [[Zac 9|Zacarias 9 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ E muitos povos e nações poderosas virão buscar o Senhor dos Exércitos em Jer
 ###### 23 
 Assim diz o Senhor dos Exércitos: "Naqueles dias, dez homens de todas as línguas e nações agarrarão firmemente a barra das vestes de um judeu e dirão: 'Nós vamos com você porque ouvimos dizer que Deus está com o seu povo".
 
-***
 
-[[Zac 7|← Zacarias 7]] | [[Zacarias]] | [[Zac 9|Zacarias 9 →]]

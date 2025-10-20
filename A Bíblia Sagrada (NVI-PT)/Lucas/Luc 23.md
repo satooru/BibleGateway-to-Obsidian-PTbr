@@ -1,8 +1,6 @@
 # Lucas 23
 
-[[Luc 22|← Lucas 22]] | [[Lucas]] | [[Luc 24|Lucas 24 →]]
 
-***
 
 
 ###### 1 
@@ -173,6 +171,4 @@ As mulheres que haviam acompanhado Jesus desde a Galiléia, seguiram José, e vi
 ###### 56 
 Em seguida, foram para casa e prepararam perfumes e especiarias aromáticas. E descansaram no sábado, em obediência ao mandamento.
 
-***
 
-[[Luc 22|← Lucas 22]] | [[Lucas]] | [[Luc 24|Lucas 24 →]]

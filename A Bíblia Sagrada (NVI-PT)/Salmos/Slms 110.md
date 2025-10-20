@@ -1,8 +1,6 @@
 # Salmos 110
 
-[[Slms 109|← Salmos 109]] | [[Salmos]] | [[Slms 111|Salmos 111 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Julgará as nações, amontoando os mortos e esmagando governantes em toda a ext
 ###### 7 
 No caminho beberá de um ribeiro, e então erguerá a cabeça.
 
-***
 
-[[Slms 109|← Salmos 109]] | [[Salmos]] | [[Slms 111|Salmos 111 →]]

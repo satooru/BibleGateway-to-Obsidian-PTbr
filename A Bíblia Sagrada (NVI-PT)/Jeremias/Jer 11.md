@@ -1,8 +1,6 @@
 # Jeremias 11
 
-[[Jer 10|← Jeremias 10]] | [[Jeremias]] | [[Jer 12|Jeremias 12 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ assim diz o Senhor dos Exércitos: "Eu os castigarei. Seus jovens morrerão à e
 ###### 23 
 Nem mesmo um remanescente lhes restará, porque trarei a desgraça sobre os homens de Anatote no ano do seu castigo".
 
-***
 
-[[Jer 10|← Jeremias 10]] | [[Jeremias]] | [[Jer 12|Jeremias 12 →]]

@@ -1,8 +1,6 @@
 # Lucas 10
 
-[[Luc 9|← Lucas 9]] | [[Lucas]] | [[Luc 11|Lucas 11 →]]
 
-***
 
 
 ###### 1 
@@ -131,6 +129,4 @@ Respondeu o Senhor: "Marta! Marta! Você está preocupada e inquieta com muitas 
 ###### 42 
 todavia apenas uma é necessária. Maria escolheu a boa parte, e esta não lhe será tirada".
 
-***
 
-[[Luc 9|← Lucas 9]] | [[Lucas]] | [[Luc 11|Lucas 11 →]]

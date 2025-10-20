@@ -1,8 +1,6 @@
 # 2 Coríntios 4
 
-[[2 Cor 3|← 2 Coríntios 3]] | [[2 Coríntios]] | [[2 Cor 5|2 Coríntios 5 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ pois os nossos sofrimentos leves e momentâneos estão produzindo para nós uma 
 ###### 18 
 Assim, fixamos os olhos, não naquilo que se vê, mas no que não se vê, pois o que se vê é transitório, mas o que não se vê é eterno.
 
-***
 
-[[2 Cor 3|← 2 Coríntios 3]] | [[2 Coríntios]] | [[2 Cor 5|2 Coríntios 5 →]]

@@ -1,8 +1,6 @@
 # Oseias 6
 
-[[Ose 5|← Oseias 5]] | [[Oseias]] | [[Ose 7|Oseias 7 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Vi uma coisa terrível na terra de Israel. Ali Efraim se prostitui, e Israel est
 ###### 11 
 "Também para você, Judá, foi determinada uma colheita para quando eu trouxer de volta o meu povo.
 
-***
 
-[[Ose 5|← Oseias 5]] | [[Oseias]] | [[Ose 7|Oseias 7 →]]

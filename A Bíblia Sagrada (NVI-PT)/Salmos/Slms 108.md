@@ -1,8 +1,6 @@
 # Salmos 108
 
-[[Slms 107|← Salmos 107]] | [[Salmos]] | [[Slms 109|Salmos 109 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Dá-nos ajuda contra os adversários, pois inútil é o socorro do homem.
 ###### 13 
 Com Deus conquistaremos a vitória, e ele pisará os nossos adversários.
 
-***
 
-[[Slms 107|← Salmos 107]] | [[Salmos]] | [[Slms 109|Salmos 109 →]]

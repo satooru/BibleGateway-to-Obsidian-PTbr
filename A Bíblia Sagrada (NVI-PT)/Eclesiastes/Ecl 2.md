@@ -1,8 +1,6 @@
 # Eclesiastes 2
 
-[[Ecl 1|← Eclesiastes 1]] | [[Eclesiastes]] | [[Ecl 3|Eclesiastes 3 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ E quem aproveitou melhor as comidas e os prazeres do que eu?
 ###### 26 
 Ao homem que o agrada, Deus dá sabedoria, conhecimento e felicidade. Quanto ao pecador, Deus o encarrega de ajuntar e armazenar riquezas para entregá-las a quem o agrada. Isso também é inútil, é correr atrás do vento.
 
-***
 
-[[Ecl 1|← Eclesiastes 1]] | [[Eclesiastes]] | [[Ecl 3|Eclesiastes 3 →]]

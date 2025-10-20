@@ -1,8 +1,6 @@
 # Amós 2
 
-[[Amós 1|← Amós 1]] | [[Amós]] | [[Amós 3|Amós 3 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ O arqueiro não manterá a sua posição, o que corre não se livrará, e o cava
 ###### 16 
 Até mesmo os guerreiros mais corajosos fugirão nus naquele dia", declara o Senhor.
 
-***
 
-[[Amós 1|← Amós 1]] | [[Amós]] | [[Amós 3|Amós 3 →]]

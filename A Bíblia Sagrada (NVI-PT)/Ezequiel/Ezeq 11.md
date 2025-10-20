@@ -1,8 +1,6 @@
 # Ezequiel 11
 
-[[Ezeq 10|← Ezequiel 10]] | [[Ezequiel]] | [[Ezeq 12|Ezequiel 12 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Então o Espírito de Deus ergueu-me e em visão levou-me aos que estavam exilad
 ###### 25 
 e contei aos exilados tudo o que o Senhor tinha me mostrado.
 
-***
 
-[[Ezeq 10|← Ezequiel 10]] | [[Ezequiel]] | [[Ezeq 12|Ezequiel 12 →]]

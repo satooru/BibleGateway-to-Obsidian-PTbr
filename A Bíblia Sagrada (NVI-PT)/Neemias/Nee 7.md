@@ -1,8 +1,6 @@
 # Neemias 7
 
-[[Nee 6|← Neemias 6]] | [[Neemias]] | [[Nee 8|Neemias 8 →]]
 
-***
 
 
 ###### 1 
@@ -224,6 +222,4 @@ O total dado pelo restante do povo foi de cento e sessenta quilos de ouro, mil e
 ###### 73 
 Os sacerdotes, os levitas, os porteiros, os cantores e os servidores do templo, e também alguns do povo e os demais israelitas, estabeleceram-se em suas próprias cidades.
 
-***
 
-[[Nee 6|← Neemias 6]] | [[Neemias]] | [[Nee 8|Neemias 8 →]]

@@ -1,8 +1,6 @@
 # Miqueias 5
 
-[[Miq 4|← Miqueias 4]] | [[Miqueias]] | [[Miq 6|Miqueias 6 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Desarraigarei do meio de vocês os seus postes sagrados e derrubarei os seus íd
 ###### 15 
 Com ira e indignação me vingarei das nações que não me obedeceram."
 
-***
 
-[[Miq 4|← Miqueias 4]] | [[Miqueias]] | [[Miq 6|Miqueias 6 →]]

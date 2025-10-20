@@ -1,8 +1,6 @@
 # Atos 28
 
-[[Ats 27|← Atos 27]] | [[Atos]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Por dois anos inteiros Paulo permaneceu na casa que havia alugado, e recebia a t
 ###### 31 
 Pregava o Reino de Deus e ensinava a respeito do Senhor Jesus Cristo, abertamente e sem impedimento algum.
 
-***
 
-[[Ats 27|← Atos 27]] | [[Atos]]

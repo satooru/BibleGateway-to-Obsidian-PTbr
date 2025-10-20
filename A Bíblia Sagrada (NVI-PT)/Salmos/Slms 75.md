@@ -1,8 +1,6 @@
 # Salmos 75
 
-[[Slms 74|← Salmos 74]] | [[Salmos]] | [[Slms 76|Salmos 76 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ Quanto a mim, para sempre anunciarei essas coisas; cantarei louvores ao Deus de 
 ###### 10 
 Destruirei o poder de todos os ímpios, mas o poder dos justos aumentará.
 
-***
 
-[[Slms 74|← Salmos 74]] | [[Salmos]] | [[Slms 76|Salmos 76 →]]

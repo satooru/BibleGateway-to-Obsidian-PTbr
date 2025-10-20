@@ -1,8 +1,6 @@
 # 1 Tessalonicenses 5
 
-[[1 Tess 4|← 1 Tessalonicenses 4]] | [[1 Tessalonicenses]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Diante do Senhor, encarrego vocês de lerem esta carta a todos os irmãos.
 ###### 28 
 A graça de nosso Senhor Jesus Cristo seja com vocês.
 
-***
 
-[[1 Tess 4|← 1 Tessalonicenses 4]] | [[1 Tessalonicenses]]

@@ -1,8 +1,6 @@
 # 2 Tessalonicenses 1
 
-[[2 Tessalonicenses]] | [[2 Tess 2|2 Tessalonicenses 2 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Conscientes disso, oramos constantemente por vocês, para que o nosso Deus os fa
 ###### 12 
 Assim o nome de nosso Senhor Jesus será glorificado em vocês, e vocês nele, segundo a graça de nosso Deus e do Senhor Jesus Cristo.
 
-***
 
-[[2 Tessalonicenses]] | [[2 Tess 2|2 Tessalonicenses 2 →]]

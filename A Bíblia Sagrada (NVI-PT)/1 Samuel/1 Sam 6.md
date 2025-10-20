@@ -1,8 +1,6 @@
 # 1 Samuel 6
 
-[[1 Sam 5|← 1 Samuel 5]] | [[1 Samuel]] | [[1 Sam 7|1 Samuel 7 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ e os homens de Bete-Semes perguntaram: "Quem pode permanecer na presença do Sen
 ###### 21 
 Então enviaram mensageiros ao povo de Quiriate-Jearim, dizendo: "Os filisteus devolveram a arca do Senhor. Venham e levem-na para vocês".
 
-***
 
-[[1 Sam 5|← 1 Samuel 5]] | [[1 Samuel]] | [[1 Sam 7|1 Samuel 7 →]]

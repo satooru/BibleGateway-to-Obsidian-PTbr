@@ -1,8 +1,6 @@
 # 2 Timóteo 1
 
-[[2 Timóteo]] | [[2 Tim 2|2 Timóteo 2 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ ao contrário, quando chegou a Roma, procurou-me diligentemente até me encontra
 ###### 18 
 Conceda-lhe o Senhor que, naquele dia, encontre misericórdia da parte do Senhor! Você sabe muito bem quantos serviços ele me prestou em Éfeso.
 
-***
 
-[[2 Timóteo]] | [[2 Tim 2|2 Timóteo 2 →]]

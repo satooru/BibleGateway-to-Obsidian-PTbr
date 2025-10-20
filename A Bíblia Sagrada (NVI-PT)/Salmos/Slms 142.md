@@ -1,8 +1,6 @@
 # Salmos 142
 
-[[Slms 141|← Salmos 141]] | [[Salmos]] | [[Slms 143|Salmos 143 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Dá atenção ao meu clamor, pois estou muito abatido; livra-me dos que me perse
 ###### 7 
 Liberta-me da prisão, e renderei graças ao teu nome. Então os justos se reunirão à minha volta por causa da tua bondade para comigo.
 
-***
 
-[[Slms 141|← Salmos 141]] | [[Salmos]] | [[Slms 143|Salmos 143 →]]

@@ -1,8 +1,6 @@
 # Romanos 7
 
-[[Rom 6|← Romanos 6]] | [[Romanos]] | [[Rom 8|Romanos 8 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Miserável homem que eu sou! Quem me libertará do corpo sujeito a esta morte?
 ###### 25 
 Graças a Deus por Jesus Cristo, nosso Senhor! De modo que, com a mente, eu próprio sou escravo da Lei de Deus; mas, com a carne, da lei do pecado.
 
-***
 
-[[Rom 6|← Romanos 6]] | [[Romanos]] | [[Rom 8|Romanos 8 →]]

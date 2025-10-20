@@ -1,8 +1,6 @@
 # Jeremias 49
 
-[[Jer 48|← Jeremias 48]] | [[Jeremias]] | [[Jer 50|Jeremias 50 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Porei meu trono em Elão e destruirei seu rei e seus líderes", declara o Senhor
 ###### 39 
 "Contudo, restaurarei a sorte de Elão em dias vindouros", declara o Senhor.
 
-***
 
-[[Jer 48|← Jeremias 48]] | [[Jeremias]] | [[Jer 50|Jeremias 50 →]]

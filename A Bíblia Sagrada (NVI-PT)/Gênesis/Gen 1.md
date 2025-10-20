@@ -1,8 +1,6 @@
 # Gênesis 1
 
-[[Gênesis]] | [[Gen 2|Gênesis 2 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ E dou todos os vegetais como alimento a tudo o que tem em si fôlego de vida: a 
 ###### 31 
 E Deus viu tudo o que havia feito, e tudo havia ficado muito bom. Passaram-se a tarde e a manhã; esse foi o sexto dia.
 
-***
 
-[[Gênesis]] | [[Gen 2|Gênesis 2 →]]

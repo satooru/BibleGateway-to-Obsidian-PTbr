@@ -1,8 +1,6 @@
 # Salmos 146
 
-[[Slms 145|← Salmos 145]] | [[Salmos]] | [[Slms 147|Salmos 147 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ O Senhor protege o estrangeiro e sustém o órfão e a viúva, mas frustra o pro
 ###### 10 
 O Senhor reina para sempre! O teu Deus, ó Sião, reina de geração em geração. Aleluia!
 
-***
 
-[[Slms 145|← Salmos 145]] | [[Salmos]] | [[Slms 147|Salmos 147 →]]

@@ -1,8 +1,6 @@
 # 2 Reis 20
 
-[[2 Reis 19|← 2 Reis 19]] | [[2 Reis]] | [[2 Reis 21|2 Reis 21 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Os demais acontecimentos do reinado de Ezequias, todas as suas realizações, in
 ###### 21 
 Ezequias descansou com os seus antepassados, e seu filho Manassés foi o seu sucessor.
 
-***
 
-[[2 Reis 19|← 2 Reis 19]] | [[2 Reis]] | [[2 Reis 21|2 Reis 21 →]]

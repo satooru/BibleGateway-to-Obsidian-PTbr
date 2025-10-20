@@ -1,8 +1,6 @@
 # Salmos 51
 
-[[Slms 50|← Salmos 50]] | [[Salmos]] | [[Slms 52|Salmos 52 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Por tua boa vontade faze Sião prosperar; ergue os muros de Jerusalém.
 ###### 19 
 Então te agradarás dos sacrifícios sinceros, das ofertas queimadas e dos holocaustos; e novilhos serão oferecidos sobre o teu altar.
 
-***
 
-[[Slms 50|← Salmos 50]] | [[Salmos]] | [[Slms 52|Salmos 52 →]]

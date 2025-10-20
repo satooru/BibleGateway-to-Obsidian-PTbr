@@ -1,8 +1,6 @@
 # Esdras 10
 
-[[Esdr 9|← Esdras 9]] | [[Esdras]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ Dentre os descendentes de Nebo: Jeiel, Matitias, Zabade, Zebina, Jadai, Joel e B
 ###### 44 
 Todos esses tinham se casado com mulheres estrangeiras, e alguns deles tiveram filhos dessas mulheres.
 
-***
 
-[[Esdr 9|← Esdras 9]] | [[Esdras]]

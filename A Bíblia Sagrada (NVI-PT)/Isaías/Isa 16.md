@@ -1,8 +1,6 @@
 # Isaías 16
 
-[[Isa 15|← Isaías 15]] | [[Isaías]] | [[Isa 17|Isaías 17 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Essa palavra o Senhor já havia falado acerca de Moabe.
 ###### 14 
 Mas agora o Senhor diz: "Dentro de três anos, e nem um dia mais, o esplendor de Moabe e toda a sua grande população serão desprezados, e os seus sobreviventes serão poucos e fracos".
 
-***
 
-[[Isa 15|← Isaías 15]] | [[Isaías]] | [[Isa 17|Isaías 17 →]]

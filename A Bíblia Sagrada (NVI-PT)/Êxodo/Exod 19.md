@@ -1,8 +1,6 @@
 # Êxodo 19
 
-[[Exod 18|← Êxodo 18]] | [[Êxodo]] | [[Exod 20|Êxodo 20 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ O Senhor respondeu: "Desça e depois torne a subir, acompanhado de Arão. Quanto
 ###### 25 
 Então Moisés desceu e avisou o povo.
 
-***
 
-[[Exod 18|← Êxodo 18]] | [[Êxodo]] | [[Exod 20|Êxodo 20 →]]

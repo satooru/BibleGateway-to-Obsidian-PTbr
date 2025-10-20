@@ -1,8 +1,6 @@
 # Rute 3
 
-[[Rute 2|← Rute 2]] | [[Rute]] | [[Rute 4|Rute 4 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ e acrescentou: "Ele me deu estas seis medidas de cevada, dizendo: 'Não volte pa
 ###### 18 
 Disse então Noemi: "Agora espere, minha filha, até saber o que acontecerá. Sem dúvida aquele homem não descansará enquanto não resolver esta questão hoje mesmo".
 
-***
 
-[[Rute 2|← Rute 2]] | [[Rute]] | [[Rute 4|Rute 4 →]]

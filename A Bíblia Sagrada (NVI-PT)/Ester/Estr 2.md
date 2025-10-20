@@ -1,8 +1,6 @@
 # Ester 2
 
-[[Estr 1|← Ester 1]] | [[Ester]] | [[Estr 3|Ester 3 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Mardoqueu, porém, descobriu o plano e o contou à rainha Ester, que, por sua ve
 ###### 23 
 Depois de investigada a informação e descobrindo-se que era verdadeira, os dois oficiais foram enforcados. Tudo isso foi escrito nos registros históricos, na presença do rei.
 
-***
 
-[[Estr 1|← Ester 1]] | [[Ester]] | [[Estr 3|Ester 3 →]]

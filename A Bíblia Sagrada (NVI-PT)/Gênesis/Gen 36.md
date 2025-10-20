@@ -1,8 +1,6 @@
 # Gênesis 36
 
-[[Gen 35|← Gênesis 35]] | [[Gênesis]] | [[Gen 37|Gênesis 37 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Quenaz, Temã, Mibzar,
 ###### 43 
 Magdiel e Irã. Foram esses os chefes de Edom; cada um deles fixou-se numa região da terra que ocuparam. Os edomitas eram descendentes de Esaú.
 
-***
 
-[[Gen 35|← Gênesis 35]] | [[Gênesis]] | [[Gen 37|Gênesis 37 →]]

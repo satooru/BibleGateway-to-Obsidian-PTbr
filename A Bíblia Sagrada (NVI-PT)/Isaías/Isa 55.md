@@ -1,8 +1,6 @@
 # Isaías 55
 
-[[Isa 54|← Isaías 54]] | [[Isaías]] | [[Isa 56|Isaías 56 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Vocês sairão em júbilo e serão conduzidos em paz; os montes e colinas irromp
 ###### 13 
 No lugar do espinheiro crescerá o pinheiro, e em vez de roseiras bravas crescerá a murta. Isso resultará em renome para o Senhor, para sinal eterno, que não será destruído."
 
-***
 
-[[Isa 54|← Isaías 54]] | [[Isaías]] | [[Isa 56|Isaías 56 →]]

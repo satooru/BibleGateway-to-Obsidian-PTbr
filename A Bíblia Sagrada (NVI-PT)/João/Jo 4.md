@@ -1,8 +1,6 @@
 # João 4
 
-[[Jo 3|← João 3]] | [[João]] | [[Jo 5|João 5 →]]
 
-***
 
 
 ###### 1 
@@ -167,6 +165,4 @@ Então o pai constatou que aquela fora exatamente a hora em que Jesus lhe disser
 ###### 54 
 Esse foi o segundo sinal miraculoso que Jesus realizou, depois que veio da Judéia para a Galiléia.
 
-***
 
-[[Jo 3|← João 3]] | [[João]] | [[Jo 5|João 5 →]]

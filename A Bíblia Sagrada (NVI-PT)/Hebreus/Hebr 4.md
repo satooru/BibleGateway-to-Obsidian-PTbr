@@ -1,8 +1,6 @@
 # Hebreus 4
 
-[[Hebr 3|← Hebreus 3]] | [[Hebreus]] | [[Hebr 5|Hebreus 5 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ pois não temos um sumo sacerdote que não possa compadecer-se das nossas fraque
 ###### 16 
 Assim, aproximemo-nos do trono da graça com toda a confiança, a fim de recebermos misericórdia e encontrarmos graça que nos ajude no momento da necessidade.
 
-***
 
-[[Hebr 3|← Hebreus 3]] | [[Hebreus]] | [[Hebr 5|Hebreus 5 →]]

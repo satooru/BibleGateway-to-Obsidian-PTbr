@@ -1,8 +1,6 @@
 # Josué 3
 
-[[Josué 2|← Josué 2]] | [[Josué]] | [[Josué 4|Josué 4 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ a correnteza que descia parou de correr e formou uma muralha a grande distância
 ###### 17 
 Os sacerdotes que carregavam a arca da aliança do Senhor ficaram parados em terra seca no meio do Jordão, enquanto todo o Israel passava, até que toda a nação o atravessou pisando em terra seca.
 
-***
 
-[[Josué 2|← Josué 2]] | [[Josué]] | [[Josué 4|Josué 4 →]]

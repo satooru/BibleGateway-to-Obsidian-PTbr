@@ -1,8 +1,6 @@
 # Marcos 16
 
-[[Mar 15|← Marcos 15]] | [[Marcos]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Depois de lhes ter falado, o Senhor Jesus foi elevado aos céus e assentou-se à
 ###### 20 
 Então, os discípulos saíram e pregaram por toda parte; e o Senhor cooperava com eles, confirmando-lhes a palavra com os sinais que a acompanhavam.
 
-***
 
-[[Mar 15|← Marcos 15]] | [[Marcos]]

@@ -1,8 +1,6 @@
 # 1 Tessalonicenses 1
 
-[[1 Tessalonicenses]] | [[1 Tess 2|1 Tessalonicenses 2 →]]
 
-***
 
 
 ###### 1 
@@ -35,6 +33,4 @@ pois eles mesmos relatam de que maneira vocês nos receberam, e como se voltaram
 ###### 10 
 e esperar dos céus seu Filho, a quem ressuscitou dos mortos: Jesus, que nos livra da ira que há de vir.
 
-***
 
-[[1 Tessalonicenses]] | [[1 Tess 2|1 Tessalonicenses 2 →]]

@@ -1,8 +1,6 @@
 # Hebreus 8
 
-[[Hebr 7|← Hebreus 7]] | [[Hebreus]] | [[Hebr 9|Hebreus 9 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Porque eu lhes perdoarei a maldade e não me lembrarei mais dos seus pecados".
 ###### 13 
 Chamando "nova" esta aliança, ele tornou antiquada a primeira; e o que se torna antiquado e envelhecido está a ponto de desaparecer.
 
-***
 
-[[Hebr 7|← Hebreus 7]] | [[Hebreus]] | [[Hebr 9|Hebreus 9 →]]

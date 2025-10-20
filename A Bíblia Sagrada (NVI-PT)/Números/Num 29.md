@@ -1,8 +1,6 @@
 # Números 29
 
-[[Num 28|← Números 28]] | [[Números]] | [[Num 30|Números 30 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Ofereçam também um bode como sacrifício pelo pecado, além do holocausto diá
 ###### 40 
 E Moisés comunicou aos israelitas tudo o que o Senhor lhe tinha ordenado.
 
-***
 
-[[Num 28|← Números 28]] | [[Números]] | [[Num 30|Números 30 →]]

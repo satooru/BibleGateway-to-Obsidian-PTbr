@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 5
 
-[[Cant 4|← Cântico dos Cânticos 4]] | [[Cântico dos Cânticos]] | [[Cant 6|Cântico dos Cânticos 6 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Suas pernas são colunas de mármore firmadas em bases de ouro puro. Sua aparên
 ###### 16 
 Sua boca é a própria doçura; ele é mui desejável. Esse é o meu amado, esse é o meu querido, ó mulheres de Jerusalém.
 
-***
 
-[[Cant 4|← Cântico dos Cânticos 4]] | [[Cântico dos Cânticos]] | [[Cant 6|Cântico dos Cânticos 6 →]]

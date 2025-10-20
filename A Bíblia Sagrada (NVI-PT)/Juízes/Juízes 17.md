@@ -1,8 +1,6 @@
 # Juízes 17
 
-[[Juízes 16|← Juízes 16]] | [[Juízes]] | [[Juízes 18|Juízes 18 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Mica acolheu o levita, e o jovem se tornou seu sacerdote, e ficou morando em sua
 ###### 13 
 E Mica disse: "Agora sei que o Senhor me tratará com bondade, pois esse levita se tornou meu sacerdote".
 
-***
 
-[[Juízes 16|← Juízes 16]] | [[Juízes]] | [[Juízes 18|Juízes 18 →]]

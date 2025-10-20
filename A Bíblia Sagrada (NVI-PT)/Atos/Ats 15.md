@@ -1,8 +1,6 @@
 # Atos 15
 
-[[Ats 14|← Atos 14]] | [[Atos]] | [[Ats 16|Atos 16 →]]
 
-***
 
 
 ###### 1 
@@ -128,6 +126,4 @@ mas Paulo escolheu Silas e partiu, encomendado pelos irmãos à graça do Senhor
 ###### 41 
 Passou, então, pela Síria e pela Cilícia, fortalecendo as igrejas.
 
-***
 
-[[Ats 14|← Atos 14]] | [[Atos]] | [[Ats 16|Atos 16 →]]

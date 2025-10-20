@@ -1,8 +1,6 @@
 # Colossenses 3
 
-[[Col 2|← Colossenses 2]] | [[Colossenses]] | [[Col 4|Colossenses 4 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ sabendo que receberão do Senhor a recompensa da herança. É a Cristo, o Senhor
 ###### 25 
 Quem cometer injustiça receberá de volta injustiça, e não haverá exceção para ninguém.
 
-***
 
-[[Col 2|← Colossenses 2]] | [[Colossenses]] | [[Col 4|Colossenses 4 →]]

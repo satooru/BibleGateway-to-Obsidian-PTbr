@@ -1,8 +1,6 @@
 # Salmos 59
 
-[[Slms 58|← Salmos 58]] | [[Salmos]] | [[Slms 60|Salmos 60 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Mas eu cantarei louvores à tua força; de manhã louvarei a tua fidelidade, poi
 ###### 17 
 Ó minha força, canto louvores a ti; tu és, ó Deus, o meu alto refúgio, o Deus que me ama.
 
-***
 
-[[Slms 58|← Salmos 58]] | [[Salmos]] | [[Slms 60|Salmos 60 →]]

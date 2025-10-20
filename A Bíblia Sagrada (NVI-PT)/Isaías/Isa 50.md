@@ -1,8 +1,6 @@
 # Isaías 50
 
-[[Isa 49|← Isaías 49]] | [[Isaías]] | [[Isa 51|Isaías 51 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Quem entre vocês teme o Senhor e obedece à palavra de seu servo? Que aquele qu
 ###### 11 
 Mas agora, todos vocês que acendem fogo e fornecem a si mesmos tochas acesas, vão, andem na luz de seus fogos e das tochas que vocês acenderam. Vejam o que receberão da minha mão: vocês se deitarão atormentados.
 
-***
 
-[[Isa 49|← Isaías 49]] | [[Isaías]] | [[Isa 51|Isaías 51 →]]

@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 3
 
-[[Cant 2|← Cântico dos Cânticos 2]] | [[Cântico dos Cânticos]] | [[Cant 4|Cântico dos Cânticos 4 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Suas traves ele fez de prata, seu teto, de ouro. Seu banco foi estofado em púrp
 ###### 11 
 Mulheres de Sião, saiam! Venham ver o rei Salomão! Ele está usando a coroa, a coroa que sua mãe lhe colocou no dia do seu casamento, no dia em que o seu coração se alegrou.
 
-***
 
-[[Cant 2|← Cântico dos Cânticos 2]] | [[Cântico dos Cânticos]] | [[Cant 4|Cântico dos Cânticos 4 →]]

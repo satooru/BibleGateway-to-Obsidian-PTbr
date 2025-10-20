@@ -1,8 +1,6 @@
 # Juízes 19
 
-[[Juízes 18|← Juízes 18]] | [[Juízes]] | [[Juízes 20|Juízes 20 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Quando chegou, apanhou uma faca e cortou o corpo da sua concubina em doze partes
 ###### 30 
 Todos os que viram isso disseram: "Nunca se viu nem se fez uma coisa dessas desde o dia em que os israelitas saíram do Egito. Pensem! Reflitam! Digam o que se deve fazer!"
 
-***
 
-[[Juízes 18|← Juízes 18]] | [[Juízes]] | [[Juízes 20|Juízes 20 →]]

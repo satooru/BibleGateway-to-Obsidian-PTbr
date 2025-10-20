@@ -1,8 +1,6 @@
 # Deuteronômio 19
 
-[[Deut 18|← Deuteronômio 18]] | [[Deuteronômio]] | [[Deut 20|Deuteronômio 20 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ O restante do povo saberá disso e terá medo, e nunca mais se fará uma coisa d
 ###### 21 
 Não tenham piedade. Exijam vida por vida, olho por olho, dente por dente, mão por mão, pé por pé.
 
-***
 
-[[Deut 18|← Deuteronômio 18]] | [[Deuteronômio]] | [[Deut 20|Deuteronômio 20 →]]

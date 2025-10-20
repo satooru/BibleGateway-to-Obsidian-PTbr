@@ -1,8 +1,6 @@
 # 1 Reis 18
 
-[[1 Reis 17|← 1 Reis 17]] | [[1 Reis]] | [[1 Reis 19|1 Reis 19 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Enquanto isso, nuvens escuras apareceram no céu, começou a ventar e a chover f
 ###### 46 
 O poder do Senhor veio sobre Elias, e ele, prendendo a capa com o cinto, correu à frente de Acabe por todo o caminho até Jezreel.
 
-***
 
-[[1 Reis 17|← 1 Reis 17]] | [[1 Reis]] | [[1 Reis 19|1 Reis 19 →]]

@@ -1,8 +1,6 @@
 # Gênesis 4
 
-[[Gen 3|← Gênesis 3]] | [[Gênesis]] | [[Gen 5|Gênesis 5 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Novamente Adão teve relações com sua mulher, e ela deu à luz outro filho, a 
 ###### 26 
 Também a Sete nasceu um filho, a quem deu o nome de Enos. Nessa época começou-se a invocar o nome do Senhor.
 
-***
 
-[[Gen 3|← Gênesis 3]] | [[Gênesis]] | [[Gen 5|Gênesis 5 →]]

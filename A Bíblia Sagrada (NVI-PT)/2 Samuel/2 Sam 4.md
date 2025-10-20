@@ -1,8 +1,6 @@
 # 2 Samuel 4
 
-[[2 Sam 3|← 2 Samuel 3]] | [[2 Samuel]] | [[2 Sam 5|2 Samuel 5 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Muito mais agora, que homens ímpios mataram um inocente em sua própria casa e 
 ###### 12 
 Então Davi deu ordem a seus soldados, e eles os mataram. Depois cortaram as mãos e os pés deles e penduraram os corpos junto ao açude de Hebrom. Mas sepultaram a cabeça de Is-Bosete no túmulo de Abner, em Hebrom.
 
-***
 
-[[2 Sam 3|← 2 Samuel 3]] | [[2 Samuel]] | [[2 Sam 5|2 Samuel 5 →]]

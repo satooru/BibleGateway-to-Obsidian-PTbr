@@ -1,8 +1,6 @@
 # 1 Reis 19
 
-[[1 Reis 18|← 1 Reis 18]] | [[1 Reis]] | [[1 Reis 20|1 Reis 20 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Eliseu deixou os bois e correu atrás de Elias. "Deixa-me dar um beijo de desped
 ###### 21 
 E Eliseu voltou, apanhou a sua parelha de bois e os matou. Queimou o equipamento de arar para cozinhar a carne e a deu ao povo, e eles comeram. Depois partiu com Elias, tornando-se o seu auxiliar.
 
-***
 
-[[1 Reis 18|← 1 Reis 18]] | [[1 Reis]] | [[1 Reis 20|1 Reis 20 →]]

@@ -1,8 +1,6 @@
 # Isaías 12
 
-[[Isa 11|← Isaías 11]] | [[Isaías]] | [[Isa 13|Isaías 13 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Cantem louvores ao Senhor, pois ele tem feito coisas gloriosas, sejam elas conhe
 ###### 6 
 Gritem bem alto e cantem de alegria, habitantes de Sião, pois grande é o Santo de Israel no meio de vocês".
 
-***
 
-[[Isa 11|← Isaías 11]] | [[Isaías]] | [[Isa 13|Isaías 13 →]]

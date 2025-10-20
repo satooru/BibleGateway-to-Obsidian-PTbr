@@ -1,8 +1,6 @@
 # Salmos 106
 
-[[Slms 105|← Salmos 105]] | [[Salmos]] | [[Slms 107|Salmos 107 →]]
 
-***
 
 
 ###### 1 
@@ -149,6 +147,4 @@ Salva-nos, Senhor, nosso Deus! Ajunta-nos dentre as nações, para que demos gra
 ###### 48 
 Bendito seja o Senhor, o Deus de Israel, por toda a eternidade. Que todo o povo diga: "Amém!" Aleluia!
 
-***
 
-[[Slms 105|← Salmos 105]] | [[Salmos]] | [[Slms 107|Salmos 107 →]]

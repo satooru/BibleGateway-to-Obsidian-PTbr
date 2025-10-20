@@ -1,8 +1,6 @@
 # Ezequiel 18
 
-[[Ezeq 17|← Ezequiel 17]] | [[Ezequiel]] | [[Ezeq 19|Ezequiel 19 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Livrem-se de todos os males que vocês cometeram, e busquem um coração novo e 
 ###### 32 
 Pois não me agrada a morte de ninguém. Palavra do Soberano, o Senhor. Arrependam-se e vivam!
 
-***
 
-[[Ezeq 17|← Ezequiel 17]] | [[Ezequiel]] | [[Ezeq 19|Ezequiel 19 →]]

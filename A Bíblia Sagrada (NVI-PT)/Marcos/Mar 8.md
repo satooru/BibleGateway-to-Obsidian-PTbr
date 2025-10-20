@@ -1,8 +1,6 @@
 # Marcos 8
 
-[[Mar 7|← Marcos 7]] | [[Marcos]] | [[Mar 9|Marcos 9 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Ou, o que o homem poderia dar em troca de sua alma?
 ###### 38 
 Se alguém se envergonhar de mim e das minhas palavras nesta geração adúltera e pecadora, o Filho do homem se envergonhará dele quando vier na glória de seu Pai com os santos anjos".
 
-***
 
-[[Mar 7|← Marcos 7]] | [[Marcos]] | [[Mar 9|Marcos 9 →]]

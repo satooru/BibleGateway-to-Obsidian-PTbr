@@ -1,8 +1,6 @@
 # Amós 5
 
-[[Amós 4|← Amós 4]] | [[Amós]] | [[Amós 6|Amós 6 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Não! Vocês carregaram o seu rei Sicute, e Quium, imagens dos deuses astrais, q
 ###### 27 
 Por isso eu os mandarei para o exílio, para além de Damasco", diz o Senhor; Deus dos Exércitos é o seu nome.
 
-***
 
-[[Amós 4|← Amós 4]] | [[Amós]] | [[Amós 6|Amós 6 →]]

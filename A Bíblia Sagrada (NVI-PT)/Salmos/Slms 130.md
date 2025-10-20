@@ -1,8 +1,6 @@
 # Salmos 130
 
-[[Slms 129|← Salmos 129]] | [[Salmos]] | [[Slms 131|Salmos 131 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Ponha a sua esperança no Senhor, ó Israel, pois no Senhor há amor leal e plen
 ###### 8 
 Ele próprio redimirá Israel de todas as suas culpas.
 
-***
 
-[[Slms 129|← Salmos 129]] | [[Salmos]] | [[Slms 131|Salmos 131 →]]

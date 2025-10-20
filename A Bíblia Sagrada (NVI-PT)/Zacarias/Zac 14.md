@@ -1,8 +1,6 @@
 # Zacarias 14
 
-[[Zac 13|← Zacarias 13]] | [[Zacarias]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Naquele dia estará inscrito nas sinetas penduradas nos cavalos: "Separado para 
 ###### 21 
 Cada panela de Jerusalém e de Judá será separada para o Senhor dos Exércitos, e todos os que vierem sacrificar pegarão panelas e cozinharão nelas. E, a partir daquele dia, nunca mais haverá comerciantes no templo do Senhor dos Exércitos.
 
-***
 
-[[Zac 13|← Zacarias 13]] | [[Zacarias]]

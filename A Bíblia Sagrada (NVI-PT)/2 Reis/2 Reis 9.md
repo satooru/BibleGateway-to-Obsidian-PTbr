@@ -1,8 +1,6 @@
 # 2 Reis 9
 
-[[2 Reis 8|← 2 Reis 8]] | [[2 Reis]] | [[2 Reis 10|2 Reis 10 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Então voltaram e contaram isso a Jeú, que disse: "Cumpriu-se a palavra do Senh
 ###### 37 
 os seus restos mortais serão espalhados num terreno em Jezreel, como esterco no campo, de modo que ninguém será capaz de dizer: 'Esta é Jezabel'".
 
-***
 
-[[2 Reis 8|← 2 Reis 8]] | [[2 Reis]] | [[2 Reis 10|2 Reis 10 →]]

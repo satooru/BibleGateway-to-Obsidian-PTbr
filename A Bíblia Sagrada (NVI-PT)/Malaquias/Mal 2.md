@@ -1,8 +1,6 @@
 # Malaquias 2
 
-[[Mal 1|← Malaquias 1]] | [[Malaquias]] | [[Mal 3|Malaquias 3 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Não foi o Senhor que os fez um só? Em corpo e em espírito eles lhe pertencem.
 ###### 17 
 Vocês têm cansado o Senhor com as suas palavras. "Como o temos cansado?", vocês ainda perguntam. Quando dizem: "Todos os que fazem o mal são bons aos olhos do Senhor, e ele se agrada deles" e também quando perguntam: "Onde está o Deus da justiça?"
 
-***
 
-[[Mal 1|← Malaquias 1]] | [[Malaquias]] | [[Mal 3|Malaquias 3 →]]

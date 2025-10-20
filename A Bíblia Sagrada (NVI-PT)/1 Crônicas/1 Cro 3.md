@@ -1,8 +1,6 @@
 # 1 Crônicas 3
 
-[[1 Cro 2|← 1 Crônicas 2]] | [[1 Crônicas]] | [[1 Cro 4|1 Crônicas 4 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Estes foram os três filhos de Nearias: Elioenai, Ezequias e Azricão.
 ###### 24 
 Estes foram os sete filhos de Elioenai: Hodavias, Eliasibe, Pelaías, Acube, Joanã, Delaías e Anani.
 
-***
 
-[[1 Cro 2|← 1 Crônicas 2]] | [[1 Crônicas]] | [[1 Cro 4|1 Crônicas 4 →]]

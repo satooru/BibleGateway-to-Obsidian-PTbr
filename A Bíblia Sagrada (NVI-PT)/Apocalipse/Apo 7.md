@@ -1,8 +1,6 @@
 # Apocalipse 7
 
-[[Apo 6|← Apocalipse 6]] | [[Apocalipse]] | [[Apo 8|Apocalipse 8 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Nunca mais terão fome, nunca mais terão sede. Não os afligirá o sol, nem qua
 ###### 17 
 pois o Cordeiro que está no centro do trono será o seu Pastor; ele os guiará às fontes de água viva. E Deus enxugará dos seus olhos toda lágrima".
 
-***
 
-[[Apo 6|← Apocalipse 6]] | [[Apocalipse]] | [[Apo 8|Apocalipse 8 →]]

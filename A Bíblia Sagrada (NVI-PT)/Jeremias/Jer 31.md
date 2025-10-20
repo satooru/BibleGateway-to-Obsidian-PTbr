@@ -1,8 +1,6 @@
 # Jeremias 31
 
-[[Jer 30|← Jeremias 30]] | [[Jeremias]] | [[Jer 32|Jeremias 32 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ A corda de medir será estendida diretamente até a colina de Garebe, indo na di
 ###### 40 
 Todo o vale, onde cadáveres e cinzas são jogados, e todos os terraços que dão para o vale do Cedrom a leste, até a esquina da porta dos Cavalos, serão consagrados ao Senhor. A cidade nunca mais será arrasada ou destruída."
 
-***
 
-[[Jer 30|← Jeremias 30]] | [[Jeremias]] | [[Jer 32|Jeremias 32 →]]

@@ -1,8 +1,6 @@
 # Salmos 21
 
-[[Slms 20|← Salmos 20]] | [[Salmos]] | [[Slms 22|Salmos 22 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ pois tu os porás em fuga quando apontares para eles o teu arco.
 ###### 13 
 Sê exaltado, Senhor, na tua força! Cantaremos e louvaremos o teu poder.
 
-***
 
-[[Slms 20|← Salmos 20]] | [[Salmos]] | [[Slms 22|Salmos 22 →]]

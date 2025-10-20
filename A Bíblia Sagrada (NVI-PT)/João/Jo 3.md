@@ -1,8 +1,6 @@
 # João 3
 
-[[Jo 2|← João 2]] | [[João]] | [[Jo 4|João 4 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ O Pai ama o Filho e entregou tudo em suas mãos.
 ###### 36 
 Quem crê no Filho tem a vida eterna; já quem rejeita o Filho não verá a vida, mas a ira de Deus permanece sobre ele".
 
-***
 
-[[Jo 2|← João 2]] | [[João]] | [[Jo 4|João 4 →]]

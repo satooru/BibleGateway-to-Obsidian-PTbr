@@ -1,8 +1,6 @@
 # Salmos 92
 
-[[Slms 91|← Salmos 91]] | [[Salmos]] | [[Slms 93|Salmos 93 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Mesmo na velhice darão fruto, permanecerão viçosos e verdejantes,
 ###### 15 
 para proclamar que o Senhor é justo. Ele é a minha Rocha; nele não há injustiça.
 
-***
 
-[[Slms 91|← Salmos 91]] | [[Salmos]] | [[Slms 93|Salmos 93 →]]

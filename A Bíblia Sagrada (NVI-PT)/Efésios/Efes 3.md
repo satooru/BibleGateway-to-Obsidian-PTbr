@@ -1,8 +1,6 @@
 # Efésios 3
 
-[[Efes 2|← Efésios 2]] | [[Efésios]] | [[Efes 4|Efésios 4 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ e conhecer o amor de Cristo que excede todo conhecimento, para que vocês sejam 
 ###### 21 
 a ele seja a glória na igreja e em Cristo Jesus, por todas as gerações, para todo o sempre! Amém!
 
-***
 
-[[Efes 2|← Efésios 2]] | [[Efésios]] | [[Efes 4|Efésios 4 →]]

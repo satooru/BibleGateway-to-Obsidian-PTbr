@@ -1,8 +1,6 @@
 # 2 Reis 22
 
-[[2 Reis 21|← 2 Reis 21]] | [[2 Reis]] | [[2 Reis 23|2 Reis 23 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Digam ao rei de Judá, que os enviou para consultar o Senhor: Assim diz o Senhor
 ###### 20 
 'Portanto, eu o reunirei aos seus antepassados, e você será sepultado em paz. Seus olhos não verão toda a desgraça que vou trazer sobre este lugar'". Então eles levaram a resposta ao rei.
 
-***
 
-[[2 Reis 21|← 2 Reis 21]] | [[2 Reis]] | [[2 Reis 23|2 Reis 23 →]]

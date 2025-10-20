@@ -1,8 +1,6 @@
 # Josué 22
 
-[[Josué 21|← Josué 21]] | [[Josué]] | [[Josué 23|Josué 23 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Estes se alegraram com o relatório e louvaram a Deus. E não mais falaram em gu
 ###### 34 
 Os homens de Rúben e de Gade deram ao altar este nome: Um Testemunho Entre Nós de que o Senhor é Deus.
 
-***
 
-[[Josué 21|← Josué 21]] | [[Josué]] | [[Josué 23|Josué 23 →]]

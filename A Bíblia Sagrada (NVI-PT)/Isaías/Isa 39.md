@@ -1,8 +1,6 @@
 # Isaías 39
 
-[[Isa 38|← Isaías 38]] | [[Isaías]] | [[Isa 40|Isaías 40 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ Então Isaías disse a Ezequias: "Ouça a palavra do Senhor dos Exércitos:
 ###### 8 
 "É boa a palavra do Senhor que você falou", Ezequias respondeu. Pois pensou: "Haverá paz e segurança enquanto eu viver".
 
-***
 
-[[Isa 38|← Isaías 38]] | [[Isaías]] | [[Isa 40|Isaías 40 →]]

@@ -1,8 +1,6 @@
 # Gênesis 13
 
-[[Gen 12|← Gênesis 12]] | [[Gênesis]] | [[Gen 14|Gênesis 14 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Percorra esta terra de alto a baixo, de um lado a outro, porque eu a darei a voc
 ###### 18 
 Então Abrão mudou seu acampamento e passou a viver próximo aos carvalhos de Manre, em Hebrom, onde construiu um altar dedicado ao Senhor.
 
-***
 
-[[Gen 12|← Gênesis 12]] | [[Gênesis]] | [[Gen 14|Gênesis 14 →]]

@@ -1,8 +1,6 @@
 # Deuteronômio 16
 
-[[Deut 15|← Deuteronômio 15]] | [[Deuteronômio]] | [[Deut 17|Deuteronômio 17 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Sigam única e exclusivamente a justiça, para que tenham vida e tomem posse da 
 ###### 22 
 e não levantem nenhuma coluna sagrada, pois isto é detestável para o Senhor, o seu Deus.
 
-***
 
-[[Deut 15|← Deuteronômio 15]] | [[Deuteronômio]] | [[Deut 17|Deuteronômio 17 →]]

@@ -1,8 +1,6 @@
 # Tiago 3
 
-[[Tia 2|← Tiago 2]] | [[Tiago]] | [[Tia 4|Tiago 4 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Mas a sabedoria que vem do alto é antes de tudo pura; depois, pacífica, amáve
 ###### 18 
 O fruto da justiça semeia-se em paz para os pacificadores.
 
-***
 
-[[Tia 2|← Tiago 2]] | [[Tiago]] | [[Tia 4|Tiago 4 →]]

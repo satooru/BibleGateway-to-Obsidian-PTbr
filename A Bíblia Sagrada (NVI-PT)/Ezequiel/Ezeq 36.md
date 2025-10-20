@@ -1,8 +1,6 @@
 # Ezequiel 36
 
-[[Ezeq 35|← Ezequiel 35]] | [[Ezequiel]] | [[Ezeq 37|Ezequiel 37 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Então as nações que estiverem ao redor de vocês e que subsistirem saberão q
 ###### 38 
 e como os grandes rebanhos destinados às ofertas das festas fixas de Jerusalém. Desse modo as cidades em ruínas ficarão cheias de rebanhos de gente. Então eles saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 35|← Ezequiel 35]] | [[Ezequiel]] | [[Ezeq 37|Ezequiel 37 →]]

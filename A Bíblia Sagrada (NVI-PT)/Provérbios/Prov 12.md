@@ -1,8 +1,6 @@
 # Provérbios 12
 
-[[Prov 11|← Provérbios 11]] | [[Provérbios]] | [[Prov 13|Provérbios 13 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ O preguiçoso não aproveita a sua caça, mas o diligente dá valor a seus bens.
 ###### 28 
 No caminho da justiça está a vida; essa é a vereda que nos preserva da morte.
 
-***
 
-[[Prov 11|← Provérbios 11]] | [[Provérbios]] | [[Prov 13|Provérbios 13 →]]

@@ -1,8 +1,6 @@
 # Apocalipse 10
 
-[[Apo 9|← Apocalipse 9]] | [[Apocalipse]] | [[Apo 11|Apocalipse 11 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Peguei o livrinho da mão do anjo e o comi. Ele me pareceu doce como mel em minh
 ###### 11 
 Então me foi dito: "É preciso que você profetize de novo acerca de muitos povos, nações, línguas e reis".
 
-***
 
-[[Apo 9|← Apocalipse 9]] | [[Apocalipse]] | [[Apo 11|Apocalipse 11 →]]

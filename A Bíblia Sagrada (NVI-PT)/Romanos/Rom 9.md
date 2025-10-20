@@ -1,8 +1,6 @@
 # Romanos 9
 
-[[Rom 8|← Romanos 8]] | [[Romanos]] | [[Rom 10|Romanos 10 →]]
 
-***
 
 
 ###### 1 
@@ -104,6 +102,4 @@ Por que não? Porque não a buscava pela fé, mas como se fosse por obras. Eles 
 ###### 33 
 Como está escrito: "Eis que ponho em Sião uma pedra de tropeço e uma rocha que faz cair; e aquele que nela confia jamais será envergonhado".
 
-***
 
-[[Rom 8|← Romanos 8]] | [[Romanos]] | [[Rom 10|Romanos 10 →]]

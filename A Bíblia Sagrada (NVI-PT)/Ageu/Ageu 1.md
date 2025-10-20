@@ -1,8 +1,6 @@
 # Ageu 1
 
-[[Ageu]] | [[Ageu 2|Ageu 2 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Assim o Senhor encorajou o governador de Judá, Zorobabel, filho de Sealtiel, o 
 ###### 15 
 no vigésimo quarto dia do sexto mês do segundo ano do reinado de Dario.
 
-***
 
-[[Ageu]] | [[Ageu 2|Ageu 2 →]]

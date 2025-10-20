@@ -1,8 +1,6 @@
 # 1 Crônicas 5
 
-[[1 Cro 4|← 1 Crônicas 4]] | [[1 Crônicas]] | [[1 Cro 6|1 Crônicas 6 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Mas foram infiéis para com o Deus dos seus antepassados e se prostituíram, seg
 ###### 26 
 Por isso o Deus de Israel incitou Pul, que é Tiglate-Pileser, rei da Assíria, a levar as tribos de Rúben, de Gade e a metade da tribo de Manassés Hala, Habor, Hara e para o rio Gozã, onde estão até hoje.
 
-***
 
-[[1 Cro 4|← 1 Crônicas 4]] | [[1 Crônicas]] | [[1 Cro 6|1 Crônicas 6 →]]

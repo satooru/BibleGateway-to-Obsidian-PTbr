@@ -1,8 +1,6 @@
 # Apocalipse 15
 
-[[Apo 14|← Apocalipse 14]] | [[Apocalipse]] | [[Apo 16|Apocalipse 16 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ E um dos quatro seres viventes deu aos sete anjos sete taças de ouro cheias da 
 ###### 8 
 O santuário ficou cheio da fumaça da glória de Deus e do seu poder, e ninguém podia entrar no santuário enquanto não se completassem as sete pragas dos sete anjos.
 
-***
 
-[[Apo 14|← Apocalipse 14]] | [[Apocalipse]] | [[Apo 16|Apocalipse 16 →]]

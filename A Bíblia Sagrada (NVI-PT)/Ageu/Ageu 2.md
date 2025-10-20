@@ -1,8 +1,6 @@
 # Ageu 2
 
-[[Ageu 1|← Ageu 1]] | [[Ageu]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Derrubarei tronos e destruirei o poder dos reinos estrangeiros. Virarei os carro
 ###### 23 
 "Naquele dia", declara o Senhor dos Exércitos, "eu o tomarei, meu servo Zorobabel, filho de Sealtiel", declara o Senhor, "e farei de você um anel de selar, porque o tenho escolhido", declara o Senhor dos Exércitos.
 
-***
 
-[[Ageu 1|← Ageu 1]] | [[Ageu]]

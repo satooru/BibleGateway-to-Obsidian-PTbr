@@ -1,8 +1,6 @@
 # Salmos 149
 
-[[Slms 148|← Salmos 148]] | [[Salmos]] | [[Slms 150|Salmos 150 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ para prenderem os seus reis com grilhões e seus nobres com algemas de ferro,
 ###### 9 
 para executarem a sentença escrita contra eles. Esta é a glória de todos os seus fiéis. Aleluia!
 
-***
 
-[[Slms 148|← Salmos 148]] | [[Salmos]] | [[Slms 150|Salmos 150 →]]

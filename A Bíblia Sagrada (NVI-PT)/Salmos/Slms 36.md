@@ -1,8 +1,6 @@
 # Salmos 36
 
-[[Slms 35|← Salmos 35]] | [[Salmos]] | [[Slms 37|Salmos 37 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Não permitas que o arrogante me pisoteie, nem que a mão do ímpio me faça rec
 ###### 12 
 Lá estão os malfeitores caídos, lançados ao chão, incapazes de levantar-se!
 
-***
 
-[[Slms 35|← Salmos 35]] | [[Salmos]] | [[Slms 37|Salmos 37 →]]

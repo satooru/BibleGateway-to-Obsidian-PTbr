@@ -1,8 +1,6 @@
 # Levítico 20
 
-[[Lev 19|← Levítico 19]] | [[Levítico]] | [[Lev 21|Levítico 21 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Vocês serão santos para mim, porque eu, o Senhor, sou santo, e os separei dent
 ###### 27 
 "Os homens ou mulheres que, entre vocês, forem médiuns ou consultarem os espíritos, terão que ser executados. Serão apedrejados, pois merecem a morte".
 
-***
 
-[[Lev 19|← Levítico 19]] | [[Levítico]] | [[Lev 21|Levítico 21 →]]

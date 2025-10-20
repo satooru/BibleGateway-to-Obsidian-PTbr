@@ -1,8 +1,6 @@
 # Números 11
 
-[[Num 10|← Números 10]] | [[Números]] | [[Num 12|Números 12 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Por isso o lugar foi chamado Quibrote-Hataavá, porque ali foram enterrados os q
 ###### 35 
 De Quibrote-Hataavá o povo partiu para Hazerote, e lá ficou.
 
-***
 
-[[Num 10|← Números 10]] | [[Números]] | [[Num 12|Números 12 →]]

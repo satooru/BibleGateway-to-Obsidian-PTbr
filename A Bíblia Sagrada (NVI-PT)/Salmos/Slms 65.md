@@ -1,8 +1,6 @@
 # Salmos 65
 
-[[Slms 64|← Salmos 64]] | [[Salmos]] | [[Slms 66|Salmos 66 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ fartura vertem as pastagens do deserto, e as colinas se vestem de alegria.
 ###### 13 
 Os campos se revestem de rebanhos e os vales se cobrem de trigo; eles exultam e cantam de alegria!
 
-***
 
-[[Slms 64|← Salmos 64]] | [[Salmos]] | [[Slms 66|Salmos 66 →]]

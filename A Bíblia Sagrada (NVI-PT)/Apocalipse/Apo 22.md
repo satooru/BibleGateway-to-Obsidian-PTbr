@@ -1,8 +1,6 @@
 # Apocalipse 22
 
-[[Apo 21|← Apocalipse 21]] | [[Apocalipse]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Aquele que dá testemunho destas coisas diz: "Sim, venho em breve!" Amém. Vem, 
 ###### 21 
 A graça do Senhor Jesus seja com todos. Amém.
 
-***
 
-[[Apo 21|← Apocalipse 21]] | [[Apocalipse]]

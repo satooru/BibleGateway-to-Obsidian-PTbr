@@ -1,8 +1,6 @@
 # Romanos 14
 
-[[Rom 13|← Romanos 13]] | [[Romanos]] | [[Rom 15|Romanos 15 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Assim, seja qual for o seu modo de crer a respeito destas coisas, que isso perma
 ###### 23 
 Mas aquele que tem dúvida é condenado se comer, porque não come com fé; e tudo o que não provém da fé é pecado.
 
-***
 
-[[Rom 13|← Romanos 13]] | [[Romanos]] | [[Rom 15|Romanos 15 →]]

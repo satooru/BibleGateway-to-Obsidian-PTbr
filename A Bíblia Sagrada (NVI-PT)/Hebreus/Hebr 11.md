@@ -1,8 +1,6 @@
 # Hebreus 11
 
-[[Hebr 10|← Hebreus 10]] | [[Hebreus]] | [[Hebr 12|Hebreus 12 →]]
 
-***
 
 
 ###### 1 
@@ -125,6 +123,4 @@ Todos estes receberam bom testemunho por meio da fé; no entanto, nenhum deles r
 ###### 40 
 Deus havia planejado algo melhor para nós, para que conosco fossem eles aperfeiçoados.
 
-***
 
-[[Hebr 10|← Hebreus 10]] | [[Hebreus]] | [[Hebr 12|Hebreus 12 →]]

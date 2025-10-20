@@ -1,8 +1,6 @@
 # Isaías 20
 
-[[Isa 19|← Isaías 19]] | [[Isaías]] | [[Isa 21|Isaías 21 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Os que confiavam na Etiópia e se vangloriavam no Egito terão medo e ficarão d
 ###### 6 
 Naquele dia o povo que vive deste lado do mar dirá: 'Vejam o que aconteceu com aqueles em quem confiávamos, a quem recorremos para nos ajudar e nos livrar do rei da Assíria! E agora? Como escaparemos?'"
 
-***
 
-[[Isa 19|← Isaías 19]] | [[Isaías]] | [[Isa 21|Isaías 21 →]]

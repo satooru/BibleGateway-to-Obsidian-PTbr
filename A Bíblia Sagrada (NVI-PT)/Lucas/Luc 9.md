@@ -1,8 +1,6 @@
 # Lucas 9
 
-[[Luc 8|← Lucas 8]] | [[Lucas]] | [[Luc 10|Lucas 10 →]]
 
-***
 
 
 ###### 1 
@@ -191,6 +189,4 @@ Ainda outro disse: "Vou seguir-te, Senhor, mas deixa-me primeiro voltar e desped
 ###### 62 
 Jesus respondeu: "Ninguém que põe a mão no arado e olha para trás é apto para o Reino de Deus".
 
-***
 
-[[Luc 8|← Lucas 8]] | [[Lucas]] | [[Luc 10|Lucas 10 →]]

@@ -1,8 +1,6 @@
 # Daniel 1
 
-[[Daniel]] | [[Dan 2|Daniel 2 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ O rei lhes fez perguntas sobre todos os assuntos que exigiam sabedoria e conheci
 ###### 21 
 Daniel permaneceu ali até o primeiro ano do rei Ciro.
 
-***
 
-[[Daniel]] | [[Dan 2|Daniel 2 →]]

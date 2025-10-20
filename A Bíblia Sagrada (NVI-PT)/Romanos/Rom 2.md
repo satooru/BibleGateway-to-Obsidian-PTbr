@@ -1,8 +1,6 @@
 # Romanos 2
 
-[[Rom 1|← Romanos 1]] | [[Romanos]] | [[Rom 3|Romanos 3 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Não é judeu quem o é apenas exteriormente, nem é circuncisão a que é meram
 ###### 29 
 Não! Judeu é quem o é interiormente, e circuncisão é a operada no coração, pelo Espírito, e não pela Lei escrita. Para estes o louvor não provém dos homens, mas de Deus.
 
-***
 
-[[Rom 1|← Romanos 1]] | [[Romanos]] | [[Rom 3|Romanos 3 →]]

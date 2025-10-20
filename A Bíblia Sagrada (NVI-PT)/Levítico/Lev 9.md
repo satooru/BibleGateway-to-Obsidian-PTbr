@@ -1,8 +1,6 @@
 # Levítico 9
 
-[[Lev 8|← Levítico 8]] | [[Levítico]] | [[Lev 10|Levítico 10 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Assim Moisés e Arão entraram na Tenda do Encontro. Quando saíram, abençoaram
 ###### 24 
 Saiu fogo da presença do Senhor e consumiu o holocausto e as porções de gordura sobre o altar. E, quando todo o povo viu isso, gritou de alegria e prostrou-se, rosto em terra.
 
-***
 
-[[Lev 8|← Levítico 8]] | [[Levítico]] | [[Lev 10|Levítico 10 →]]

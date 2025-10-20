@@ -1,8 +1,6 @@
 # Ezequiel 1
 
-[[Ezequiel]] | [[Ezeq 2|Ezequiel 2 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Vi que a parte de cima do que parecia ser a cintura dele, parecia metal brilhant
 ###### 28 
 Tal como a aparência do arco-íris nas nuvens de um dia chuvoso, assim era o resplendor ao seu redor. Essa era a aparência da figura da glória do Senhor. Quando a vi, prostrei-me, rosto em terra, e ouvi a voz de alguém falando.
 
-***
 
-[[Ezequiel]] | [[Ezeq 2|Ezequiel 2 →]]

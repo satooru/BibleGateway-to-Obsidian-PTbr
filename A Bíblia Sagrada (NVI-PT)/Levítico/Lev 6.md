@@ -1,8 +1,6 @@
 # Levítico 6
 
-[[Lev 5|← Levítico 5]] | [[Levítico]] | [[Lev 7|Levítico 7 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Somente os homens da família dos sacerdotes poderão comê-la; é uma oferta sa
 ###### 30 
 Mas toda oferta pelo pecado, cujo sangue for trazido para a Tenda do Encontro para propiciação no Lugar Santo, não será comida; terá que ser queimada.
 
-***
 
-[[Lev 5|← Levítico 5]] | [[Levítico]] | [[Lev 7|Levítico 7 →]]

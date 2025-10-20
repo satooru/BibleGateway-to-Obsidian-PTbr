@@ -1,8 +1,6 @@
 # Sofonias 3
 
-[[Sof 2|← Sofonias 2]] | [[Sofonias]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Nessa época agirei contra todos os que oprimiram vocês; salvarei os aleijados 
 ###### 20 
 Naquele tempo eu ajuntarei vocês; naquele tempo os trarei para casa. Eu lhes darei honra e louvor entre todos os povos da terra, quando eu restaurar a sua sorte diante dos seus próprios olhos", diz o Senhor.
 
-***
 
-[[Sof 2|← Sofonias 2]] | [[Sofonias]]

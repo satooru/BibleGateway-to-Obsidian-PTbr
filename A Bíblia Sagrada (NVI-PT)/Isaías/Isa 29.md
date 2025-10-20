@@ -1,8 +1,6 @@
 # Isaías 29
 
-[[Isa 28|← Isaías 28]] | [[Isaías]] | [[Isa 30|Isaías 30 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Quando ele vir em seu meio os seus filhos, a obra de minhas mãos, proclamará o
 ###### 24 
 e no temor do Deus de Israel permanecerá. Os desorientados de espírito obterão entendimento; e os queixosos vão aceitar instrução".
 
-***
 
-[[Isa 28|← Isaías 28]] | [[Isaías]] | [[Isa 30|Isaías 30 →]]

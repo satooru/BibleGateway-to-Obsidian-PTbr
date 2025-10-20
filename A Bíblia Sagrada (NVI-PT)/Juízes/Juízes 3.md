@@ -1,8 +1,6 @@
 # Juízes 3
 
-[[Juízes 2|← Juízes 2]] | [[Juízes]] | [[Juízes 4|Juízes 4 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Naquele dia Moabe foi subjugado por Israel, e a terra teve paz durante oitenta a
 ###### 31 
 Depois de Eúde veio Sangar, filho de Anate, que matou seiscentos filisteus com uma aguilhada de bois. Ele também libertou Israel.
 
-***
 
-[[Juízes 2|← Juízes 2]] | [[Juízes]] | [[Juízes 4|Juízes 4 →]]

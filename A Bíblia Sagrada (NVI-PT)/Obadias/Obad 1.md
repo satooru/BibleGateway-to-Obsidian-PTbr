@@ -1,8 +1,6 @@
 # Obadias 1
 
-[[Obadias]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Os israelitas exilados se apossarão do território dos cananeus até Sarepta; o
 ###### 21 
 Os vencedores subirão ao monte Sião para governar a montanha de Esaú. E o reino será do Senhor.
 
-***
 
-[[Obadias]]

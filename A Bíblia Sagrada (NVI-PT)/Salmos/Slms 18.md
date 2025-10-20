@@ -1,8 +1,6 @@
 # Salmos 18
 
-[[Slms 17|← Salmos 17]] | [[Salmos]] | [[Slms 19|Salmos 19 →]]
 
-***
 
 
 ###### 1 
@@ -155,6 +153,4 @@ Por isso eu te louvarei entre as nações, ó Senhor; cantarei louvores ao teu n
 ###### 50 
 Ele dá grandes vitórias ao seu rei; é bondoso com o seu ungido, com Davi e os seus descendentes para sempre.
 
-***
 
-[[Slms 17|← Salmos 17]] | [[Salmos]] | [[Slms 19|Salmos 19 →]]

@@ -1,8 +1,6 @@
 # Ester 3
 
-[[Estr 2|← Ester 2]] | [[Ester]] | [[Estr 4|Ester 4 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Uma cópia do decreto deveria ser publicada como lei em cada província e levada
 ###### 15 
 Por ordem do rei, os mensageiros saíram às pressas, e o decreto foi publicado na cidadela de Susã. O rei e Hamã assentaram-se para beber, mas a cidade de Susã estava em confusão.
 
-***
 
-[[Estr 2|← Ester 2]] | [[Ester]] | [[Estr 4|Ester 4 →]]

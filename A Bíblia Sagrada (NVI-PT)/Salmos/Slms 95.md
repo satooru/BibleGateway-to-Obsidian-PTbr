@@ -1,8 +1,6 @@
 # Salmos 95
 
-[[Slms 94|← Salmos 94]] | [[Salmos]] | [[Slms 96|Salmos 96 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Durante quarenta anos fiquei irado contra aquela geração e disse: Eles são um
 ###### 11 
 Por isso jurei na minha ira: Jamais entrarão no meu descanso.
 
-***
 
-[[Slms 94|← Salmos 94]] | [[Salmos]] | [[Slms 96|Salmos 96 →]]

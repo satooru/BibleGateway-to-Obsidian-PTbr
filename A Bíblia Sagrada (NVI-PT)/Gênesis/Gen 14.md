@@ -1,8 +1,6 @@
 # Gênesis 14
 
-[[Gen 13|← Gênesis 13]] | [[Gênesis]] | [[Gen 15|Gênesis 15 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ que não aceitarei nada do que lhe pertence, nem mesmo um cordão ou uma correia
 ###### 24 
 Nada aceitarei, a não ser o que os meus servos comeram e a porção pertencente a Aner, Escol e Manre, os quais me acompanharam. Que eles recebam a sua porção".
 
-***
 
-[[Gen 13|← Gênesis 13]] | [[Gênesis]] | [[Gen 15|Gênesis 15 →]]

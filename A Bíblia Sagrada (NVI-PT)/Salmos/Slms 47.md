@@ -1,8 +1,6 @@
 # Salmos 47
 
-[[Slms 46|← Salmos 46]] | [[Salmos]] | [[Slms 48|Salmos 48 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Deus reina sobre as nações; Deus está assentado em seu santo trono.
 ###### 9 
 Os soberanos das nações se juntam ao povo do Deus de Abraão, pois os governantes da terra pertencem a Deus; ele é soberanamente exaltado.
 
-***
 
-[[Slms 46|← Salmos 46]] | [[Salmos]] | [[Slms 48|Salmos 48 →]]

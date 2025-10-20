@@ -1,8 +1,6 @@
 # Provérbios 29
 
-[[Prov 28|← Provérbios 28]] | [[Provérbios]] | [[Prov 30|Provérbios 30 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Muitos desejam os favores do governante, mas é do Senhor que procede a justiça
 ###### 27 
 Os justos detestam os desonestos, já os ímpios detestam os íntegros.
 
-***
 
-[[Prov 28|← Provérbios 28]] | [[Provérbios]] | [[Prov 30|Provérbios 30 →]]

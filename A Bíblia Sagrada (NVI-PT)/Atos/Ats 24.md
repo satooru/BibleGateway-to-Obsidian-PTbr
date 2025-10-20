@@ -1,8 +1,6 @@
 # Atos 24
 
-[[Ats 23|← Atos 23]] | [[Atos]] | [[Ats 25|Atos 25 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Ao mesmo tempo esperava que Paulo lhe oferecesse algum dinheiro, pelo que mandav
 ###### 27 
 Passados dois anos, Félix foi sucedido por Pórcio Festo; todavia, porque desejava manter a simpatia dos judeus, Félix deixou Paulo na prisão.
 
-***
 
-[[Ats 23|← Atos 23]] | [[Atos]] | [[Ats 25|Atos 25 →]]

@@ -1,8 +1,6 @@
 # Salmos 88
 
-[[Slms 87|← Salmos 87]] | [[Salmos]] | [[Slms 89|Salmos 89 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Cercam-me o dia todo como uma inundação; envolvem-me por completo.
 ###### 18 
 Tiraste de mim os meus amigos e os meus companheiros; as trevas são a minha única companhia.
 
-***
 
-[[Slms 87|← Salmos 87]] | [[Salmos]] | [[Slms 89|Salmos 89 →]]

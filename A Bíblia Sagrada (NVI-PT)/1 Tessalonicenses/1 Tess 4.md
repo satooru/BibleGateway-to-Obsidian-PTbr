@@ -1,8 +1,6 @@
 # 1 Tessalonicenses 4
 
-[[1 Tess 3|← 1 Tessalonicenses 3]] | [[1 Tessalonicenses]] | [[1 Tess 5|1 Tessalonicenses 5 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Depois nós, os que estivermos vivos seremos arrebatados com eles nas nuvens, pa
 ###### 18 
 Consolem-se uns aos outros com essas palavras.
 
-***
 
-[[1 Tess 3|← 1 Tessalonicenses 3]] | [[1 Tessalonicenses]] | [[1 Tess 5|1 Tessalonicenses 5 →]]

@@ -1,8 +1,6 @@
 # Números 6
 
-[[Num 5|← Números 5]] | [[Números]] | [[Num 7|Números 7 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ o Senhor volte para ti o seu rosto e te dê paz.
 ###### 27 
 "Assim eles invocarão o meu nome sobre os israelitas, e eu os abençoarei".
 
-***
 
-[[Num 5|← Números 5]] | [[Números]] | [[Num 7|Números 7 →]]

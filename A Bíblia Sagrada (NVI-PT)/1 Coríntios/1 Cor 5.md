@@ -1,8 +1,6 @@
 # 1 Coríntios 5
 
-[[1 Cor 4|← 1 Coríntios 4]] | [[1 Coríntios]] | [[1 Cor 6|1 Coríntios 6 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Pois, como haveria eu de julgar os de fora da igreja? Não devem vocês julgar o
 ###### 13 
 Deus julgará os de fora. "Expulsem esse perverso do meio de vocês."
 
-***
 
-[[1 Cor 4|← 1 Coríntios 4]] | [[1 Coríntios]] | [[1 Cor 6|1 Coríntios 6 →]]

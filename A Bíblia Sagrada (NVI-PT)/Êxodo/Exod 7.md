@@ -1,8 +1,6 @@
 # Êxodo 7
 
-[[Exod 6|← Êxodo 6]] | [[Êxodo]] | [[Exod 8|Êxodo 8 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Todos os egípcios cavaram buracos às margens do Nilo para encontrar água pot�
 ###### 25 
 Passaram-se sete dias depois que o Senhor feriu o Nilo.
 
-***
 
-[[Exod 6|← Êxodo 6]] | [[Êxodo]] | [[Exod 8|Êxodo 8 →]]

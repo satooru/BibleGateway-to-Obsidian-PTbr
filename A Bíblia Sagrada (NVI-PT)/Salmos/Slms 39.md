@@ -1,8 +1,6 @@
 # Salmos 39
 
-[[Slms 38|← Salmos 38]] | [[Salmos]] | [[Slms 40|Salmos 40 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Ouve a minha oração, Senhor; escuta o meu grito de socorro; não sejas indifer
 ###### 13 
 Desvia de mim os teus olhos, para que eu volte a ter alegria, antes que eu me vá e deixe de existir.
 
-***
 
-[[Slms 38|← Salmos 38]] | [[Salmos]] | [[Slms 40|Salmos 40 →]]

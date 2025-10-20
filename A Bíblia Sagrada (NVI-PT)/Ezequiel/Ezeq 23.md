@@ -1,8 +1,6 @@
 # Ezequiel 23
 
-[[Ezeq 22|← Ezequiel 22]] | [[Ezequiel]] | [[Ezeq 24|Ezequiel 24 →]]
 
-***
 
 
 ###### 1 
@@ -152,6 +150,4 @@ A multidão as apedrejará e as retalhará à espada; matarão seus filhos e sua
 ###### 49 
 Vocês sofrerão o castigo de sua cobiça e as conseqüências de seus pecados de idolatria. E vocês saberão que eu sou o Soberano, o Senhor".
 
-***
 
-[[Ezeq 22|← Ezequiel 22]] | [[Ezequiel]] | [[Ezeq 24|Ezequiel 24 →]]

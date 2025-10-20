@@ -1,8 +1,6 @@
 # Êxodo 20
 
-[[Exod 19|← Êxodo 19]] | [[Êxodo]] | [[Exod 21|Êxodo 21 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Se me fizerem um altar de pedras, não o façam com pedras lavradas, porque o us
 ###### 26 
 Não subam por degraus ao meu altar, para que nele não seja exposta a sua nudez.
 
-***
 
-[[Exod 19|← Êxodo 19]] | [[Êxodo]] | [[Exod 21|Êxodo 21 →]]

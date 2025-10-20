@@ -1,8 +1,6 @@
 # Salmos 54
 
-[[Slms 53|← Salmos 53]] | [[Salmos]] | [[Slms 55|Salmos 55 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Eu te oferecerei um sacrifício voluntário; louvarei o teu nome, ó Senhor, por
 ###### 7 
 Pois ele me livrou de todas as minhas angústias, e os meus olhos contemplaram a derrota dos meus inimigos.
 
-***
 
-[[Slms 53|← Salmos 53]] | [[Salmos]] | [[Slms 55|Salmos 55 →]]

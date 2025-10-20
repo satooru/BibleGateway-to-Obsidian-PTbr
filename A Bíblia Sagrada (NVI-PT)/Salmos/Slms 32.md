@@ -1,8 +1,6 @@
 # Salmos 32
 
-[[Slms 31|← Salmos 31]] | [[Salmos]] | [[Slms 33|Salmos 33 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Muitas são as dores dos ímpios, mas a bondade do Senhor protege quem nele conf
 ###### 11 
 Alegrem-se no Senhor e exultem, vocês que são justos! Cantem de alegria, todos vocês que são retos de coração!
 
-***
 
-[[Slms 31|← Salmos 31]] | [[Salmos]] | [[Slms 33|Salmos 33 →]]

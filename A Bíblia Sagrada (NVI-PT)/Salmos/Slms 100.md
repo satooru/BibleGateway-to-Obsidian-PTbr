@@ -1,8 +1,6 @@
 # Salmos 100
 
-[[Slms 99|← Salmos 99]] | [[Salmos]] | [[Slms 101|Salmos 101 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ Entrem por suas portas com ações de graças, e em seus átrios, com louvor; d�
 ###### 5 
 Pois o Senhor é bom e o seu amor leal é eterno; a sua fidelidade permanece por todas as gerações.
 
-***
 
-[[Slms 99|← Salmos 99]] | [[Salmos]] | [[Slms 101|Salmos 101 →]]

@@ -1,8 +1,6 @@
 # Êxodo 24
 
-[[Exod 23|← Êxodo 23]] | [[Êxodo]] | [[Exod 25|Êxodo 25 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Aos olhos dos israelitas a glória do Senhor parecia um fogo consumidor no topo 
 ###### 18 
 Moisés entrou na nuvem e foi subindo o monte. E permaneceu no monte quarenta dias e quarenta noites.
 
-***
 
-[[Exod 23|← Êxodo 23]] | [[Êxodo]] | [[Exod 25|Êxodo 25 →]]

@@ -1,8 +1,6 @@
 # Gênesis 34
 
-[[Gen 33|← Gênesis 33]] | [[Gênesis]] | [[Gen 35|Gênesis 35 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Então Jacó disse a Simeão e a Levi: "Vocês me puseram em grandes apuros, atr
 ###### 31 
 Mas eles responderam: "Está certo ele tratar nossa irmã como uma prostituta?"
 
-***
 
-[[Gen 33|← Gênesis 33]] | [[Gênesis]] | [[Gen 35|Gênesis 35 →]]

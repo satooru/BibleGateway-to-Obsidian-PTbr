@@ -1,8 +1,6 @@
 # Ester 6
 
-[[Estr 5|← Ester 5]] | [[Ester]] | [[Estr 7|Ester 7 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ e contou a Zeres, sua mulher, e a todos os seus amigos tudo o que lhe havia acon
 ###### 14 
 E, enquanto ainda conversavam, chegaram os oficiais do rei e, às pressas, levaram Hamã para o banquete que Ester havia preparado.
 
-***
 
-[[Estr 5|← Ester 5]] | [[Ester]] | [[Estr 7|Ester 7 →]]

@@ -1,8 +1,6 @@
 # Daniel 12
 
-[[Dan 11|← Daniel 11]] | [[Daniel]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Feliz aquele que esperar e alcançar o fim dos mil trezentos e trinta e cinco di
 ###### 13 
 "Quanto a você, siga o seu caminho até o fim. Você descansará e, então, no final dos dias, você se levantará para receber a herança que lhe cabe".
 
-***
 
-[[Dan 11|← Daniel 11]] | [[Daniel]]

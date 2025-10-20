@@ -1,8 +1,6 @@
 # 1 Reis 13
 
-[[1 Reis 12|← 1 Reis 12]] | [[1 Reis]] | [[1 Reis 14|1 Reis 14 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Mesmo depois disso Jeroboão não mudou o seu mau procedimento, mas continuou a 
 ###### 34 
 Esse foi o pecado da família de Jeroboão, que levou à sua queda e à sua eliminação da face da terra.
 
-***
 
-[[1 Reis 12|← 1 Reis 12]] | [[1 Reis]] | [[1 Reis 14|1 Reis 14 →]]

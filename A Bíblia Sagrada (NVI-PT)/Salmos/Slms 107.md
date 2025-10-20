@@ -1,8 +1,6 @@
 # Salmos 107
 
-[[Slms 106|← Salmos 106]] | [[Salmos]] | [[Slms 108|Salmos 108 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Os justos vêem tudo isso e se alegram, mas todos os perversos se calam.
 ###### 43 
 Reflitam nisso os sábios e considerem a bondade do Senhor.
 
-***
 
-[[Slms 106|← Salmos 106]] | [[Salmos]] | [[Slms 108|Salmos 108 →]]

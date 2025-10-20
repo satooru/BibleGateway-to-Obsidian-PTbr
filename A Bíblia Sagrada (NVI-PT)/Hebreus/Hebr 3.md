@@ -1,8 +1,6 @@
 # Hebreus 3
 
-[[Hebr 2|← Hebreus 2]] | [[Hebreus]] | [[Hebr 4|Hebreus 4 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ E a quem jurou que nunca haveriam de entrar no seu descanso? Não foi àqueles q
 ###### 19 
 Vemos, assim, que por causa da incredulidade não puderam entrar.
 
-***
 
-[[Hebr 2|← Hebreus 2]] | [[Hebreus]] | [[Hebr 4|Hebreus 4 →]]

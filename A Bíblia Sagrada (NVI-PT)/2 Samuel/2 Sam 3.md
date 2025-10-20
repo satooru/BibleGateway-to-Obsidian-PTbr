@@ -1,8 +1,6 @@
 # 2 Samuel 3
 
-[[2 Sam 2|← 2 Samuel 2]] | [[2 Samuel]] | [[2 Sam 4|2 Samuel 4 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Então o rei disse aos seus conselheiros: "Não percebem que caiu hoje em Israel
 ###### 39 
 Embora rei ungido, ainda sou fraco, e esses filhos de Zeruia são mais fortes do que eu. Que o Senhor retribua ao malfeitor de acordo com as suas más obras!"
 
-***
 
-[[2 Sam 2|← 2 Samuel 2]] | [[2 Samuel]] | [[2 Sam 4|2 Samuel 4 →]]

@@ -1,8 +1,6 @@
 # Salmos 25
 
-[[Slms 24|← Salmos 24]] | [[Salmos]] | [[Slms 26|Salmos 26 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Que a integridade e a retidão me protejam, porque a minha esperança está em t
 ###### 22 
 Ó Deus, liberta Israel de todas as suas aflições!
 
-***
 
-[[Slms 24|← Salmos 24]] | [[Salmos]] | [[Slms 26|Salmos 26 →]]

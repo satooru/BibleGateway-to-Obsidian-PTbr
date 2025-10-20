@@ -1,8 +1,6 @@
 # Lucas 18
 
-[[Luc 17|← Lucas 17]] | [[Lucas]] | [[Luc 19|Lucas 19 →]]
 
-***
 
 
 ###### 1 
@@ -134,6 +132,4 @@ Jesus lhe disse: "Recupere a visão! A sua fé o curou".
 ###### 43 
 Imediatamente ele recuperou a visão, e seguia Jesus glorificando a Deus. Quando todo o povo viu isso, deu louvores a Deus.
 
-***
 
-[[Luc 17|← Lucas 17]] | [[Lucas]] | [[Luc 19|Lucas 19 →]]

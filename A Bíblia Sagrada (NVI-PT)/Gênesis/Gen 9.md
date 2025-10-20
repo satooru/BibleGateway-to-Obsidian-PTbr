@@ -1,8 +1,6 @@
 # Gênesis 9
 
-[[Gen 8|← Gênesis 8]] | [[Gênesis]] | [[Gen 10|Gênesis 10 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Depois do Dilúvio Noé viveu trezentos e cinqüenta anos.
 ###### 29 
 Viveu ao todo novecentos e cinqüenta anos e morreu.
 
-***
 
-[[Gen 8|← Gênesis 8]] | [[Gênesis]] | [[Gen 10|Gênesis 10 →]]

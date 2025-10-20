@@ -1,8 +1,6 @@
 # Apocalipse 20
 
-[[Apo 19|← Apocalipse 19]] | [[Apocalipse]] | [[Apo 21|Apocalipse 21 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Então a morte e o Hades foram lançados no lago de fogo. O lago de fogo é a se
 ###### 15 
 Aqueles cujos nomes não foram encontrados no livro da vida foram lançados no lago de fogo.
 
-***
 
-[[Apo 19|← Apocalipse 19]] | [[Apocalipse]] | [[Apo 21|Apocalipse 21 →]]

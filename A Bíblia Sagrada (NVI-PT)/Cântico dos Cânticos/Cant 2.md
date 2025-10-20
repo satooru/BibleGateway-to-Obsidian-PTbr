@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 2
 
-[[Cant 1|← Cântico dos Cânticos 1]] | [[Cântico dos Cânticos]] | [[Cant 3|Cântico dos Cânticos 3 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ O meu amado é meu, e eu sou dele; ele pastoreia entre os lírios.
 ###### 17 
 Volte, amado meu, antes que rompa o dia e fujam as sombras; seja como a gazela ou como o cervo novo nas colinas escarpadas.
 
-***
 
-[[Cant 1|← Cântico dos Cânticos 1]] | [[Cântico dos Cânticos]] | [[Cant 3|Cântico dos Cânticos 3 →]]

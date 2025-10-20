@@ -1,8 +1,6 @@
 # Jeremias 22
 
-[[Jer 21|← Jeremias 21]] | [[Jeremias]] | [[Jer 23|Jeremias 23 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Jamais retornarão à terra para a qual anseiam voltar".
 ###### 30 
 Assim diz o Senhor: "Registrem esse homem como homem sem filhos. Ele não prosperará em toda a sua vida; nenhum dos seus descendentes prosperará nem se assentará no trono de Davi nem governará em Judá.
 
-***
 
-[[Jer 21|← Jeremias 21]] | [[Jeremias]] | [[Jer 23|Jeremias 23 →]]

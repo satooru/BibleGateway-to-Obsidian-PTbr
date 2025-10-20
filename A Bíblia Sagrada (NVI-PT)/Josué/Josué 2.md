@@ -1,8 +1,6 @@
 # Josué 2
 
-[[Josué 1|← Josué 1]] | [[Josué]] | [[Josué 3|Josué 3 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Por fim os dois homens voltaram; desceram a montanha, atravessaram o rio e chega
 ###### 24 
 E disseram a Josué: "Sem dúvida o Senhor entregou a terra toda em nossas mãos; todos estão apavorados por nossa causa".
 
-***
 
-[[Josué 1|← Josué 1]] | [[Josué]] | [[Josué 3|Josué 3 →]]

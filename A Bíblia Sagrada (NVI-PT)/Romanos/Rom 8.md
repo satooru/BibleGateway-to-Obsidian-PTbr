@@ -1,8 +1,6 @@
 # Romanos 8
 
-[[Rom 7|← Romanos 7]] | [[Romanos]] | [[Rom 9|Romanos 9 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Pois estou convencido de que nem morte nem vida, nem anjos nem demônios, nem o 
 ###### 39 
 nem altura nem profundidade, nem qualquer outra coisa na criação será capaz de nos separar do amor de Deus que está em Cristo Jesus, nosso Senhor.
 
-***
 
-[[Rom 7|← Romanos 7]] | [[Romanos]] | [[Rom 9|Romanos 9 →]]

@@ -1,8 +1,6 @@
 # Provérbios 24
 
-[[Prov 23|← Provérbios 23]] | [[Provérbios]] | [[Prov 25|Provérbios 25 →]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Observei aquilo, e fiquei pensando; olhei, e aprendi esta lição:
 ###### 34 
 mas a pobreza lhe sobrevirá como um assaltante, e a sua miséria como um homem armado.
 
-***
 
-[[Prov 23|← Provérbios 23]] | [[Provérbios]] | [[Prov 25|Provérbios 25 →]]

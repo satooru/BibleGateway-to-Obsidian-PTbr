@@ -1,8 +1,6 @@
 # Salmos 113
 
-[[Slms 112|← Salmos 112]] | [[Salmos]] | [[Slms 114|Salmos 114 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ para fazê-los sentar-se com príncipes, com os príncipes do seu povo.
 ###### 9 
 Dá um lar à estéril, e dela faz uma feliz mãe de filhos. Aleluia!
 
-***
 
-[[Slms 112|← Salmos 112]] | [[Salmos]] | [[Slms 114|Salmos 114 →]]

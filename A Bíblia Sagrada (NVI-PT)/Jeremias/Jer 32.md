@@ -1,8 +1,6 @@
 # Jeremias 32
 
-[[Jer 31|← Jeremias 31]] | [[Jeremias]] | [[Jer 33|Jeremias 33 →]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ De novo serão compradas propriedades nesta terra, da qual vocês dizem: "É uma
 ###### 44 
 Propriedades serão compradas por prata e escrituras serão assinadas e seladas diante de testemunhas no território de Benjamim, nos povoados ao redor de Jerusalém, nas cidades de Judá, e nas cidades dos montes, da Sefelá e do Neguebe, porque eu restaurarei a sorte deles', declara o Senhor".
 
-***
 
-[[Jer 31|← Jeremias 31]] | [[Jeremias]] | [[Jer 33|Jeremias 33 →]]

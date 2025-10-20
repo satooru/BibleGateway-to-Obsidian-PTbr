@@ -1,8 +1,6 @@
 # Salmos 128
 
-[[Slms 127|← Salmos 127]] | [[Salmos]] | [[Slms 129|Salmos 129 →]]
 
-***
 
 
 ###### 1 
@@ -23,6 +21,4 @@ Que o Senhor o abençoe desde Sião, para que você veja a prosperidade de Jerus
 ###### 6 
 e veja os filhos dos seus filhos. Haja paz em Israel!
 
-***
 
-[[Slms 127|← Salmos 127]] | [[Salmos]] | [[Slms 129|Salmos 129 →]]

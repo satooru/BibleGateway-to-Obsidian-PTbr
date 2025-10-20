@@ -1,8 +1,6 @@
 # Gênesis 35
 
-[[Gen 34|← Gênesis 34]] | [[Gênesis]] | [[Gen 36|Gênesis 36 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Isaque viveu cento e oitenta anos.
 ###### 29 
 Morreu em idade bem avançada e foi reunido aos seus antepassados. E seus filhos Esaú e Jacó o sepultaram.
 
-***
 
-[[Gen 34|← Gênesis 34]] | [[Gênesis]] | [[Gen 36|Gênesis 36 →]]

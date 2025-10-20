@@ -1,8 +1,6 @@
 # Números 30
 
-[[Num 29|← Números 29]] | [[Números]] | [[Num 31|Números 31 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Se, contudo, ele os anular algum tempo depois de ouvi-los, ele sofrerá as conse
 ###### 16 
 São essas as ordenanças que o Senhor deu a Moisés a respeito do relacionamento entre um homem e sua mulher, e entre um pai e sua filha moça que ainda vive na casa do pai.
 
-***
 
-[[Num 29|← Números 29]] | [[Números]] | [[Num 31|Números 31 →]]

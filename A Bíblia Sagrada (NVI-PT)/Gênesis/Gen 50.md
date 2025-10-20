@@ -1,8 +1,6 @@
 # Gênesis 50
 
-[[Gen 49|← Gênesis 49]] | [[Gênesis]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ E José fez que os filhos de Israel lhe prestassem um juramento, dizendo-lhes: "
 ###### 26 
 Morreu José com a idade de cento e dez anos. E, depois de embalsamado, foi colocado num sarcófago no Egito.
 
-***
 
-[[Gen 49|← Gênesis 49]] | [[Gênesis]]

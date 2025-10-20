@@ -1,8 +1,6 @@
 # 1 Reis 10
 
-[[1 Reis 9|← 1 Reis 9]] | [[1 Reis]] | [[1 Reis 11|1 Reis 11 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Os cavalos de Salomão eram importados do Egito e da Cilícia, onde os fornecedo
 ###### 29 
 Importavam do Egito um carro por sete quilos e duzentos gramas de prata, e um cavalo por um quilo e oitocentos gramas, e os exportavam para todos os reis dos hititas e dos arameus.
 
-***
 
-[[1 Reis 9|← 1 Reis 9]] | [[1 Reis]] | [[1 Reis 11|1 Reis 11 →]]

@@ -1,8 +1,6 @@
 # Isaías 43
 
-[[Isa 42|← Isaías 42]] | [[Isaías]] | [[Isa 44|Isaías 44 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Seu primeiro pai pecou; seus porta-vozes se rebelaram contra mim.
 ###### 28 
 Por isso envergonharei os líderes do templo, e entregarei Jacó à destruição e Israel à zombaria.
 
-***
 
-[[Isa 42|← Isaías 42]] | [[Isaías]] | [[Isa 44|Isaías 44 →]]

@@ -1,8 +1,6 @@
 # Lucas 17
 
-[[Luc 16|← Lucas 16]] | [[Lucas]] | [[Luc 18|Lucas 18 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Duas pessoas estarão no campo; uma será tirada e a outra deixada".
 ###### 37 
 "Onde, Senhor?", perguntaram eles. Ele respondeu: "Onde houver um cadáver, ali se ajuntarão os abutres".
 
-***
 
-[[Luc 16|← Lucas 16]] | [[Lucas]] | [[Luc 18|Lucas 18 →]]

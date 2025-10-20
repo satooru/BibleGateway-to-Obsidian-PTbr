@@ -1,8 +1,6 @@
 # Miqueias 1
 
-[[Miqueias]] | [[Miq 2|Miqueias 2 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Trarei um conquistador contra vocês que vivem em Maressa. A glória de Israel i
 ###### 16 
 Rapem a sua cabeça em pranto por causa dos filhos nos quais vocês se tanto se alegram; fiquem calvos como a águia, pois eles serão tirados vocês e levados para o exílio.
 
-***
 
-[[Miqueias]] | [[Miq 2|Miqueias 2 →]]

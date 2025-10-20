@@ -1,8 +1,6 @@
 # Salmos 19
 
-[[Slms 18|← Salmos 18]] | [[Salmos]] | [[Slms 20|Salmos 20 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Também guarda o teu servo dos pecados intencionais; que eles não me dominem! E
 ###### 14 
 Que as palavras da minha boca e a meditação do meu coração sejam agradáveis a ti, Senhor, minha Rocha e meu Resgatador!
 
-***
 
-[[Slms 18|← Salmos 18]] | [[Salmos]] | [[Slms 20|Salmos 20 →]]

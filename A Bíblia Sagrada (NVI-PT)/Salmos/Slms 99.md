@@ -1,8 +1,6 @@
 # Salmos 99
 
-[[Slms 98|← Salmos 98]] | [[Salmos]] | [[Slms 100|Salmos 100 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Tu lhes respondeste, Senhor, nosso Deus; para eles, tu eras um Deus perdoador, e
 ###### 9 
 Exaltem o Senhor, o nosso Deus; prostrem-se, voltados para o seu santo monte, porque o Senhor, o nosso Deus, é santo.
 
-***
 
-[[Slms 98|← Salmos 98]] | [[Salmos]] | [[Slms 100|Salmos 100 →]]

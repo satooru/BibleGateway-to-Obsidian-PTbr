@@ -1,8 +1,6 @@
 # Jeremias 10
 
-[[Jer 9|← Jeremias 9]] | [[Jeremias]] | [[Jer 11|Jeremias 11 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Corrige-me, Senhor, mas somente com justiça, não com ira, para que não me red
 ###### 25 
 Derrama a tua ira sobre as nações que não te conhecem, sobre os povos que não invocam o teu nome; pois eles devoraram Jacó, devoraram-no completamente e destruíram a sua terra.
 
-***
 
-[[Jer 9|← Jeremias 9]] | [[Jeremias]] | [[Jer 11|Jeremias 11 →]]

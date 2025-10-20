@@ -1,8 +1,6 @@
 # 1 Coríntios 9
 
-[[1 Cor 8|← 1 Coríntios 8]] | [[1 Coríntios]] | [[1 Cor 10|1 Coríntios 10 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Sendo assim, não corro como quem corre sem alvo, e não luto como quem esmurra 
 ###### 27 
 Mas esmurro o meu corpo e faço dele meu escravo, para que, depois de ter pregado aos outros, eu mesmo não venha a ser reprovado.
 
-***
 
-[[1 Cor 8|← 1 Coríntios 8]] | [[1 Coríntios]] | [[1 Cor 10|1 Coríntios 10 →]]

@@ -1,8 +1,6 @@
 # 2 Timóteo 4
 
-[[2 Tim 3|← 2 Timóteo 3]] | [[2 Timóteo]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Procure vir antes do inverno. Êubulo, Prudente, Lino, Cláudia e todos os irmã
 ###### 22 
 O Senhor seja com o seu espírito. A graça seja com vocês.
 
-***
 
-[[2 Tim 3|← 2 Timóteo 3]] | [[2 Timóteo]]

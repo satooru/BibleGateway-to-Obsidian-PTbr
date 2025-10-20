@@ -1,8 +1,6 @@
 # Isaías 57
 
-[[Isa 56|← Isaías 56]] | [[Isaías]] | [[Isa 58|Isaías 58 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Mas os ímpios são como o mar agitado, incapaz de sossegar e cujas águas expel
 ###### 21 
 "Para os ímpios não há paz", diz o meu Deus.
 
-***
 
-[[Isa 56|← Isaías 56]] | [[Isaías]] | [[Isa 58|Isaías 58 →]]

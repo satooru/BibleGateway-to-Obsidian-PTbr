@@ -1,8 +1,6 @@
 # Jeremias 20
 
-[[Jer 19|← Jeremias 19]] | [[Jeremias]] | [[Jer 21|Jeremias 21 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ mas Deus não me matou no ventre materno nem fez da minha mãe o meu túmulo, e 
 ###### 18 
 Por que saí do ventre materno? Só para ver dificuldades e tristezas, e terminar os meus dias na maior decepção?
 
-***
 
-[[Jer 19|← Jeremias 19]] | [[Jeremias]] | [[Jer 21|Jeremias 21 →]]

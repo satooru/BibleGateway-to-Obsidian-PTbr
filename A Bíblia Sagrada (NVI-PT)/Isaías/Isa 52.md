@@ -1,8 +1,6 @@
 # Isaías 52
 
-[[Isa 51|← Isaías 51]] | [[Isaías]] | [[Isa 53|Isaías 53 →]]
 
-***
 
 
 ###### 1 
@@ -50,6 +48,4 @@ Assim como houve muitos que ficaram pasmados diante dele; sua aparência estava 
 ###### 15 
 de igual modo ele aspergirá muitas nações, e reis calarão a boca por causa dele. Pois aquilo que não lhes foi dito verão, e o que não ouviram compreenderão.
 
-***
 
-[[Isa 51|← Isaías 51]] | [[Isaías]] | [[Isa 53|Isaías 53 →]]

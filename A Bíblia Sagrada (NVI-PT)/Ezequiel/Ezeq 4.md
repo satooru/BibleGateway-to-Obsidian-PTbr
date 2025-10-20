@@ -1,8 +1,6 @@
 # Ezequiel 4
 
-[[Ezeq 3|← Ezequiel 3]] | [[Ezequiel]] | [[Ezeq 5|Ezequiel 5 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ E acrescentou: "Filho do homem, cortarei o suprimento de comida em Jerusalém. O
 ###### 17 
 pois haverá falta de comida e de água. Ficarão chocados com a aparência uns aos outros, e definharão por causa de sua iniqüidade.
 
-***
 
-[[Ezeq 3|← Ezequiel 3]] | [[Ezequiel]] | [[Ezeq 5|Ezequiel 5 →]]

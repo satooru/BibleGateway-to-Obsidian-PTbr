@@ -1,8 +1,6 @@
 # Mateus 10
 
-[[Mat 9|← Mateus 9]] | [[Mateus]] | [[Mat 11|Mateus 11 →]]
 
-***
 
 
 ###### 1 
@@ -131,6 +129,4 @@ Quem recebe um profeta, porque ele é profeta, receberá a recompensa de profeta
 ###### 42 
 E se alguém der mesmo que seja apenas um copo de água fria a um destes pequeninos, porque ele é meu discípulo, eu lhes asseguro que não perderá a sua recompensa".
 
-***
 
-[[Mat 9|← Mateus 9]] | [[Mateus]] | [[Mat 11|Mateus 11 →]]

@@ -1,8 +1,6 @@
 # Hebreus 6
 
-[[Hebr 5|← Hebreus 5]] | [[Hebreus]] | [[Hebr 7|Hebreus 7 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Temos esta esperança como âncora da alma, firme e segura, a qual adentra o san
 ###### 20 
 onde Jesus, que nos precedeu, entrou em nosso lugar, tornando-se sumo sacerdote para sempre, segundo a ordem de Melquisedeque.
 
-***
 
-[[Hebr 5|← Hebreus 5]] | [[Hebreus]] | [[Hebr 7|Hebreus 7 →]]

@@ -1,8 +1,6 @@
 # Levítico 1
 
-[[Levítico]] | [[Lev 2|Levítico 2 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Ele retirará o papo com o seu conteúdo e o jogará no lado leste do altar, ond
 ###### 17 
 Rasgará a ave pelas asas, sem dividi-la totalmente, e então o sacerdote a queimará sobre a lenha acesa no altar. É um holocausto, oferta preparada no fogo, de aroma agradável ao Senhor.
 
-***
 
-[[Levítico]] | [[Lev 2|Levítico 2 →]]

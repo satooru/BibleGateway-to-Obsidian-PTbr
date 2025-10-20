@@ -1,8 +1,6 @@
 # Ezequiel 28
 
-[[Ezeq 27|← Ezequiel 27]] | [[Ezequiel]] | [[Ezeq 29|Ezequiel 29 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Enviarei uma peste sobre você e farei sangue correr em suas ruas. Os mortos cai
 ###### 26 
 Eles viverão ali em segurança, construirão casas e plantarão vinhas; viverão em segurança quando eu castigar todos os seus vizinhos que lhes fizeram mal. Então eles saberão que eu sou o Senhor, o seu Deus".
 
-***
 
-[[Ezeq 27|← Ezequiel 27]] | [[Ezequiel]] | [[Ezeq 29|Ezequiel 29 →]]

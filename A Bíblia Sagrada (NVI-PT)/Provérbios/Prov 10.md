@@ -1,8 +1,6 @@
 # Provérbios 10
 
-[[Prov 9|← Provérbios 9]] | [[Provérbios]] | [[Prov 11|Provérbios 11 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ A boca do justo produz sabedoria, mas a língua perversa será extirpada.
 ###### 32 
 Os lábios do justo sabem o que é próprio, mas a boca dos ímpios só conhece a perversidade.
 
-***
 
-[[Prov 9|← Provérbios 9]] | [[Provérbios]] | [[Prov 11|Provérbios 11 →]]

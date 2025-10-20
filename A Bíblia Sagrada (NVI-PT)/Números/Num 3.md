@@ -1,8 +1,6 @@
 # Números 3
 
-[[Num 2|← Números 2]] | [[Números]] | [[Num 4|Números 4 →]]
 
-***
 
 
 ###### 1 
@@ -158,6 +156,4 @@ Dos primeiros filhos dos israelitas ele recolheu prata no peso de quase dezessei
 ###### 51 
 Moisés entregou a Arão e aos filhos dele a prata para o resgate, conforme a ordem que recebera do Senhor.
 
-***
 
-[[Num 2|← Números 2]] | [[Números]] | [[Num 4|Números 4 →]]

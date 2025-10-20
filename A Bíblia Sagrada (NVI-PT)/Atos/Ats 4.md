@@ -1,8 +1,6 @@
 # Atos 4
 
-[[Ats 3|← Atos 3]] | [[Atos]] | [[Ats 5|Atos 5 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ José, um levita de Chipre a quem os apóstolos deram o nome de Barnabé, que si
 ###### 37 
 vendeu um campo que possuía, trouxe o dinheiro e o colocou aos pés dos apóstolos.
 
-***
 
-[[Ats 3|← Atos 3]] | [[Atos]] | [[Ats 5|Atos 5 →]]

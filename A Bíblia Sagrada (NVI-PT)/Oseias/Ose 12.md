@@ -1,8 +1,6 @@
 # Oseias 12
 
-[[Ose 11|← Oseias 11]] | [[Oseias]] | [[Ose 13|Oseias 13 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ O Senhor usou um profeta para tirar Israel do Egito, e por meio de um profeta cu
 ###### 14 
 Efraim amargamente o provocou à ira; seu Senhor fará cair sobre ele a culpa do sangue que derramou e lhe devolverá o seu desprezo.
 
-***
 
-[[Ose 11|← Oseias 11]] | [[Oseias]] | [[Ose 13|Oseias 13 →]]

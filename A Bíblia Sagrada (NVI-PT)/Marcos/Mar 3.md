@@ -1,8 +1,6 @@
 # Marcos 3
 
-[[Mar 2|← Marcos 2]] | [[Marcos]] | [[Mar 4|Marcos 4 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Então olhou para os que estavam assentados ao seu redor e disse: "Aqui estão m
 ###### 35 
 Quem faz a vontade de Deus, este é meu irmão, minha irmã e minha mãe".
 
-***
 
-[[Mar 2|← Marcos 2]] | [[Marcos]] | [[Mar 4|Marcos 4 →]]

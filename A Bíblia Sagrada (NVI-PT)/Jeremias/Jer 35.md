@@ -1,8 +1,6 @@
 # Jeremias 35
 
-[[Jer 34|← Jeremias 34]] | [[Jeremias]] | [[Jer 36|Jeremias 36 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Jeremias disse à comunidade dos recabitas: "Assim diz o Senhor dos Exércitos, 
 ###### 19 
 Por isso, assim diz o Senhor dos Exércitos, Deus de Israel: 'Jamais faltará a Jonadabe, filho de Recabe, um descendente que me sirva'".
 
-***
 
-[[Jer 34|← Jeremias 34]] | [[Jeremias]] | [[Jer 36|Jeremias 36 →]]

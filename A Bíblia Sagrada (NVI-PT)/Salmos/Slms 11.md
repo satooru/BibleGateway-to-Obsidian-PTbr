@@ -1,8 +1,6 @@
 # Salmos 11
 
-[[Slms 10|← Salmos 10]] | [[Salmos]] | [[Slms 12|Salmos 12 →]]
 
-***
 
 
 ###### 1 
@@ -26,6 +24,4 @@ Sobre os ímpios ele fará chover brasas ardentes e enxofre incandescente; vento
 ###### 7 
 Pois o Senhor é justo, e ama a justiça; os retos verão a sua face.
 
-***
 
-[[Slms 10|← Salmos 10]] | [[Salmos]] | [[Slms 12|Salmos 12 →]]

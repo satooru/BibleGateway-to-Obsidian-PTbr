@@ -1,8 +1,6 @@
 # Salmos 38
 
-[[Slms 37|← Salmos 37]] | [[Salmos]] | [[Slms 39|Salmos 39 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Senhor, não me abandones! Não fiques longe de mim, ó meu Deus!
 ###### 22 
 Apressa-te a ajudar-me, Senhor, meu Salvador!
 
-***
 
-[[Slms 37|← Salmos 37]] | [[Salmos]] | [[Slms 39|Salmos 39 →]]

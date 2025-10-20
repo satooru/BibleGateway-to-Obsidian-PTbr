@@ -1,8 +1,6 @@
 # Êxodo 3
 
-[[Exod 2|← Êxodo 2]] | [[Êxodo]] | [[Exod 4|Êxodo 4 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Por isso estenderei a minha mão e ferirei os egípcios com todas as maravilhas 
 ###### 22 
 Todas as israelitas pedirão às suas vizinhas, e às mulheres que estiverem hospedando em casa, objetos de prata e de ouro, e roupas, que vocês porão em seus filhos e em suas filhas. Assim vocês despojarão os egípcios".
 
-***
 
-[[Exod 2|← Êxodo 2]] | [[Êxodo]] | [[Exod 4|Êxodo 4 →]]

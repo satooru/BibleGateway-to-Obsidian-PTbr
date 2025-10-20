@@ -1,8 +1,6 @@
 # Gênesis 41
 
-[[Gen 40|← Gênesis 40]] | [[Gênesis]] | [[Gen 42|Gênesis 42 →]]
 
-***
 
 
 ###### 1 
@@ -176,6 +174,4 @@ Quando a fome já se havia espalhado por toda a terra, José mandou abrir os loc
 ###### 57 
 E de toda a terra vinha gente ao Egito para comprar trigo de José, porquanto a fome se agravava em toda parte.
 
-***
 
-[[Gen 40|← Gênesis 40]] | [[Gênesis]] | [[Gen 42|Gênesis 42 →]]

@@ -1,8 +1,6 @@
 # Josué 7
 
-[[Josué 6|← Josué 6]] | [[Josué]] | [[Josué 8|Josué 8 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Disse Josué: "Por que você nos causou esta desgraça? Hoje o Senhor lhe causar
 ###### 26 
 Sobre Acã ergueram um grande monte de pedras, que existe até hoje. Então o Senhor se afastou do fogo da sua ira. Por isso foi dado àquele lugar o nome de vale de Acor, nome que permanece até hoje.
 
-***
 
-[[Josué 6|← Josué 6]] | [[Josué]] | [[Josué 8|Josué 8 →]]

@@ -1,8 +1,6 @@
 # Jeremias 9
 
-[[Jer 8|← Jeremias 8]] | [[Jeremias]] | [[Jer 10|Jeremias 10 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ mas quem se gloriar, glorie-se nisto: em compreender-me e conhecer-me, pois eu s
 ###### 26 
 como também o Egito, Judá, Edom, Amom, Moabe e todos os que rapam a cabeça e vivem no deserto; porque todas essas nações são incircuncisas, e a comunidade de Israel tem o coração obstinado."
 
-***
 
-[[Jer 8|← Jeremias 8]] | [[Jeremias]] | [[Jer 10|Jeremias 10 →]]

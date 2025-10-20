@@ -1,8 +1,6 @@
 # Deuteronômio 13
 
-[[Deut 12|← Deuteronômio 12]] | [[Deuteronômio]] | [[Deut 14|Deuteronômio 14 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Não seja encontrado em suas mãos nada do que foi destinado à destruição, pa
 ###### 18 
 somente se obedecerem ao Senhor, o seu Deus, guardando todos os seus mandamentos, que lhes estou dando, e fazendo o que é justo para ele.
 
-***
 
-[[Deut 12|← Deuteronômio 12]] | [[Deuteronômio]] | [[Deut 14|Deuteronômio 14 →]]

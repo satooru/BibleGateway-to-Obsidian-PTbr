@@ -1,8 +1,6 @@
 # Ezequiel 43
 
-[[Ezeq 42|← Ezequiel 42]] | [[Ezequiel]] | [[Ezeq 44|Ezequiel 44 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Durante sete dias os sacerdotes farão propiciação pelo altar e o purificarão
 ###### 27 
 No final desses dias, a partir do oitavo dia, os sacerdotes apresentarão os holocaustos e os sacrifícios de comunhão de vocês sobre o altar. Então eu os aceitarei. Palavra do Soberano, o Senhor".
 
-***
 
-[[Ezeq 42|← Ezequiel 42]] | [[Ezequiel]] | [[Ezeq 44|Ezequiel 44 →]]

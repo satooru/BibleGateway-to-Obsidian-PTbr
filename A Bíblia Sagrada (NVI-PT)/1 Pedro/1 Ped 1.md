@@ -1,8 +1,6 @@
 # 1 Pedro 1
 
-[[1 Pedro]] | [[1 Ped 2|1 Pedro 2 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Pois "toda a humanidade é como a relva, e toda a sua glória, como a flor da re
 ###### 25 
 mas a palavra do Senhor permanece para sempre". Essa é a palavra que lhes foi anunciada.
 
-***
 
-[[1 Pedro]] | [[1 Ped 2|1 Pedro 2 →]]

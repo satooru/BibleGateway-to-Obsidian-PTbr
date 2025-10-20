@@ -1,8 +1,6 @@
 # Jeremias 16
 
-[[Jer 15|← Jeremias 15]] | [[Jeremias]] | [[Jer 17|Jeremias 17 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Pode o homem mortal fazer os seus próprios deuses? Sim, mas estes não seriam d
 ###### 21 
 "Portanto eu lhes ensinarei; desta vez eu lhes ensinarei sobre o meu poder e sobre a minha força. Então saberão que o meu nome é Senhor.
 
-***
 
-[[Jer 15|← Jeremias 15]] | [[Jeremias]] | [[Jer 17|Jeremias 17 →]]

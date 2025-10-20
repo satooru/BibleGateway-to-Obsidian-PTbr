@@ -1,8 +1,6 @@
 # 2 Reis 25
 
-[[2 Reis 24|← 2 Reis 24]] | [[2 Reis]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Assim, Joaquim deixou suas vestes de prisão e pelo resto de sua vida comeu à m
 ###### 30 
 E diariamente, enquanto viveu, Joaquim recebeu uma pensão do rei.
 
-***
 
-[[2 Reis 24|← 2 Reis 24]] | [[2 Reis]]

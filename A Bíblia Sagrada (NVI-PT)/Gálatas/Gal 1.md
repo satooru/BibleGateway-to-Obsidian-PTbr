@@ -1,8 +1,6 @@
 # Gálatas 1
 
-[[Gálatas]] | [[Gal 2|Gálatas 2 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Apenas ouviam dizer: "Aquele que antes nos perseguia, agora está anunciando a f
 ###### 24 
 E glorificavam a Deus por minha causa.
 
-***
 
-[[Gálatas]] | [[Gal 2|Gálatas 2 →]]

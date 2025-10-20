@@ -1,8 +1,6 @@
 # Filemon 1
 
-[[Filemon]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ assim como também Marcos, Aristarco, Demas e Lucas, meus cooperadores.
 ###### 25 
 A graça do Senhor Jesus Cristo seja com o espírito de todos vocês.
 
-***
 
-[[Filemon]]

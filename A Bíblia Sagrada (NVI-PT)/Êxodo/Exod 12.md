@@ -1,8 +1,6 @@
 # Êxodo 12
 
-[[Exod 11|← Êxodo 11]] | [[Êxodo]] | [[Exod 13|Êxodo 13 →]]
 
-***
 
 
 ###### 1 
@@ -158,6 +156,4 @@ Todos os israelitas fizeram como o Senhor tinha ordenado a Moisés e a Arão.
 ###### 51 
 No mesmo dia o Senhor tirou os israelitas do Egito, organizados segundo as suas divisões.
 
-***
 
-[[Exod 11|← Êxodo 11]] | [[Êxodo]] | [[Exod 13|Êxodo 13 →]]

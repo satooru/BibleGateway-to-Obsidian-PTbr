@@ -1,8 +1,6 @@
 # Salmos 129
 
-[[Slms 128|← Salmos 128]] | [[Salmos]] | [[Slms 130|Salmos 130 →]]
 
-***
 
 
 ###### 1 
@@ -29,6 +27,4 @@ que não enche as mãos do ceifeiro nem os braços daquele que faz os fardos.
 ###### 8 
 E que ninguém que passa diga: "Seja sobre vocês a bênção do Senhor; nós os abençoamos em nome do Senhor!"
 
-***
 
-[[Slms 128|← Salmos 128]] | [[Salmos]] | [[Slms 130|Salmos 130 →]]

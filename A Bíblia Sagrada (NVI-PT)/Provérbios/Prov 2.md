@@ -1,8 +1,6 @@
 # Provérbios 2
 
-[[Prov 1|← Provérbios 1]] | [[Provérbios]] | [[Prov 3|Provérbios 3 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Pois os justos habitarão na terra, e os íntegros nela permanecerão;
 ###### 22 
 mas os ímpios serão eliminados da terra, e dela os infiéis serão arrancados.
 
-***
 
-[[Prov 1|← Provérbios 1]] | [[Provérbios]] | [[Prov 3|Provérbios 3 →]]

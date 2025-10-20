@@ -1,8 +1,6 @@
 # Mateus 17
 
-[[Mat 16|← Mateus 16]] | [[Mateus]] | [[Mat 18|Mateus 18 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Quando Jesus e seus discípulos chegaram a Cafarnaum, os coletores do imposto de
 ###### 27 
 Mas, para não escandalizá-los, vá ao mar e jogue o anzol. Tire o primeiro peixe que você pegar, abra-lhe a boca, e você encontrará uma moeda de quatro dracmas. Pegue-a e entregue-a a eles, para pagar o meu imposto e o seu".
 
-***
 
-[[Mat 16|← Mateus 16]] | [[Mateus]] | [[Mat 18|Mateus 18 →]]

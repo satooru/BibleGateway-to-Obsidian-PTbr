@@ -1,8 +1,6 @@
 # 2 Samuel 9
 
-[[2 Sam 8|← 2 Samuel 8]] | [[2 Samuel]] | [[2 Sam 10|2 Samuel 10 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Mefibosete tinha um filho ainda jovem chamado Mica. E todos os que moravam na ca
 ###### 13 
 Então Mefibosete, que era aleijado dos pés, foi morar em Jerusalém, pois passou a comer sempre à mesa do rei.
 
-***
 
-[[2 Sam 8|← 2 Samuel 8]] | [[2 Samuel]] | [[2 Sam 10|2 Samuel 10 →]]

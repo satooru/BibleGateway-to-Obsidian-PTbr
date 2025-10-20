@@ -1,8 +1,6 @@
 # Jeremias 39
 
-[[Jer 38|← Jeremias 38]] | [[Jeremias]] | [[Jer 40|Jeremias 40 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Mas eu o resgatarei naquele dia", declara o Senhor; "você não será entregue n
 ###### 18 
 Eu certamente o resgatarei; você não morrerá à espada, mas escapará com vida, porque você confia em mim", declara o Senhor.
 
-***
 
-[[Jer 38|← Jeremias 38]] | [[Jeremias]] | [[Jer 40|Jeremias 40 →]]

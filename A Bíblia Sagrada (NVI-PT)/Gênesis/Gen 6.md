@@ -1,8 +1,6 @@
 # Gênesis 6
 
-[[Gen 5|← Gênesis 5]] | [[Gênesis]] | [[Gen 7|Gênesis 7 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ E armazene todo tipo de alimento, para que você e eles tenham mantimento".
 ###### 22 
 Noé fez tudo exatamente como Deus lhe tinha ordenado.
 
-***
 
-[[Gen 5|← Gênesis 5]] | [[Gênesis]] | [[Gen 7|Gênesis 7 →]]

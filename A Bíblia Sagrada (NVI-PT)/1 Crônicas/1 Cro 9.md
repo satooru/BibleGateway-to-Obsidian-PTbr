@@ -1,8 +1,6 @@
 # 1 Crônicas 9
 
-[[1 Cro 8|← 1 Crônicas 8]] | [[1 Crônicas]] | [[1 Cro 10|1 Crônicas 10 →]]
 
-***
 
 
 ###### 1 
@@ -137,6 +135,4 @@ Mosa gerou Bineá, cujo filho foi Refaías; o filho deste foi Eleasa, pai de Aze
 ###### 44 
 Azel teve seis filhos, e os nomes deles foram: Azricão, Bocru, Ismael, Searias, Obadias e Hanã. Esses foram os filhos de Azel.
 
-***
 
-[[1 Cro 8|← 1 Crônicas 8]] | [[1 Crônicas]] | [[1 Cro 10|1 Crônicas 10 →]]

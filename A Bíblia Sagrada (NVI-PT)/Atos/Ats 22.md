@@ -1,8 +1,6 @@
 # Atos 22
 
-[[Ats 21|← Atos 21]] | [[Atos]] | [[Ats 23|Atos 23 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ Os que iam interrogá-lo retiraram-se imediatamente. O próprio comandante ficou
 ###### 30 
 No dia seguinte, visto que o comandante queria descobrir exatamente por que Paulo estava sendo acusado pelos judeus, libertou-o e ordenou que se reunissem os chefes dos sacerdotes e todo o Sinédrio. Então, trazendo Paulo, apresentou-o a eles.
 
-***
 
-[[Ats 21|← Atos 21]] | [[Atos]] | [[Ats 23|Atos 23 →]]

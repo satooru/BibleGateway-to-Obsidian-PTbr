@@ -1,8 +1,6 @@
 # Miqueias 7
 
-[[Miq 6|← Miqueias 6]] | [[Miqueias]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ De novo terás compaixão de nós; pisarás as nossas maldades e atirarás todos
 ###### 20 
 Mostrarás fidelidade a Jacó, e bondade a Abraão, conforme prometeste sob juramento aos nossos antepassados, na antigüidade.
 
-***
 
-[[Miq 6|← Miqueias 6]] | [[Miqueias]]

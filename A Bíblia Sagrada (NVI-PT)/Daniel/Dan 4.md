@@ -1,8 +1,6 @@
 # Daniel 4
 
-[[Dan 3|← Daniel 3]] | [[Daniel]] | [[Dan 5|Daniel 5 →]]
 
-***
 
 
 ###### 1 
@@ -116,6 +114,4 @@ Naquele momento voltou-me o entendimento, e eu recuperei a honra, a majestade e 
 ###### 37 
 Agora eu, Nabucodonosor, louvo, exalto e glorifico o Rei dos céus, porque tudo o que ele faz é certo, e todos os seus caminhos são justos. E ele tem poder para humilhar aqueles que vivem com arrogância.
 
-***
 
-[[Dan 3|← Daniel 3]] | [[Daniel]] | [[Dan 5|Daniel 5 →]]

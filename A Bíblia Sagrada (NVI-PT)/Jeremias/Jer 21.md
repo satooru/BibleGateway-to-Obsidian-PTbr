@@ -1,8 +1,6 @@
 # Jeremias 21
 
-[[Jer 20|← Jeremias 20]] | [[Jeremias]] | [[Jer 22|Jeremias 22 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Eu estou contra você, Jerusalém! Você que está entronizada acima deste vale,
 ###### 14 
 Eu os castigarei de acordo com as suas obras', diz o Senhor. 'Porei fogo em sua floresta, que consumirá tudo ao redor'".
 
-***
 
-[[Jer 20|← Jeremias 20]] | [[Jeremias]] | [[Jer 22|Jeremias 22 →]]

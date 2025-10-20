@@ -1,8 +1,6 @@
 # Joel 2
 
-[[Joel 1|← Joel 1]] | [[Joel]] | [[Joel 3|Joel 3 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ O sol se tornará em trevas, e a lua em sangue, antes que venha o grande e temí
 ###### 32 
 E todo aquele que invocar o nome do Senhor será salvo, pois, conforme prometeu o Senhor, no monte Sião e em Jerusalém haverá livramento para os sobreviventes, para aqueles a quem o Senhor chamar.
 
-***
 
-[[Joel 1|← Joel 1]] | [[Joel]] | [[Joel 3|Joel 3 →]]

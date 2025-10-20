@@ -1,8 +1,6 @@
 # Gênesis 20
 
-[[Gen 19|← Gênesis 19]] | [[Gênesis]] | [[Gen 21|Gênesis 21 →]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ A seguir Abraão orou a Deus, e Deus curou Abimeleque, sua mulher e suas servas,
 ###### 18 
 porque o Senhor havia tornado estéreis todas as mulheres da casa de Abimeleque por causa de Sara, mulher de Abraão.
 
-***
 
-[[Gen 19|← Gênesis 19]] | [[Gênesis]] | [[Gen 21|Gênesis 21 →]]

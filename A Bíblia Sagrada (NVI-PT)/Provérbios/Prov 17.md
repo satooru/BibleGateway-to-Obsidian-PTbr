@@ -1,8 +1,6 @@
 # Provérbios 17
 
-[[Prov 16|← Provérbios 16]] | [[Provérbios]] | [[Prov 18|Provérbios 18 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Quem tem conhecimento é comedido no falar, e quem tem entendimento é de espír
 ###### 28 
 Até o insensato passará por sábio, se ficar quieto, e, se contiver a língua, parecerá que tem discernimento.
 
-***
 
-[[Prov 16|← Provérbios 16]] | [[Provérbios]] | [[Prov 18|Provérbios 18 →]]

@@ -1,8 +1,6 @@
 # Salmos 86
 
-[[Slms 85|← Salmos 85]] | [[Salmos]] | [[Slms 87|Salmos 87 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Volta-te para mim! Tem misericórdia de mim! Concede a tua força a teu servo e 
 ###### 17 
 Dá-me um sinal da tua bondade, para que os meus inimigos vejam e sejam humilhados, pois tu, Senhor, me ajudaste e me consolaste.
 
-***
 
-[[Slms 85|← Salmos 85]] | [[Salmos]] | [[Slms 87|Salmos 87 →]]

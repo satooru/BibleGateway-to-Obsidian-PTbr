@@ -1,8 +1,6 @@
 # Salmos 5
 
-[[Slms 4|← Salmos 4]] | [[Salmos]] | [[Slms 6|Salmos 6 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Alegrem-se, porém, todos os que se refugiam em ti; cantem sempre de alegria! Es
 ###### 12 
 Pois tu, Senhor, abençoas o justo; o teu favor o protege como um escudo.
 
-***
 
-[[Slms 4|← Salmos 4]] | [[Salmos]] | [[Slms 6|Salmos 6 →]]

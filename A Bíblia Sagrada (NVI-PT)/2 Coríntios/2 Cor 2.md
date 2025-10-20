@@ -1,8 +1,6 @@
 # 2 Coríntios 2
 
-[[2 Cor 1|← 2 Coríntios 1]] | [[2 Coríntios]] | [[2 Cor 3|2 Coríntios 3 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Para estes somos cheiro de morte; para aqueles, fragrância de vida. Mas quem es
 ###### 17 
 Ao contrário de muitos, não negociamos a palavra de Deus visando lucro; antes, em Cristo falamos diante de Deus com sinceridade, como homens enviados por Deus.
 
-***
 
-[[2 Cor 1|← 2 Coríntios 1]] | [[2 Coríntios]] | [[2 Cor 3|2 Coríntios 3 →]]

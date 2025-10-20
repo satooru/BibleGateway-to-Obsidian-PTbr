@@ -1,8 +1,6 @@
 # 2 Crônicas 5
 
-[[2 Cro 4|← 2 Crônicas 4]] | [[2 Crônicas]] | [[2 Cro 6|2 Crônicas 6 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Os que tocavam cornetas e os cantores, em uníssono, louvaram e agradeceram ao S
 ###### 14 
 de forma que os sacerdotes não podiam desempenhar o seu serviço, pois a glória do Senhor encheu o templo de Deus.
 
-***
 
-[[2 Cro 4|← 2 Crônicas 4]] | [[2 Crônicas]] | [[2 Cro 6|2 Crônicas 6 →]]

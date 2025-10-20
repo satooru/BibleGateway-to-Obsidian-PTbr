@@ -1,8 +1,6 @@
 # Ezequiel 47
 
-[[Ezeq 46|← Ezequiel 46]] | [[Ezequiel]] | [[Ezeq 48|Ezequiel 48 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Vocês a distribuirão como herança para vocês mesmos e para os estrangeiros r
 ###### 23 
 Qualquer que seja a tribo na qual o estrangeiro se instale, ali vocês lhe darão a herança que lhe cabe". Palavra do Soberano, o Senhor.
 
-***
 
-[[Ezeq 46|← Ezequiel 46]] | [[Ezequiel]] | [[Ezeq 48|Ezequiel 48 →]]

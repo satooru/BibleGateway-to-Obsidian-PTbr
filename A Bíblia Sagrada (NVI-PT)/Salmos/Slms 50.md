@@ -1,8 +1,6 @@
 # Salmos 50
 
-[[Slms 49|← Salmos 49]] | [[Salmos]] | [[Slms 51|Salmos 51 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Ficaria eu calado diante de tudo o que você tem feito? Você pensa que eu sou c
 ###### 23 
 Quem me oferece sua gratidão como sacrifício, honra-me, e eu mostrarei a salvação de Deus ao que anda nos meus caminhos".
 
-***
 
-[[Slms 49|← Salmos 49]] | [[Salmos]] | [[Slms 51|Salmos 51 →]]

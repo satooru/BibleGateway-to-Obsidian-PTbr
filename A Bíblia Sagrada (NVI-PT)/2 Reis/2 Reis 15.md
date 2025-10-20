@@ -1,8 +1,6 @@
 # 2 Reis 15
 
-[[2 Reis 14|← 2 Reis 14]] | [[2 Reis]] | [[2 Reis 16|2 Reis 16 →]]
 
-***
 
 
 ###### 1 
@@ -119,6 +117,4 @@ Os demais acontecimentos do reinado de Jotão e as suas realizações estão esc
 ###### 38 
 Jotão descansou com os seus antepassados e foi sepultado junto a eles na Cidade de Davi, seu predecessor. Seu filho Acaz foi o seu sucessor.
 
-***
 
-[[2 Reis 14|← 2 Reis 14]] | [[2 Reis]] | [[2 Reis 16|2 Reis 16 →]]

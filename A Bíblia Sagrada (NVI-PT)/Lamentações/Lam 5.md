@@ -1,8 +1,6 @@
 # Lamentações 5
 
-[[Lam 4|← Lamentações 4]] | [[Lamentações]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Restaura-nos para ti, Senhor, para que voltemos; renova os nossos dias como os d
 ###### 22 
 a não ser que já nos tenhas rejeitado completamente e a tua ira contra nós não tenha limite!
 
-***
 
-[[Lam 4|← Lamentações 4]] | [[Lamentações]]

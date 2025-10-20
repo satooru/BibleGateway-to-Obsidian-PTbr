@@ -1,8 +1,6 @@
 # Gênesis 31
 
-[[Gen 30|← Gênesis 30]] | [[Gênesis]] | [[Gen 32|Gênesis 32 →]]
 
-***
 
 
 ###### 1 
@@ -170,6 +168,4 @@ Ofereceu um sacrifício no monte e chamou os parentes que lá estavam para uma r
 ###### 55 
 Na manhã seguinte, Labão beijou seus netos e suas filhas e os abençoou, e depois voltou para a sua terra.
 
-***
 
-[[Gen 30|← Gênesis 30]] | [[Gênesis]] | [[Gen 32|Gênesis 32 →]]

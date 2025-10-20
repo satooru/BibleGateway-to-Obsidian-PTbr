@@ -1,8 +1,6 @@
 # Salmos 70
 
-[[Slms 69|← Salmos 69]] | [[Salmos]] | [[Slms 71|Salmos 71 →]]
 
-***
 
 
 ###### 1 
@@ -20,6 +18,4 @@ Mas regozijem-se e alegrem-se em ti todos os que te buscam; digam sempre os que 
 ###### 5 
 Quanto a mim, sou pobre e necessitado; apressa-te, ó Deus. Tu és o meu socorro e o meu libertador; Senhor, não te demores!
 
-***
 
-[[Slms 69|← Salmos 69]] | [[Salmos]] | [[Slms 71|Salmos 71 →]]

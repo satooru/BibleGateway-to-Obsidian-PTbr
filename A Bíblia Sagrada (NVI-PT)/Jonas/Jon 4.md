@@ -1,8 +1,6 @@
 # Jonas 4
 
-[[Jon 3|← Jonas 3]] | [[Jonas]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ Mas o Senhor lhe disse: "Você tem pena dessa planta, embora não a tenha podado
 ###### 11 
 Contudo, Nínive tem mais de cento e vinte mil pessoas que não sabem nem distinguir a mão direita da esquerda, além de muitos rebanhos. Não deveria eu ter pena dessa grande cidade?"
 
-***
 
-[[Jon 3|← Jonas 3]] | [[Jonas]]

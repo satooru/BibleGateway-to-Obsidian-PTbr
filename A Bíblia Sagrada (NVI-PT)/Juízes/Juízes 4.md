@@ -1,8 +1,6 @@
 # Juízes 4
 
-[[Juízes 3|← Juízes 3]] | [[Juízes]] | [[Juízes 5|Juízes 5 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Naquele dia Deus subjugou Jabim, o rei cananeu, perante os israelitas.
 ###### 24 
 E os israelitas atacaram cada vez mais a Jabim, o rei cananeu, até que eles o destruíram.
 
-***
 
-[[Juízes 3|← Juízes 3]] | [[Juízes]] | [[Juízes 5|Juízes 5 →]]

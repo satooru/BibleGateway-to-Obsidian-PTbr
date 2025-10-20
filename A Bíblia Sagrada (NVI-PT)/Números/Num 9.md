@@ -1,8 +1,6 @@
 # Números 9
 
-[[Num 8|← Números 8]] | [[Números]] | [[Num 10|Números 10 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Quer a nuvem ficasse sobre o tabernáculo dois dias, quer um mês, quer mais tem
 ###### 23 
 Conforme a ordem do Senhor acampavam, e conforme a ordem do Senhor partiam. Nesse meio tempo, cumpriam suas responsabilidades para com o Senhor, de acordo com as suas ordens, anunciadas por Moisés.
 
-***
 
-[[Num 8|← Números 8]] | [[Números]] | [[Num 10|Números 10 →]]

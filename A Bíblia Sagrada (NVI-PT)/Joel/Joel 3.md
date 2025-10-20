@@ -1,8 +1,6 @@
 # Joel 3
 
-[[Joel 2|← Joel 2]] | [[Joel]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Judá será habitada para sempre e Jerusalém por todas as gerações.
 ###### 21 
 Sua culpa de sangue, ainda não perdoada, eu a perdoarei." O Senhor habita em Sião!
 
-***
 
-[[Joel 2|← Joel 2]] | [[Joel]]

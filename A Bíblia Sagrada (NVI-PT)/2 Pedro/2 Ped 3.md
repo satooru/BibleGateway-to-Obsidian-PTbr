@@ -1,8 +1,6 @@
 # 2 Pedro 3
 
-[[2 Ped 2|← 2 Pedro 2]] | [[2 Pedro]]
 
-***
 
 
 ###### 1 
@@ -59,6 +57,4 @@ Portanto, amados, sabendo disso, guardem-se para que não sejam levados pelo err
 ###### 18 
 Cresçam, porém, na graça e no conhecimento de nosso Senhor e Salvador Jesus Cristo. A ele seja a glória, agora e para sempre! Amém.
 
-***
 
-[[2 Ped 2|← 2 Pedro 2]] | [[2 Pedro]]

@@ -1,8 +1,6 @@
 # Eclesiastes 7
 
-[[Ecl 6|← Eclesiastes 6]] | [[Eclesiastes]] | [[Ecl 8|Eclesiastes 8 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ sim, durante essa minha busca que ainda não terminou, entre mil homens descobri
 ###### 29 
 Assim, cheguei a esta conclusão: Deus fez os homens justos, mas eles foram em busca de muitas intrigas."
 
-***
 
-[[Ecl 6|← Eclesiastes 6]] | [[Eclesiastes]] | [[Ecl 8|Eclesiastes 8 →]]

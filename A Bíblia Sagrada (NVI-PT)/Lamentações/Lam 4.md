@@ -1,8 +1,6 @@
 # Lamentações 4
 
-[[Lam 3|← Lamentações 3]] | [[Lamentações]] | [[Lam 5|Lamentações 5 →]]
 
-***
 
 
 ###### 1 
@@ -71,6 +69,4 @@ Alegre-se e exulte, ó terra de Edom, você que vive na terra de Uz. Mas a você
 ###### 22 
 Ó cidade de Sião, o seu castigo terminará; o Senhor não prolongará o seu exílio. Mas você, ó terra de Edom, ele punirá o seu pecado e porá à mostra a sua perversidade.
 
-***
 
-[[Lam 3|← Lamentações 3]] | [[Lamentações]] | [[Lam 5|Lamentações 5 →]]

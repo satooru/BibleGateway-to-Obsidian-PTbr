@@ -1,8 +1,6 @@
 # Provérbios 20
 
-[[Prov 19|← Provérbios 19]] | [[Provérbios]] | [[Prov 21|Provérbios 21 →]]
 
-***
 
 
 ###### 1 
@@ -95,6 +93,4 @@ A beleza dos jovens está na sua força; a glória dos idosos, nos seus cabelos 
 ###### 30 
 Os golpes e os ferimentos eliminam o mal; os açoites limpam as profundezas do ser.
 
-***
 
-[[Prov 19|← Provérbios 19]] | [[Provérbios]] | [[Prov 21|Provérbios 21 →]]

@@ -1,8 +1,6 @@
 # Zacarias 4
 
-[[Zac 3|← Zacarias 3]] | [[Zacarias]] | [[Zac 5|Zacarias 5 →]]
 
-***
 
 
 ###### 1 
@@ -47,6 +45,4 @@ Ele disse: "Você não sabe?" Não, meu senhor, respondi.
 ###### 14 
 Então ele me disse: "São os dois homens que foram ungidos para servir ao Soberano de toda a terra!"
 
-***
 
-[[Zac 3|← Zacarias 3]] | [[Zacarias]] | [[Zac 5|Zacarias 5 →]]

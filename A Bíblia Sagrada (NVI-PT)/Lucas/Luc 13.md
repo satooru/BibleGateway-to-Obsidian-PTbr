@@ -1,8 +1,6 @@
 # Lucas 13
 
-[[Luc 12|← Lucas 12]] | [[Lucas]] | [[Luc 14|Lucas 14 →]]
 
-***
 
 
 ###### 1 
@@ -110,6 +108,4 @@ Mas, preciso prosseguir hoje, amanhã e depois de amanhã, pois certamente nenhu
 ###### 35 
 Eis que a casa de vocês ficará deserta. Eu lhes digo que vocês não me verão mais até que digam: 'Bendito o que vem em nome do Senhor'".
 
-***
 
-[[Luc 12|← Lucas 12]] | [[Lucas]] | [[Luc 14|Lucas 14 →]]

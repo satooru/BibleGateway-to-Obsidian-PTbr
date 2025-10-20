@@ -1,8 +1,6 @@
 # Isaías 11
 
-[[Isa 10|← Isaías 10]] | [[Isaías]] | [[Isa 12|Isaías 12 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ O Senhor fará secar o golfo do mar do Egito; com um forte vento varrerá com a 
 ###### 16 
 Haverá uma estrada para o remanescente do seu povo que for deixado na Assíria, como houve para Israel quando saiu do Egito.
 
-***
 
-[[Isa 10|← Isaías 10]] | [[Isaías]] | [[Isa 12|Isaías 12 →]]

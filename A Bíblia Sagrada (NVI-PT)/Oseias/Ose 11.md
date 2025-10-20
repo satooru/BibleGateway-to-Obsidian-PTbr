@@ -1,8 +1,6 @@
 # Oseias 11
 
-[[Ose 10|← Oseias 10]] | [[Oseias]] | [[Ose 12|Oseias 12 →]]
 
-***
 
 
 ###### 1 
@@ -41,6 +39,4 @@ Virão voando do Egito como aves, da Assíria como pombas. Eu os estabelecerei e
 ###### 12 
 Efraim me cercou de mentiras, a casa de Israel, de enganos, e Judá é rebelde contra Deus, a saber, contra o Santo fiel.
 
-***
 
-[[Ose 10|← Oseias 10]] | [[Oseias]] | [[Ose 12|Oseias 12 →]]

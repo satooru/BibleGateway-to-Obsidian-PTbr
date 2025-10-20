@@ -1,8 +1,6 @@
 # Habacuque 2
 
-[[Hab 1|← Habacuque 1]] | [[Habacuque]] | [[Hab 3|Habacuque 3 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Ai daquele que diz à madeira: 'Desperte!' Ou à pedra sem vida: 'Acorde!' Poder
 ###### 20 
 O Senhor, porém, está em seu santo templo; diante dele fique em silêncio toda a terra".
 
-***
 
-[[Hab 1|← Habacuque 1]] | [[Habacuque]] | [[Hab 3|Habacuque 3 →]]

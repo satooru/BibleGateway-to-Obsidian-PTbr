@@ -1,8 +1,6 @@
 # Mateus 21
 
-[[Mat 20|← Mateus 20]] | [[Mateus]] | [[Mat 22|Mateus 22 →]]
 
-***
 
 
 ###### 1 
@@ -143,6 +141,4 @@ Quando os chefes dos sacerdotes e os fariseus ouviram as parábolas de Jesus, co
 ###### 46 
 E procuravam um meio de prendê-lo; mas tinham medo das multidões, pois elas o consideravam profeta.
 
-***
 
-[[Mat 20|← Mateus 20]] | [[Mateus]] | [[Mat 22|Mateus 22 →]]

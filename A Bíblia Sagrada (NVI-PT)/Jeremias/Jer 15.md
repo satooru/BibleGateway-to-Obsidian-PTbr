@@ -1,8 +1,6 @@
 # Jeremias 15
 
-[[Jer 14|← Jeremias 14]] | [[Jeremias]] | [[Jer 16|Jeremias 16 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Eu farei de você uma muralha de bronze fortificada diante deste povo; lutarão 
 ###### 21 
 "Eu o livrarei das mãos dos ímpios e o resgatarei das garras dos violentos".
 
-***
 
-[[Jer 14|← Jeremias 14]] | [[Jeremias]] | [[Jer 16|Jeremias 16 →]]

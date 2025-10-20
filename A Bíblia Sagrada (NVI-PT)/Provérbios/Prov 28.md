@@ -1,8 +1,6 @@
 # Provérbios 28
 
-[[Prov 27|← Provérbios 27]] | [[Provérbios]] | [[Prov 29|Provérbios 29 →]]
 
-***
 
 
 ###### 1 
@@ -89,6 +87,4 @@ Quem dá aos pobres não passará necessidade, mas quem fecha os olhos para não
 ###### 28 
 Quando os ímpios sobem ao poder, o povo se esconde; mas, quando eles sucumbem, os justos florescem.
 
-***
 
-[[Prov 27|← Provérbios 27]] | [[Provérbios]] | [[Prov 29|Provérbios 29 →]]

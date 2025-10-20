@@ -1,8 +1,6 @@
 # Isaías 24
 
-[[Isa 23|← Isaías 23]] | [[Isaías]] | [[Isa 25|Isaías 25 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Eles serão arrebanhados como prisioneiros numa masmorra, trancados numa prisão
 ###### 23 
 A lua ficará humilhada, e o sol, envergonhado; pois o Senhor dos Exércitos reinará no monte Sião e em Jerusalém, glorioso na presença dos seus líderes!
 
-***
 
-[[Isa 23|← Isaías 23]] | [[Isaías]] | [[Isa 25|Isaías 25 →]]

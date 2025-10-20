@@ -1,8 +1,6 @@
 # Cântico dos Cânticos 6
 
-[[Cant 5|← Cântico dos Cânticos 5]] | [[Cântico dos Cânticos]] | [[Cant 7|Cântico dos Cânticos 7 →]]
 
-***
 
 
 ###### 1 
@@ -44,6 +42,4 @@ Antes que eu o percebesse, você me colocou entre as carruagens, com um príncip
 ###### 13 
 Volte, volte, Sulamita; volte, volte, para que a contemplemos.O Amado Por que vocês querem contemplar a Sulamita, como na dança de Maanaim?
 
-***
 
-[[Cant 5|← Cântico dos Cânticos 5]] | [[Cântico dos Cânticos]] | [[Cant 7|Cântico dos Cânticos 7 →]]

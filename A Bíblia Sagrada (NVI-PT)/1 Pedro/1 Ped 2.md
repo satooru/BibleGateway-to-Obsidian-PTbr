@@ -1,8 +1,6 @@
 # 1 Pedro 2
 
-[[1 Ped 1|← 1 Pedro 1]] | [[1 Pedro]] | [[1 Ped 3|1 Pedro 3 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Ele mesmo levou em seu corpo os nossos pecados sobre o madeiro, a fim de que mor
 ###### 25 
 Pois vocês eram como ovelhas desgarradas, mas agora se converteram ao Pastor e Bispo de suas almas.
 
-***
 
-[[1 Ped 1|← 1 Pedro 1]] | [[1 Pedro]] | [[1 Ped 3|1 Pedro 3 →]]

@@ -1,8 +1,6 @@
 # Juízes 2
 
-[[Juízes 1|← Juízes 1]] | [[Juízes]] | [[Juízes 3|Juízes 3 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Eu as usarei para pôr Israel à prova e ver se guardará o caminho do Senhor e 
 ###### 23 
 O Senhor havia permitido que essas nações permanecessem; não as expulsou de imediato, e não as entregou nas mãos de Josué.
 
-***
 
-[[Juízes 1|← Juízes 1]] | [[Juízes]] | [[Juízes 3|Juízes 3 →]]

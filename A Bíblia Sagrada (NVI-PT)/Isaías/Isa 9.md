@@ -1,8 +1,6 @@
 # Isaías 9
 
-[[Isa 8|← Isaías 8]] | [[Isaías]] | [[Isa 10|Isaías 10 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Pela ira do Senhor dos Exércitos a terra será ressecada, e o povo será como l
 ###### 21 
 Manassés contra Efraim, Efraim contra Manassés, e juntos eles se voltarão contra Judá. Apesar disso tudo, a ira divina não se desviou; sua mão continua erguida.
 
-***
 
-[[Isa 8|← Isaías 8]] | [[Isaías]] | [[Isa 10|Isaías 10 →]]

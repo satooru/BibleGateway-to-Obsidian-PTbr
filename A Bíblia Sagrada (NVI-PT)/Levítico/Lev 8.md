@@ -1,8 +1,6 @@
 # Levítico 8
 
-[[Lev 7|← Levítico 7]] | [[Levítico]] | [[Lev 9|Levítico 9 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Vocês terão que permanecer dia e noite à entrada da Tenda do Encontro por set
 ###### 36 
 Arão e seus filhos fizeram tudo o que o Senhor tinha ordenado por meio de Moisés.
 
-***
 
-[[Lev 7|← Levítico 7]] | [[Levítico]] | [[Lev 9|Levítico 9 →]]

@@ -1,8 +1,6 @@
 # Levítico 25
 
-[[Lev 24|← Levítico 24]] | [[Levítico]] | [[Lev 26|Levítico 26 →]]
 
-***
 
 
 ###### 1 
@@ -170,6 +168,4 @@ Ele deverá ser tratado como um empregado contratado anualmente; não permitam q
 ###### 55 
 porque os israelitas são meus servos, os quais tirei da terra do Egito. Eu sou o Senhor, o Deus de vocês.
 
-***
 
-[[Lev 24|← Levítico 24]] | [[Levítico]] | [[Lev 26|Levítico 26 →]]

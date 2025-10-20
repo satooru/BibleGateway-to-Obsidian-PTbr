@@ -1,8 +1,6 @@
 # Mateus 23
 
-[[Mat 22|← Mateus 22]] | [[Mateus]] | [[Mat 24|Mateus 24 →]]
 
-***
 
 
 ###### 1 
@@ -122,6 +120,4 @@ Eis que a casa de vocês ficará deserta.
 ###### 39 
 Pois eu lhes digo que vocês não me verão mais, até que digam: 'Bendito é o que vem em nome do Senhor'".
 
-***
 
-[[Mat 22|← Mateus 22]] | [[Mateus]] | [[Mat 24|Mateus 24 →]]

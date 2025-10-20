@@ -1,8 +1,6 @@
 # Marcos 14
 
-[[Mar 13|← Marcos 13]] | [[Marcos]] | [[Mar 15|Marcos 15 →]]
 
-***
 
 
 ###### 1 
@@ -221,6 +219,4 @@ Ele começou a se amaldiçoar e a jurar: "Não conheço o homem de quem vocês e
 ###### 72 
 E logo o galo cantou pela segunda vez. Então Pedro se lembrou da palavra que Jesus lhe tinha dito: "Antes que duas vezes cante o galo, você me negará três vezes". E se pôs a chorar.
 
-***
 
-[[Mar 13|← Marcos 13]] | [[Marcos]] | [[Mar 15|Marcos 15 →]]

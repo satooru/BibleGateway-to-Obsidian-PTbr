@@ -1,8 +1,6 @@
 # Isaías 14
 
-[[Isa 13|← Isaías 13]] | [[Isaías]] | [[Isa 15|Isaías 15 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Lamente, ó porta! Clame, ó cidade! Derretam-se todos vocês, filisteus! Do nor
 ###### 32 
 Que resposta se dará aos emissários daquela nação? Esta: "O Senhor estabeleceu Sião, e nela encontrarão refúgio os aflitos do seu povo".
 
-***
 
-[[Isa 13|← Isaías 13]] | [[Isaías]] | [[Isa 15|Isaías 15 →]]

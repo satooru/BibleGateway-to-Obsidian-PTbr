@@ -1,8 +1,6 @@
 # Provérbios 22
 
-[[Prov 21|← Provérbios 21]] | [[Provérbios]] | [[Prov 23|Provérbios 23 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Não mude de lugar os antigos marcos que limitam as propriedades e que foram col
 ###### 29 
 Você já observou um homem habilidoso em seu trabalho? Será promovido ao serviço real; não trabalhará para gente obscura.
 
-***
 
-[[Prov 21|← Provérbios 21]] | [[Provérbios]] | [[Prov 23|Provérbios 23 →]]

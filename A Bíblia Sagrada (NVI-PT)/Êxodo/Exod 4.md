@@ -1,8 +1,6 @@
 # Êxodo 4
 
-[[Exod 3|← Êxodo 3]] | [[Êxodo]] | [[Exod 5|Êxodo 5 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ e Arão lhes contou tudo o que o Senhor dissera a Moisés. Em seguida Moisés ta
 ###### 31 
 e eles creram. Quando o povo soube que o Senhor decidira vir em seu auxílio, tendo visto a sua opressão, curvou-se em adoração.
 
-***
 
-[[Exod 3|← Êxodo 3]] | [[Êxodo]] | [[Exod 5|Êxodo 5 →]]

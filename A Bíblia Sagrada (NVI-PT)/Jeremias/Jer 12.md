@@ -1,8 +1,6 @@
 # Jeremias 12
 
-[[Jer 11|← Jeremias 11]] | [[Jeremias]] | [[Jer 13|Jeremias 13 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ E se aprenderem a comportar-se como o meu povo, e jurarem pelo nome do Senhor, d
 ###### 17 
 Mas se não me ouvirem, eu arrancarei completamente aquela nação e a destruirei", declara o Senhor.
 
-***
 
-[[Jer 11|← Jeremias 11]] | [[Jeremias]] | [[Jer 13|Jeremias 13 →]]

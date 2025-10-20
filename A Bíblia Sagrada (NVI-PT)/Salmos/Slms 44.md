@@ -1,8 +1,6 @@
 # Salmos 44
 
-[[Slms 43|← Salmos 43]] | [[Salmos]] | [[Slms 45|Salmos 45 →]]
 
-***
 
 
 ###### 1 
@@ -83,6 +81,4 @@ Fomos humilhados até o pó; nossos corpos se apegam ao chão.
 ###### 26 
 Levanta-te! Socorre-nos! Resgata-nos por causa da tua fidelidade.
 
-***
 
-[[Slms 43|← Salmos 43]] | [[Salmos]] | [[Slms 45|Salmos 45 →]]

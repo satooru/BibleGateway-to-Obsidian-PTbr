@@ -1,8 +1,6 @@
 # Salmos 20
 
-[[Slms 19|← Salmos 19]] | [[Salmos]] | [[Slms 21|Salmos 21 →]]
 
-***
 
 
 ###### 1 
@@ -32,6 +30,4 @@ Eles vacilam e caem, mas nós nos erguemos e estamos firmes.
 ###### 9 
 Senhor, concede vitória ao rei! Responde-nos quando clamamos!
 
-***
 
-[[Slms 19|← Salmos 19]] | [[Salmos]] | [[Slms 21|Salmos 21 →]]

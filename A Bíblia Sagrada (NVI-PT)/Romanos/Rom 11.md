@@ -1,8 +1,6 @@
 # Romanos 11
 
-[[Rom 10|← Romanos 10]] | [[Romanos]] | [[Rom 12|Romanos 12 →]]
 
-***
 
 
 ###### 1 
@@ -113,6 +111,4 @@ Pois Deus colocou todos sob a desobediência, para exercer misericórdia para co
 ###### 36 
 Pois dele, por ele e para ele são todas as coisas. A ele seja a glória para sempre! Amém.
 
-***
 
-[[Rom 10|← Romanos 10]] | [[Romanos]] | [[Rom 12|Romanos 12 →]]

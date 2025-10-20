@@ -1,8 +1,6 @@
 # Jeremias 28
 
-[[Jer 27|← Jeremias 27]] | [[Jeremias]] | [[Jer 29|Jeremias 29 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ Por isso, assim diz Senhor: 'Vou tirá-lo da face da terra. Este ano você morre
 ###### 17 
 E o profeta Hananias morreu no sétimo mês daquele mesmo ano.
 
-***
 
-[[Jer 27|← Jeremias 27]] | [[Jeremias]] | [[Jer 29|Jeremias 29 →]]

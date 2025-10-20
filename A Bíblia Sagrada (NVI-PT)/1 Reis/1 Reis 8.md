@@ -1,8 +1,6 @@
 # 1 Reis 8
 
-[[1 Reis 7|← 1 Reis 7]] | [[1 Reis]] | [[1 Reis 9|1 Reis 9 →]]
 
-***
 
 
 ###### 1 
@@ -203,6 +201,4 @@ E foi assim que Salomão, com todo o Israel, celebrou a festa naquela data; era 
 ###### 66 
 No oitavo dia Salomão mandou o povo para casa. Eles abençoaram o rei e foram embora, jubilosos e de coração alegre por todas as coisas boas que o Senhor havia feito por seu servo Davi e por Israel, o seu povo.
 
-***
 
-[[1 Reis 7|← 1 Reis 7]] | [[1 Reis]] | [[1 Reis 9|1 Reis 9 →]]

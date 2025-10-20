@@ -1,8 +1,6 @@
 # 1 Coríntios 4
 
-[[1 Cor 3|← 1 Coríntios 3]] | [[1 Coríntios]] | [[1 Cor 5|1 Coríntios 5 →]]
 
-***
 
 
 ###### 1 
@@ -68,6 +66,4 @@ Pois o Reino de Deus não consiste de palavras, mas de poder.
 ###### 21 
 Que é que vocês querem? Devo ir a vocês com vara, ou com amor e espírito de mansidão?
 
-***
 
-[[1 Cor 3|← 1 Coríntios 3]] | [[1 Coríntios]] | [[1 Cor 5|1 Coríntios 5 →]]

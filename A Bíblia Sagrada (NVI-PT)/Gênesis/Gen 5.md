@@ -1,8 +1,6 @@
 # Gênesis 5
 
-[[Gen 4|← Gênesis 4]] | [[Gênesis]] | [[Gen 6|Gênesis 6 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Viveu ao todo 777 anos e morreu.
 ###### 32 
 Aos 500 anos, Noé tinha gerado Sem, Cam e Jafé.
 
-***
 
-[[Gen 4|← Gênesis 4]] | [[Gênesis]] | [[Gen 6|Gênesis 6 →]]

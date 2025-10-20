@@ -1,8 +1,6 @@
 # Jeremias 52
 
-[[Jer 51|← Jeremias 51]] | [[Jeremias]]
 
-***
 
 
 ###### 1 
@@ -107,6 +105,4 @@ Desse modo Joaquim tirou as roupas da prisão e pelo resto da vida comeu à mesa
 ###### 34 
 O rei da Babilônia deu a Joaquim uma pensão diária até o dia de sua morte.
 
-***
 
-[[Jer 51|← Jeremias 51]] | [[Jeremias]]

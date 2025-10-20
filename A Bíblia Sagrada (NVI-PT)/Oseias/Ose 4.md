@@ -1,8 +1,6 @@
 # Oseias 4
 
-[[Ose 3|← Oseias 3]] | [[Oseias]] | [[Ose 5|Oseias 5 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Mesmo quando acaba a bebida, eles continuam em sua prostituição; seus governan
 ###### 19 
 Um redemoinho os varrerá para longe, e os seus altares lhes trarão vergonha.
 
-***
 
-[[Ose 3|← Oseias 3]] | [[Oseias]] | [[Ose 5|Oseias 5 →]]

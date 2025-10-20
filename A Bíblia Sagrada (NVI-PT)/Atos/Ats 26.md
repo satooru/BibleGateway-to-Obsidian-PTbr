@@ -1,8 +1,6 @@
 # Atos 26
 
-[[Ats 25|← Atos 25]] | [[Atos]] | [[Ats 27|Atos 27 →]]
 
-***
 
 
 ###### 1 
@@ -101,6 +99,4 @@ Saindo do salão, comentavam entre si: "Este homem não fez nada que mereça mor
 ###### 32 
 Agripa disse a Festo: "Ele poderia ser posto em liberdade, se não tivesse apelado para César".
 
-***
 
-[[Ats 25|← Atos 25]] | [[Atos]] | [[Ats 27|Atos 27 →]]

@@ -1,8 +1,6 @@
 # 1 Timóteo 5
 
-[[1 Tim 4|← 1 Timóteo 4]] | [[1 Timóteo]] | [[1 Tim 6|1 Timóteo 6 →]]
 
-***
 
 
 ###### 1 
@@ -80,6 +78,4 @@ Os pecados de alguns são evidentes, mesmo antes de serem submetidos a julgament
 ###### 25 
 Da mesma forma, as boas obras são evidentes, e as que não o são não podem permanecer ocultas.
 
-***
 
-[[1 Tim 4|← 1 Timóteo 4]] | [[1 Timóteo]] | [[1 Tim 6|1 Timóteo 6 →]]

@@ -1,8 +1,6 @@
 # Jeremias 30
 
-[[Jer 29|← Jeremias 29]] | [[Jeremias]] | [[Jer 31|Jeremias 31 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Vejam, a tempestade do Senhor! Sua fúria está à solta! Um vendaval vem sobre 
 ###### 24 
 A ira do Senhor não se afastará até que ele tenha completado os seus propósitos. Em dias vindouros vocês compreenderão isso.
 
-***
 
-[[Jer 29|← Jeremias 29]] | [[Jeremias]] | [[Jer 31|Jeremias 31 →]]

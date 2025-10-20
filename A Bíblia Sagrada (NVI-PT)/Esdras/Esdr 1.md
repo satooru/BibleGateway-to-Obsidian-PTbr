@@ -1,8 +1,6 @@
 # Esdras 1
 
-[[Esdras]] | [[Esdr 2|Esdras 2 →]]
 
-***
 
 
 ###### 1 
@@ -38,6 +36,4 @@ O total foi o seguinte: 30 tigelas de ouro, 1.000 tigelas de prata, 29 panelas d
 ###### 11 
 Ao todo foram, na verdade, cinco mil e quatrocentos utensílios de ouro e de prata. Sesbazar trouxe tudo isso consigo quando os exilados vieram da Babilônia para Jerusalém.
 
-***
 
-[[Esdras]] | [[Esdr 2|Esdras 2 →]]

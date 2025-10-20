@@ -1,8 +1,6 @@
 # Ezequiel 7
 
-[[Ezeq 6|← Ezequiel 6]] | [[Ezequiel]] | [[Ezeq 8|Ezequiel 8 →]]
 
-***
 
 
 ###### 1 
@@ -86,6 +84,4 @@ Virá uma desgraça após a outra, e um alarme após o outro. Tentarão consegui
 ###### 27 
 O rei pranteará, o príncipe se vestirá de desespero, e as mãos do povo da terra tremerão. Lidarei com eles de acordo com a sua conduta, e pelos seus próprios padrões eu os julgarei. Então saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 6|← Ezequiel 6]] | [[Ezequiel]] | [[Ezeq 8|Ezequiel 8 →]]

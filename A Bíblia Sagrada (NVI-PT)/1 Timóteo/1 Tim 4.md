@@ -1,8 +1,6 @@
 # 1 Timóteo 4
 
-[[1 Tim 3|← 1 Timóteo 3]] | [[1 Timóteo]] | [[1 Tim 5|1 Timóteo 5 →]]
 
-***
 
 
 ###### 1 
@@ -53,6 +51,4 @@ Seja diligente nessas coisas; dedique-se inteiramente a elas, para que todos vej
 ###### 16 
 Atente bem para a sua própria vida e para a doutrina, perseverando nesses deveres, pois, agindo assim, você salvará tanto a si mesmo quanto aos que o ouvem.
 
-***
 
-[[1 Tim 3|← 1 Timóteo 3]] | [[1 Timóteo]] | [[1 Tim 5|1 Timóteo 5 →]]

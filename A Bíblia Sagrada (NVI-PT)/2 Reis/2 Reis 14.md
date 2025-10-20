@@ -1,8 +1,6 @@
 # 2 Reis 14
 
-[[2 Reis 13|← 2 Reis 13]] | [[2 Reis]] | [[2 Reis 15|2 Reis 15 →]]
 
-***
 
 
 ###### 1 
@@ -92,6 +90,4 @@ Os demais acontecimentos do reinado de Jeroboão, os seus atos e as suas realiza
 ###### 29 
 Jeroboão descansou com os seus antepassados, os reis de Israel. Seu filho Zacarias foi o seu sucessor.
 
-***
 
-[[2 Reis 13|← 2 Reis 13]] | [[2 Reis]] | [[2 Reis 15|2 Reis 15 →]]

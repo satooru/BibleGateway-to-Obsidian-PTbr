@@ -1,8 +1,6 @@
 # Ezequiel 25
 
-[[Ezeq 24|← Ezequiel 24]] | [[Ezequiel]] | [[Ezeq 26|Ezequiel 26 →]]
 
-***
 
 
 ###### 1 
@@ -56,6 +54,4 @@ assim diz o Soberano, o Senhor: Estou a ponto de estender meu braço contra os f
 ###### 17 
 Executarei neles grande vingança e os castigarei na minha ira. Então, quando eu me vingar deles, saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 24|← Ezequiel 24]] | [[Ezequiel]] | [[Ezeq 26|Ezequiel 26 →]]

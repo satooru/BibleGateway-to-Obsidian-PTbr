@@ -1,8 +1,6 @@
 # Salmos 109
 
-[[Slms 108|← Salmos 108]] | [[Salmos]] | [[Slms 110|Salmos 110 →]]
 
-***
 
 
 ###### 1 
@@ -98,6 +96,4 @@ Em alta voz, darei muitas graças ao Senhor; no meio da assembléia eu o louvare
 ###### 31 
 pois ele se põe ao lado do pobre para salvá-lo daqueles que o condenam.
 
-***
 
-[[Slms 108|← Salmos 108]] | [[Salmos]] | [[Slms 110|Salmos 110 →]]

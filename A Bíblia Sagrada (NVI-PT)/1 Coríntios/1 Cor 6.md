@@ -1,8 +1,6 @@
 # 1 Coríntios 6
 
-[[1 Cor 5|← 1 Coríntios 5]] | [[1 Coríntios]] | [[1 Cor 7|1 Coríntios 7 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Acaso não sabem que o corpo de vocês é santuário do Espírito Santo que habi
 ###### 20 
 Vocês foram comprados por alto preço. Portanto, glorifiquem a Deus com o seu próprio corpo.
 
-***
 
-[[1 Cor 5|← 1 Coríntios 5]] | [[1 Coríntios]] | [[1 Cor 7|1 Coríntios 7 →]]

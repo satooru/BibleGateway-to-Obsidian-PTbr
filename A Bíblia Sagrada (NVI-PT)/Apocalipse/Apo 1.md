@@ -1,8 +1,6 @@
 # Apocalipse 1
 
-[[Apocalipse]] | [[Apo 2|Apocalipse 2 →]]
 
-***
 
 
 ###### 1 
@@ -65,6 +63,4 @@ Sou Aquele que Vive. Estive morto mas agora estou vivo para todo o sempre! E ten
 ###### 20 
 Este é o mistério das sete estrelas que você viu em minha mão direita e dos sete candelabros: as sete estrelas são os anjos das sete igrejas, e os sete candelabros são as sete igrejas.
 
-***
 
-[[Apocalipse]] | [[Apo 2|Apocalipse 2 →]]

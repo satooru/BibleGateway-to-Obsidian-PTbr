@@ -1,8 +1,6 @@
 # Apocalipse 18
 
-[[Apo 17|← Apocalipse 17]] | [[Apocalipse]] | [[Apo 19|Apocalipse 19 →]]
 
-***
 
 
 ###### 1 
@@ -77,6 +75,4 @@ Nunca mais brilhará dentro de seus muros a luz da candeia. Nunca mais se ouvir�
 ###### 24 
 Nela foi encontrado sangue de profetas e de santos, e de todos os que foram assassinados na terra".
 
-***
 
-[[Apo 17|← Apocalipse 17]] | [[Apocalipse]] | [[Apo 19|Apocalipse 19 →]]

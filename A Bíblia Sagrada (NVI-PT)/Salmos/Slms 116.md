@@ -1,8 +1,6 @@
 # Salmos 116
 
-[[Slms 115|← Salmos 115]] | [[Salmos]] | [[Slms 117|Salmos 117 →]]
 
-***
 
 
 ###### 1 
@@ -62,6 +60,4 @@ Cumprirei para com o Senhor os meus votos, na presença de todo o seu povo,
 ###### 19 
 nos pátios da casa do Senhor, no seu interior, ó Jerusalém! Aleluia!
 
-***
 
-[[Slms 115|← Salmos 115]] | [[Salmos]] | [[Slms 117|Salmos 117 →]]

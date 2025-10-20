@@ -1,8 +1,6 @@
 # Ezequiel 13
 
-[[Ezeq 12|← Ezequiel 12]] | [[Ezequiel]] | [[Ezeq 14|Ezequiel 14 →]]
 
-***
 
 
 ###### 1 
@@ -74,6 +72,4 @@ Vocês, mentindo, desencorajaram o justo contra a minha vontade, e encorajaram o
 ###### 23 
 Por isso, vocês não terão mais visões falsas e nunca mais vão praticar adivinhação. Livrarei o meu povo das mãos de vocês. E então vocês saberão que eu sou o Senhor".
 
-***
 
-[[Ezeq 12|← Ezequiel 12]] | [[Ezequiel]] | [[Ezeq 14|Ezequiel 14 →]]
